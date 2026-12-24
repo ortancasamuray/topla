@@ -7,12 +7,15 @@ pub const MAX_HP: f32 = 100.0;
 pub const BLOCK_REDUCTION: f32 = 0.7;
 /// Süper gücü dolduran üst üste doğru sayısı.
 pub const COMBO_FOR_SUPER: u32 = 3;
+/// İlk vuruşun değdiği an ve art arda vuruşların arası (saniye).
+pub const IMPACT_AT: f32 = 0.22;
+pub const KICK_GAP: f32 = 0.28;
 
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub enum AttackKind {
-    HeavyKick,
-    QuickPunch,
-    LightJab,
+    TripleKick,
+    DoubleKick,
+    LightHit,
     Special,
 }
 
@@ -20,28 +23,59 @@ impl AttackKind {
     /// Cevaplama süresine göre saldırı türü.
     pub fn from_response(secs: f32, t: &Tempo) -> AttackKind {
         if secs < t.heavy {
-            AttackKind::HeavyKick
+            AttackKind::TripleKick
         } else if secs <= t.quick {
-            AttackKind::QuickPunch
+            AttackKind::DoubleKick
         } else {
-            AttackKind::LightJab
+            AttackKind::LightHit
         }
+    }
+
+    /// Art arda kaç vuruş yapılır (toplam hasar vuruşlara bölünür).
+    pub fn hits(self) -> u32 {
+        match self {
+            AttackKind::TripleKick => 3,
+            AttackKind::DoubleKick => 2,
+            _ => 1,
+        }
+    }
+
+    /// `i`. vuruşun rakibe değdiği an.
+    pub fn impact_at(self, i: u32) -> f32 {
+        IMPACT_AT + i as f32 * KICK_GAP
+    }
+
+    /// Canlandırmanın toplam süresi.
+    pub fn duration(self) -> f32 {
+        self.impact_at(self.hits() - 1) + 0.38
+    }
+
+    /// `t` anında (kaçıncı vuruş, ayağın/yumruğun uzaması 0..1).
+    pub fn phase(self, t: f32) -> (u32, f32) {
+        let last = self.hits() - 1;
+        // Bir önceki vuruştan bu kadar sonra ayak geri çekilip yenisi başlar.
+        let first_end = IMPACT_AT + 0.14;
+        let i = if t < first_end { 0 } else { (1 + ((t - first_end) / KICK_GAP) as u32).min(last) };
+        let start = if i == 0 { 0.0 } else { first_end + (i - 1) as f32 * KICK_GAP };
+        let out = ((t - start) / if i == 0 { 0.2 } else { 0.1 }).clamp(0.0, 1.0);
+        let back = if i == last { (1.0 - (t - self.impact_at(last) - 0.16) / 0.2).clamp(0.0, 1.0) } else { 1.0 };
+        (i, out.min(back))
     }
 
     pub fn base_damage(self) -> f32 {
         match self {
-            AttackKind::HeavyKick => 18.0,
-            AttackKind::QuickPunch => 12.0,
-            AttackKind::LightJab => 7.0,
+            AttackKind::TripleKick => 18.0,
+            AttackKind::DoubleKick => 12.0,
+            AttackKind::LightHit => 7.0,
             AttackKind::Special => 28.0,
         }
     }
 
     pub fn label(self) -> &'static str {
         match self {
-            AttackKind::HeavyKick => "AĞIR TEKME",
-            AttackKind::QuickPunch => "HIZLI YUMRUK",
-            AttackKind::LightJab => "HAFİF VURUŞ",
+            AttackKind::TripleKick => "ÜÇLÜ TEKME",
+            AttackKind::DoubleKick => "ÇİFT TEKME",
+            AttackKind::LightHit => "HAFİF VURUŞ",
             AttackKind::Special => "ENERJİ DALGASI",
         }
     }
@@ -54,6 +88,12 @@ pub fn damage(kind: AttackKind, blocked: bool) -> f32 {
     } else {
         d
     }
+}
+
+/// Toplam hasarın `i`. vuruşa düşen payı; payların toplamı `damage` eder.
+pub fn hit_damage(kind: AttackKind, blocked: bool, i: u32) -> f32 {
+    let (d, n) = (damage(kind, blocked), kind.hits() as f32);
+    (d * (i + 1) as f32 / n).round() - (d * i as f32 / n).round()
 }
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -207,18 +247,39 @@ mod tests {
     fn saldiri_turu_hiza_gore() {
         use crate::math_engine::Difficulty;
         let kind = |d: Difficulty, secs| AttackKind::from_response(secs, &d.tempo());
-        assert_eq!(kind(Difficulty::Kolay, 0.9), AttackKind::HeavyKick);
-        assert_eq!(kind(Difficulty::Kolay, 3.0), AttackKind::QuickPunch);
-        assert_eq!(kind(Difficulty::Kolay, 4.2), AttackKind::LightJab);
-        assert_eq!(kind(Difficulty::Orta, 4.2), AttackKind::QuickPunch);
-        assert_eq!(kind(Difficulty::Zor, 4.2), AttackKind::HeavyKick);
+        assert_eq!(kind(Difficulty::Kolay, 0.9), AttackKind::TripleKick);
+        assert_eq!(kind(Difficulty::Kolay, 3.0), AttackKind::DoubleKick);
+        assert_eq!(kind(Difficulty::Kolay, 4.2), AttackKind::LightHit);
+        assert_eq!(kind(Difficulty::Orta, 4.2), AttackKind::DoubleKick);
+        assert_eq!(kind(Difficulty::Zor, 4.2), AttackKind::TripleKick);
+    }
+
+    #[test]
+    fn coklu_tekmenin_toplam_hasari_degismez() {
+        for kind in [AttackKind::TripleKick, AttackKind::DoubleKick, AttackKind::LightHit] {
+            for blocked in [false, true] {
+                let parts: Vec<f32> = (0..kind.hits()).map(|i| hit_damage(kind, blocked, i)).collect();
+                assert_eq!(parts.iter().sum::<f32>(), damage(kind, blocked));
+                assert!(parts.iter().all(|&d| d >= 1.0), "{kind:?} {parts:?}");
+            }
+        }
+    }
+
+    #[test]
+    fn her_vurusta_ayak_uzanmis() {
+        for kind in [AttackKind::TripleKick, AttackKind::DoubleKick, AttackKind::LightHit] {
+            for i in 0..kind.hits() {
+                assert_eq!(kind.phase(kind.impact_at(i)), (i, 1.0));
+            }
+            assert!(kind.phase(kind.duration()).1 < 0.01);
+        }
     }
 
     #[test]
     fn blok_yuzde_yetmis_azaltir() {
-        assert_eq!(damage(AttackKind::HeavyKick, false), 18.0);
-        assert_eq!(damage(AttackKind::HeavyKick, true), 5.0);
-        assert_eq!(damage(AttackKind::QuickPunch, true), 4.0);
+        assert_eq!(damage(AttackKind::TripleKick, false), 18.0);
+        assert_eq!(damage(AttackKind::TripleKick, true), 5.0);
+        assert_eq!(damage(AttackKind::DoubleKick, true), 4.0);
     }
 
     #[test]

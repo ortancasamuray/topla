@@ -212,7 +212,7 @@ fn draw_menu_static(c: &mut Canvas, l: Layout) {
 
     let lines = [
         "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!",
-        "Çabuk doğru: AĞIR TEKME  •  Biraz yavaş: HIZLI YUMRUK  •  Rakip hemen ardından bilirse: BLOK!",
+        "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!",
         "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır",
     ];
     for (i, t) in lines.iter().enumerate() {
@@ -249,7 +249,7 @@ fn draw_arena(c: &mut Canvas, g: &Game) {
         let facing = if p == 0 { 1.0 } else { -1.0 };
         let (lunge, knock) = fighter_offset(f);
         // Hazır görsellerde ayak bileği gövdeye yakın: rakibe ulaşmak için daha çok atılır.
-        let dash = if c.sprites[p].is_some() { 0.78 } else { 0.5 };
+        let dash = if c.sprites[p].is_some() { 0.92 } else { 0.5 };
         let x = l.fighter_x[p] + facing * ((gap - reach) * dash * lunge - knock * l.fighter_h / 100.0) + sx;
         draw_fighter(c, f, p, x, l.floor_y + sy, l.fighter_h, facing, g.time, p as f32 * 1.7);
     }
@@ -406,8 +406,9 @@ fn draw_hud(c: &mut Canvas, g: &Game) {
     c.text_outline(&format!("{}", g.round_timer.ceil() as i32), cx, cy, 52.0 * s, hex(WHITE), hex(0x101010), Align::Center);
     c.text(&format!("TUR {}", g.round), cx, cy + 66.0 * s, 28.0 * s, hex(YELLOW), Align::Center);
 
-    // Soru kutusu
-    let show_q = g.state == State::Fighting;
+    // Soru kutusu. Vuruşlar sırasında gizlenir: rakibin önüne atılan dövüşçünün
+    // başını örterdi (soru o sırada cevaplanmıştır, panellerde de yazılıdır).
+    let show_q = g.state == State::Fighting && !matches!(g.exchange, Exchange::Impact { .. });
     if let (true, Some(q)) = (show_q, &g.question) {
         let qy = l.question_y + 30.0 * s;
         let txt = format!("{} = ?", q.fact.text());

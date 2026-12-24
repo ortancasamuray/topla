@@ -87,8 +87,8 @@ match phase {
 | Kural | Kolay | Orta | Zor |
 |---|---|---|---|
 | Sayılar | 1–9 | 10–99 | 100–999 |
-| AĞIR TEKME (18 hasar) | < 1.5 sn | < 4 sn | < 8 sn |
-| HIZLI YUMRUK (12 hasar) | ≤ 3 sn | ≤ 8 sn | ≤ 15 sn |
+| ÜÇLÜ TEKME (3 vuruş, toplam 18 hasar) | < 1.5 sn | < 4 sn | < 8 sn |
+| ÇİFT TEKME (2 vuruş, toplam 12 hasar) | ≤ 3 sn | ≤ 8 sn | ≤ 15 sn |
 | HAFİF VURUŞ (7 hasar) | daha yavaş | daha yavaş | daha yavaş |
 | Blok penceresi (hasar %70 azalır) | 0.5 sn | 0.8 sn | 1 sn |
 | Yanlış cevap: sersemleme | 1.5 sn | 3 sn | 5 sn |

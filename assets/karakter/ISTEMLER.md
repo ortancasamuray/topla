@@ -16,6 +16,11 @@ Oyunun aradığı yerler, sırayla:
 3. `/usr/share/topla/karakter` (paket)
 4. `./assets/karakter`
 
+Çoklu tekme için iki isteğe bağlı kare daha: `tekme2.png` (ikinci tekme; yoksa
+`tekme`) ve `ucantekme.png` (üçüncü tekme; yoksa `ozel`).
+
+Hazırdaki 1. oyuncu bir Gemini karakter sayfasından `tools/sayfadan_kes.py` ile kesildi.
+
 ## Her görsel için kurallar
 
 Oyun görseli otomatik işler ama şu kurallara uyulmalı:

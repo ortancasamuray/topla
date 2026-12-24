@@ -26,8 +26,6 @@ use crate::ui::Layout;
 pub const WINS_NEEDED: u32 = 2;
 pub const ROUND_START_TIME: f32 = 2.4;
 pub const ROUND_END_TIME: f32 = 3.4;
-pub const ATTACK_TIME: f32 = 0.6;
-pub const IMPACT_AT: f32 = 0.22;
 pub const SPECIAL_CHARGE: f32 = 0.35;
 pub const SPECIAL_HIT_AT: f32 = 0.95;
 pub const SPECIAL_TIME: f32 = 1.6;
@@ -50,8 +48,8 @@ pub enum Exchange {
     Asking,
     /// Biri doğru cevapladı; rakip `left` saniye içinde doğru cevaplarsa bloklar.
     BlockWindow { attacker: usize, kind: AttackKind, left: f32, blocked: bool },
-    /// Saldırı canlandırması; `IMPACT_AT` anında hasar uygulanır.
-    Impact { attacker: usize, kind: AttackKind, blocked: bool, t: f32, applied: bool },
+    /// Saldırı canlandırması; `hits` vuruş değdi (her biri `impact_at` anında).
+    Impact { attacker: usize, kind: AttackKind, blocked: bool, t: f32, hits: u32 },
     /// Yeni sorudan önce kısa nefes.
     Pause { left: f32 },
 }
@@ -347,14 +345,14 @@ impl Game {
                 self.button_flash[p][idx] = (0.4, correct);
                 if correct {
                     let secs = self.q_elapsed;
-                    let kind = if self.wrong_now[p] { AttackKind::LightJab } else { AttackKind::from_response(secs, &self.tempo()) };
+                    let kind = if self.wrong_now[p] { AttackKind::LightHit } else { AttackKind::from_response(secs, &self.tempo()) };
                     self.answered[p] = true;
                     let was_ready = self.fighters[p].super_ready();
                     self.fighters[p].register_correct(secs);
                     self.fighters[p].set_pose(Pose::WindUp(kind), 0.0);
                     let f = &self.fighters[p];
                     let super_now = !was_ready && f.super_ready();
-                    let (say, shown) = praise(kind == AttackKind::HeavyKick, f.streak, super_now, self.last_wrong[p], self.praise_n);
+                    let (say, shown) = praise(kind == AttackKind::TripleKick, f.streak, super_now, self.last_wrong[p], self.praise_n);
                     self.praise_n = self.praise_n.wrapping_add(1);
                     self.last_wrong[p] = false;
                     let (x, y) = self.head_pos(p);
@@ -500,49 +498,28 @@ impl Game {
             Exchange::BlockWindow { attacker, kind, left, blocked } => {
                 let left = left - dt;
                 if left <= 0.0 {
-                    self.fighters[attacker].set_pose(Pose::Attack(kind), ATTACK_TIME);
-                    self.exchange = Exchange::Impact { attacker, kind, blocked, t: 0.0, applied: false };
+                    self.fighters[attacker].set_pose(Pose::Attack(kind), kind.duration());
+                    self.exchange = Exchange::Impact { attacker, kind, blocked, t: 0.0, hits: 0 };
                 } else {
                     self.exchange = Exchange::BlockWindow { attacker, kind, left, blocked };
                 }
             }
-            Exchange::Impact { attacker, kind, blocked, t, applied } => {
+            Exchange::Impact { attacker, kind, blocked, t, hits } => {
                 let t = t + dt;
-                let mut applied = applied;
-                let d = 1 - attacker;
-                if !applied && t >= IMPACT_AT {
-                    applied = true;
-                    let dmg = combat::damage(kind, blocked);
-                    self.fighters[d].take_damage(dmg);
-                    let (x, y) = self.head_pos(d);
-                    if blocked {
-                        self.fighters[d].set_pose(Pose::Block, 0.35);
-                        self.text(format!("BLOKLANDI  -{}", dmg as i32), x, y - 90.0 * self.layout.s, 50.0, 0x5CE1FF);
-                        self.sfx(Sfx::Block);
-                        self.burst(self.layout.fighter_x[d], y + 40.0 * self.layout.s, 0x5CE1FF, 60.0);
-                        self.shake = 0.1;
-                    } else {
-                        self.fighters[d].set_pose(Pose::Hit, 0.45);
-                        self.text(format!("{}!  -{}", kind.label(), dmg as i32), x, y - 90.0 * self.layout.s, 54.0, 0xFFFFFF);
-                        self.sfx(match kind {
-                            AttackKind::HeavyKick => Sfx::Kick,
-                            AttackKind::QuickPunch => Sfx::Punch,
-                            _ => Sfx::Jab,
-                        });
-                        let r = if kind == AttackKind::HeavyKick { 110.0 } else { 80.0 };
-                        self.burst(self.layout.fighter_x[d], y + 30.0 * self.layout.s, 0xFFD23F, r);
-                        self.shake = if kind == AttackKind::HeavyKick { 0.35 } else { 0.18 };
-                    }
+                let mut hits = hits;
+                while hits < kind.hits() && t >= kind.impact_at(hits) {
+                    self.hit(attacker, kind, blocked, hits);
+                    hits += 1;
                 }
-                if t >= ATTACK_TIME {
+                if t >= kind.duration() {
                     self.close_question(Some(true));
-                    if self.fighters[d].hp <= 0.0 {
+                    if self.fighters[1 - attacker].hp <= 0.0 {
                         self.end_round(Some(attacker));
                     } else {
                         self.exchange = Exchange::Pause { left: 0.35 };
                     }
                 } else {
-                    self.exchange = Exchange::Impact { attacker, kind, blocked, t, applied };
+                    self.exchange = Exchange::Impact { attacker, kind, blocked, t, hits };
                 }
             }
             Exchange::Pause { left } => {
@@ -553,6 +530,49 @@ impl Game {
                     self.exchange = Exchange::Pause { left };
                 }
             }
+        }
+    }
+
+    /// Saldırının `i`. vuruşu rakibe değer.
+    fn hit(&mut self, attacker: usize, kind: AttackKind, blocked: bool, i: u32) {
+        let d = 1 - attacker;
+        let s = self.layout.s;
+        let last = i + 1 == kind.hits();
+        let dmg = combat::hit_damage(kind, blocked, i);
+        self.fighters[d].take_damage(dmg);
+        if !last {
+            // Art arda tam beyaz parlama gözü yorar; yalnız son vuruş tam parlar.
+            self.fighters[d].flash = 0.35;
+        }
+        let total = combat::damage(kind, blocked) as i32;
+        let (x, y) = self.head_pos(d);
+        // Vuruşlar gövdenin değişik yerlerine değer.
+        let hy = y + [30.0, 85.0, 45.0][i as usize % 3] * s;
+        let color = if blocked { 0x5CE1FF } else { 0xFFD23F };
+        if !last {
+            self.text(format!("{}", i + 1), x, hy, 60.0, color);
+        }
+        if blocked {
+            self.fighters[d].set_pose(Pose::Block, 0.35);
+            self.sfx(Sfx::Block);
+            self.burst(self.layout.fighter_x[d], hy, color, 60.0);
+            self.shake = 0.1;
+            if last {
+                self.text(format!("BLOKLANDI  -{total}"), x, y - 90.0 * s, 50.0, color);
+            }
+            return;
+        }
+        self.fighters[d].set_pose(Pose::Hit, 0.45);
+        self.sfx(match kind {
+            AttackKind::LightHit => Sfx::Jab,
+            _ if last => Sfx::Kick,
+            _ => Sfx::Punch,
+        });
+        let heavy = last && kind == AttackKind::TripleKick;
+        self.burst(self.layout.fighter_x[d], hy, color, if heavy { 120.0 } else { 80.0 });
+        self.shake = if heavy { 0.35 } else { 0.15 };
+        if last {
+            self.text(format!("{}!  -{total}", kind.label()), x, y - 90.0 * s, 54.0, 0xFFFFFF);
         }
     }
 
@@ -672,13 +692,13 @@ mod tests {
     }
 
     #[test]
-    fn hizli_dogru_agir_tekme() {
+    fn hizli_dogru_uclu_tekme() {
         let mut g = game();
         run(&mut g, 0.5);
         let i = g.correct_index(0).unwrap();
         g.answer(0, i);
-        assert!(matches!(g.exchange, Exchange::BlockWindow { kind: AttackKind::HeavyKick, .. }));
-        run(&mut g, Difficulty::Kolay.tempo().block + ATTACK_TIME + 0.1);
+        assert!(matches!(g.exchange, Exchange::BlockWindow { kind: AttackKind::TripleKick, .. }));
+        run(&mut g, Difficulty::Kolay.tempo().block + AttackKind::TripleKick.duration() + 0.1);
         assert_eq!(g.fighters[1].hp, 100.0 - 18.0);
     }
 
@@ -691,7 +711,7 @@ mod tests {
         run(&mut g, 0.2);
         let j = g.correct_index(1).unwrap();
         g.answer(1, j);
-        run(&mut g, 1.0);
+        run(&mut g, 1.3);
         assert_eq!(g.fighters[1].hp, 100.0 - 4.0);
         assert_eq!(g.fighters[1].super_meter, 1);
     }
@@ -706,7 +726,7 @@ mod tests {
         assert_eq!(g.exchange, Exchange::Asking, "soru 12 saniyede kapanmamalı");
         let i = g.correct_index(0).unwrap();
         g.answer(0, i);
-        assert!(matches!(g.exchange, Exchange::BlockWindow { kind: AttackKind::QuickPunch, .. }));
+        assert!(matches!(g.exchange, Exchange::BlockWindow { kind: AttackKind::DoubleKick, .. }));
         run(&mut g, 0.9);
         let j = g.correct_index(1).unwrap();
         g.answer(1, j);
@@ -736,7 +756,7 @@ mod tests {
         assert_eq!(g.exchange, Exchange::Asking, "sersemken cevap kabul edilmemeli");
         run(&mut g, 1.6);
         g.answer(0, i);
-        assert!(matches!(g.exchange, Exchange::BlockWindow { kind: AttackKind::LightJab, .. }), "yanlıştan sonra yalnız hafif vuruş");
+        assert!(matches!(g.exchange, Exchange::BlockWindow { kind: AttackKind::LightHit, .. }), "yanlıştan sonra yalnız hafif vuruş");
     }
 
     #[test]
@@ -796,8 +816,8 @@ mod tests {
         g.answer(1, w);
         let i = g.correct_index(0).unwrap();
         g.answer(0, i);
-        run(&mut g, 1.2);
-        assert_eq!(g.cues, vec![Cue::Sfx(Sfx::Wrong), Cue::Sfx(Sfx::Correct), Cue::Say("Şimşek gibi!"), Cue::Sfx(Sfx::Kick)]);
+        run(&mut g, 1.4);
+        assert_eq!(g.cues, vec![Cue::Sfx(Sfx::Wrong), Cue::Sfx(Sfx::Correct), Cue::Say("Şimşek gibi!"), Cue::Sfx(Sfx::Punch), Cue::Sfx(Sfx::Punch), Cue::Sfx(Sfx::Kick)]);
     }
 
     #[test]

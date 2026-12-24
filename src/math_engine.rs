@@ -13,9 +13,9 @@ pub enum Difficulty {
 /// daha uzun sürer; aynı süreler Zor'da herkesi "yavaş" bırakırdı.
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub struct Tempo {
-    /// Bundan hızlı doğru cevap: AĞIR TEKME.
+    /// Bundan hızlı doğru cevap: ÜÇLÜ TEKME.
     pub heavy: f32,
-    /// Bundan hızlı (ya da eşit): HIZLI YUMRUK; daha yavaşı HAFİF VURUŞ.
+    /// Bundan hızlı (ya da eşit): ÇİFT TEKME; daha yavaşı HAFİF VURUŞ.
     pub quick: f32,
     /// İlk doğru cevaptan sonra rakibin blok yapabileceği süre.
     pub block: f32,

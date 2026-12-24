@@ -172,9 +172,9 @@ impl Canvas {
 
     /// Oyuncunun PNG pozunu ayak çapası `(x, floor)` olacak biçimde çizer;
     /// görsel yoksa `None`. Dönen dikdörtgen: (sol, üst, genişlik, yükseklik).
-    pub fn sprite_pose(&mut self, p: usize, pose: Pose, height: f32, mirror: bool, x: f32, floor: f32, white: f32) -> Option<(f32, f32, f32, f32)> {
+    pub fn sprite_pose(&mut self, p: usize, pose: Pose, t: f32, height: f32, mirror: bool, x: f32, floor: f32, white: f32) -> Option<(f32, f32, f32, f32)> {
         let set = self.sprites.get_mut(p)?.as_mut()?;
-        let pl = set.get(pose, height, mirror)?;
+        let pl = set.get(pose, t, height, mirror)?;
         let (px, py) = (x + pl.dx, floor + pl.dy);
         blit_tint(&mut self.pm, pl.pm, px.round() as i32, py.round() as i32, white);
         Some((px, py, pl.pm.width() as f32, pl.pm.height() as f32))
@@ -453,17 +453,6 @@ fn lerp(a: P, b: P, t: f32) -> P {
     (a.0 + (b.0 - a.0) * t, a.1 + (b.1 - a.1) * t)
 }
 
-/// Saldırının uzama eğrisi: hızlı çıkış, kısa tutuş, geri çekilme.
-pub fn attack_extension(t: f32) -> f32 {
-    if t < 0.2 {
-        t / 0.2
-    } else if t < 0.38 {
-        1.0
-    } else {
-        (1.0 - (t - 0.38) / 0.2).max(0.0)
-    }
-}
-
 fn skeleton(pose: Pose, t: f32, time: f32, phase: f32) -> Skel {
     let b = (time * 4.0 + phase).sin() * 1.2;
     let mut s = Skel {
@@ -486,7 +475,7 @@ fn skeleton(pose: Pose, t: f32, time: f32, phase: f32) -> Skel {
             s.hip.1 += 3.0 * k;
             s.neck = (s.neck.0 - 4.0 * k, s.neck.1 + 3.0 * k);
             s.head = (s.head.0 - 5.0 * k, s.head.1 + 3.0 * k);
-            if kind == AttackKind::HeavyKick {
+            if kind != AttackKind::LightHit {
                 s.f_knee = lerp(s.f_knee, (14.0, -36.0), k);
                 s.f_foot = lerp(s.f_foot, (6.0, -16.0), k);
             } else {
@@ -495,10 +484,12 @@ fn skeleton(pose: Pose, t: f32, time: f32, phase: f32) -> Skel {
             }
         }
         Pose::Attack(kind) => {
-            let e = attack_extension(t);
-            if kind == AttackKind::HeavyKick {
+            let (i, e) = kind.phase(t);
+            if kind != AttackKind::LightHit {
+                // Ardışık tekmeler farklı yükseklikte.
+                let foot = [(48.0, -58.0), (50.0, -44.0), (48.0, -74.0)][i as usize % 3];
                 s.f_knee = lerp(s.f_knee, (24.0, -46.0), e);
-                s.f_foot = lerp(s.f_foot, (48.0, -58.0), e);
+                s.f_foot = lerp(s.f_foot, foot, e);
                 s.neck = lerp(s.neck, (-6.0, -74.0), e);
                 s.head = lerp(s.head, (-9.0, -86.0), e);
                 s.hip = lerp(s.hip, (-2.0, -44.0), e);
@@ -695,13 +686,13 @@ pub fn draw_fighter(c: &mut Canvas, f: &Fighter, p: usize, x: f32, floor: f32, h
         Pose::WindUp(_) => {
             // Güç toplama parıltısı
             let r = (6.0 + (time * 20.0).sin() * 1.5) * u;
-            let p = if matches!(f.pose, Pose::WindUp(AttackKind::HeavyKick)) { ff } else { fh };
+            let p = if matches!(f.pose, Pose::WindUp(AttackKind::LightHit)) { fh } else { ff };
             c.ring(p.0, p.1, r + 4.0 * u, 2.0 * u, hexa(style.accent, 0.8));
         }
-        Pose::Attack(_) => {
-            let e = attack_extension(f.pose_t);
+        Pose::Attack(kind) => {
+            let e = kind.phase(f.pose_t).1;
             if e > 0.6 {
-                let p = if matches!(f.pose, Pose::Attack(AttackKind::HeavyKick)) { ff } else { fh };
+                let p = if kind == AttackKind::LightHit { fh } else { ff };
                 for i in 1..4 {
                     let d = i as f32 * 9.0 * u * facing;
                     c.circle(p.0 - d, p.1, (7.0 - i as f32 * 1.5) * u, hexa(0xFFFFFF, 0.35 / i as f32));
@@ -719,11 +710,16 @@ fn draw_fighter_sprite(c: &mut Canvas, f: &Fighter, p: usize, x: f32, floor: f32
     let lift = match f.pose {
         Pose::Idle => (time * 4.0 + phase).sin().abs() * 0.8 * u,
         Pose::Victory => (time * 5.0).sin().abs() * 9.0 * u,
+        // Üçlü tekmenin sonuncusu uçan tekme.
+        Pose::Attack(kind) => match kind.phase(f.pose_t) {
+            (2, ext) => ext * 16.0 * u,
+            _ => 0.0,
+        },
         _ => 0.0,
     };
     c.oval(x, floor + 2.0 * u, 26.0 * u, 5.0 * u, hexa(0x000000, 0.35));
     // Hazır görseller genelde ince yapılı: geometrik dövüşçüden biraz uzun çizilir.
-    let Some((_, top, _, _)) = c.sprite_pose(p, f.pose, height * 1.1, facing < 0.0, x, floor - lift, f.flash * 0.8) else {
+    let Some((_, top, _, _)) = c.sprite_pose(p, f.pose, f.pose_t, height * 1.1, facing < 0.0, x, floor - lift, f.flash * 0.8) else {
         return false;
     };
     let style = &STYLES[p];
@@ -760,7 +756,13 @@ fn draw_fighter_sprite(c: &mut Canvas, f: &Fighter, p: usize, x: f32, floor: f32
 /// darbe alanın geri savrulması (piksel, ağırlık birimiyle).
 pub fn fighter_offset(f: &Fighter) -> (f32, f32) {
     match f.pose {
-        Pose::Attack(_) => (attack_extension(f.pose_t), 0.0),
+        Pose::Attack(kind) => {
+            // Bir kez atılır, vuruşlar boyunca rakibin önünde kalır; tekmeler
+            // arasında hafifçe geri çekilir.
+            let (i, ext) = kind.phase(f.pose_t);
+            let tail = f.pose_t > kind.impact_at(kind.hits() - 1);
+            (if i == 0 || tail { ext } else { 0.88 + 0.12 * ext }, 0.0)
+        }
         Pose::Hit => (0.0, 16.0 * (1.0 - f.pose_t / 0.45).max(0.0)),
         _ => (0.0, 0.0),
     }

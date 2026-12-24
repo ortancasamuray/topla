@@ -24,14 +24,21 @@ use tiny_skia::{FilterQuality, Pixmap, PixmapPaint, Transform};
 
 use crate::combat::{AttackKind, Pose};
 
-const POSES: [&str; 10] = ["bekleme", "hazirlik", "tekme", "yumruk", "blok", "darbe", "sersem", "ozel", "zafer", "yorgun"];
+const POSES: [&str; 12] = ["bekleme", "hazirlik", "tekme", "tekme2", "ucantekme", "yumruk", "blok", "darbe", "sersem", "ozel", "zafer", "yorgun"];
 
-pub fn pose_file(p: Pose) -> &'static str {
+/// Pozun `t` anındaki görseli: çoklu tekmede her vuruşun karesi ayrıdır, arada
+/// ayak geri çekilir (`hazirlik`).
+pub fn pose_file(p: Pose, t: f32) -> &'static str {
     match p {
         Pose::Idle => "bekleme",
         Pose::WindUp(_) => "hazirlik",
-        Pose::Attack(AttackKind::HeavyKick) => "tekme",
-        Pose::Attack(_) => "yumruk",
+        Pose::Attack(AttackKind::LightHit) => "yumruk",
+        Pose::Attack(kind) => match kind.phase(t) {
+            (1.., ext) if ext < 0.6 && t < kind.impact_at(kind.hits() - 1) => "hazirlik",
+            (0, _) => "tekme",
+            (1, _) => "tekme2",
+            _ => "ucantekme",
+        },
         Pose::Block => "blok",
         Pose::Hit => "darbe",
         Pose::Stunned => "sersem",
@@ -44,7 +51,8 @@ pub fn pose_file(p: Pose) -> &'static str {
 /// Eksik pozun yerine sırayla denenecek pozlar (sonuncusu her zaman `bekleme`).
 fn fallbacks(name: &str) -> &'static [&'static str] {
     match name {
-        "yumruk" => &["tekme", "bekleme"],
+        "yumruk" | "tekme2" => &["tekme", "bekleme"],
+        "ucantekme" => &["ozel", "tekme", "bekleme"],
         "darbe" => &["sersem", "bekleme"],
         "sersem" => &["darbe", "bekleme"],
         "yorgun" => &["sersem", "darbe", "bekleme"],
@@ -180,23 +188,23 @@ impl SpriteSet {
     }
 
     /// Pozun, `height` boyuna ölçeklenmiş (ve gerekirse aynalanmış) hâli.
-    pub fn get(&mut self, pose: Pose, height: f32, mirror: bool) -> Option<Placed<'_>> {
-        let want = pose_file(pose);
+    pub fn get(&mut self, pose: Pose, t: f32, height: f32, mirror: bool) -> Option<Placed<'_>> {
+        let want = pose_file(pose, t);
         let name = std::iter::once(want).chain(fallbacks(want).iter().copied()).find(|n| self.raw.contains_key(n))?;
         let raw = self.raw.get(name)?;
         let hk = height.round().max(1.0) as u32;
         let key = (name, hk, mirror);
         if !self.scaled.contains_key(&key) {
-            if self.scaled.len() > 80 {
+            if self.scaled.len() > 96 {
                 self.scaled.clear();
             }
             let s = hk as f32 / self.ref_h;
             let w = ((raw.pm.width() as f32 * s).ceil() as u32).max(1);
             let h = ((raw.pm.height() as f32 * s).ceil() as u32).max(1);
             let mut pm = Pixmap::new(w, h)?;
-            let t = if mirror { Transform::from_row(-s, 0.0, 0.0, s, w as f32, 0.0) } else { Transform::from_scale(s, s) };
+            let tr = if mirror { Transform::from_row(-s, 0.0, 0.0, s, w as f32, 0.0) } else { Transform::from_scale(s, s) };
             let paint = PixmapPaint { quality: FilterQuality::Bicubic, ..Default::default() };
-            pm.draw_pixmap(0, 0, raw.pm.as_ref(), &paint, t, None);
+            pm.draw_pixmap(0, 0, raw.pm.as_ref(), &paint, tr, None);
             let ax = if mirror { w as f32 - raw.anchor_x * s } else { raw.anchor_x * s };
             self.scaled.insert(key, (pm, ax));
         }

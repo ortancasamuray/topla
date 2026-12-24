@@ -10,6 +10,7 @@ Doğru cevaba ilk dokunan oyuncunun karakteri saldırır. Sayıların basamak sa
 
 - Kolay: tek basamaklı, Orta: iki basamaklı, Zor: üç basamaklı sayılar
 - Süreler zorluğa göre ayarlanır; çeldiriciler unutulan elde gibi sık yapılan hatalardan gelir
+- Çabuk cevaba ÜÇLÜ TEKME, biraz yavaşına ÇİFT TEKME
 - Blok, süper göstergesi ve ÖZEL saldırı
 - Doğru cevaplara sesli övgü ve anonslar
 - MENÜ ekranın altında ortada (iki kez dokunma); düğmeler kenarlarda

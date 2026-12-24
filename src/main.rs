@@ -364,10 +364,22 @@ fn preview(dir: &str) -> Result<(), String> {
     step(&mut g, 0.2);
     save(&g, "03-sersem-ve-blok-penceresi")?;
     let block = g.tempo().block;
-    step(&mut g, block - 0.2 + game::IMPACT_AT + 0.05);
-    save(&g, "04-agir-tekme")?;
-    step(&mut g, 2.0);
-    // Blok örneği
+    let kind = combat::AttackKind::TripleKick;
+    step(&mut g, block - 0.2 + kind.impact_at(0) + 0.05);
+    save(&g, "04-tekme-1")?;
+    step(&mut g, 0.11);
+    save(&g, "04-tekme-ara")?;
+    step(&mut g, combat::KICK_GAP - 0.11);
+    save(&g, "04-tekme-2")?;
+    step(&mut g, combat::KICK_GAP);
+    save(&g, "04-tekme-3")?;
+    // Blok örneği: 2. oyuncunun sersemliği geçince
+    let ready = |g: &mut Game| {
+        while g.exchange != game::Exchange::Asking || g.fighters.iter().any(|f| f.is_stunned()) {
+            g.update(1.0 / 60.0);
+        }
+    };
+    ready(&mut g);
     if let Some(i) = g.correct_index(1) {
         g.answer(1, i);
     }
@@ -377,7 +389,9 @@ fn preview(dir: &str) -> Result<(), String> {
     }
     step(&mut g, 0.1);
     save(&g, "05-blok")?;
-    step(&mut g, 1.5);
+    step(&mut g, block + 2.0 * combat::KICK_GAP);
+    save(&g, "05-bloklu-uclu")?;
+    ready(&mut g);
     g.debug_fill_super(0);
     step(&mut g, 0.2);
     save(&g, "06-ozel-hazir")?;
@@ -423,9 +437,9 @@ fn sample_sprites(dir: &str) -> Result<(), String> {
     let mut c = Canvas::new(1024, 1024, TextEngine::load()?);
     let poses = [
         (Pose::Idle, 0.0),
-        (Pose::WindUp(AttackKind::QuickPunch), 0.3),
-        (Pose::Attack(AttackKind::HeavyKick), 0.25),
-        (Pose::Attack(AttackKind::QuickPunch), 0.25),
+        (Pose::WindUp(AttackKind::DoubleKick), 0.3),
+        (Pose::Attack(AttackKind::TripleKick), 0.25),
+        (Pose::Attack(AttackKind::LightHit), 0.25),
         (Pose::Block, 0.0),
         (Pose::Hit, 0.1),
         (Pose::Stunned, 0.0),
@@ -441,7 +455,7 @@ fn sample_sprites(dir: &str) -> Result<(), String> {
         // Yıldız/kalkan gibi efektler oyunda üstüne ayrıca çizilir; burada
         // yalnız gövde olsun diye bekleme anında (time = 0) çizilir.
         render::draw_fighter(&mut c, &f, 0, 430.0, 960.0, 700.0, 1.0, 0.0, 0.0);
-        let path = format!("{out}/{}.png", sprite::pose_file(pose));
+        let path = format!("{out}/{}.png", sprite::pose_file(pose, t));
         c.save_png(&path)?;
         println!("{path}");
     }

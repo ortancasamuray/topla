@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Toplama Dövüşü
+Name[tr]=Toplama Dövüşü
+GenericName=Toplama Oyunu
+GenericName[tr]=Toplama Oyunu
+Comment=İki kişilik, dokunmatik tahta için toplama dövüşü oyunu
+Comment[tr]=İki kişilik, dokunmatik tahta için toplama dövüşü oyunu
+Exec=topla
+Icon=topla
+Categories=Game;Education;Math;
+Keywords=toplama;matematik;oyun;tahta;
+StartupNotify=true
+StartupWMClass=topla

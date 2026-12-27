@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: gl\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "PATADA TRIPLA"
+
+msgid "ÇİFT TEKME"
+msgstr "PATADA DOBRE"
+
+msgid "HAFİF VURUŞ"
+msgstr "GOLPE LEVE"
+
+msgid "ENERJİ DALGASI"
+msgstr "ONDA DE ENERXÍA"
+
+msgid "1. OYUNCU"
+msgstr "XOGADOR 1"
+
+msgid "2. OYUNCU"
+msgstr "XOGADOR 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "O xogador un gaña a rolda"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "O xogador dous gaña a rolda"
+
+msgid "Berabere!"
+msgstr "Empate!"
+
+msgid "{} {} sn"
+msgstr "{} {} s"
+
+msgid "BLOK!"
+msgstr "BLOQUEO!"
+
+msgid "Blok!"
+msgstr "Bloqueo!"
+
+msgid "SERSEMLEDİ!"
+msgstr "ATORDADO!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ONDA DE ENERXÍA!"
+
+msgid "Enerji dalgası!"
+msgstr "Onda de enerxía!"
+
+msgid "Dövüş!"
+msgstr "A loitar!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Gaña o xogador un!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Gaña o xogador dous!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "ACABOU O TEMPO — SEGUINTE PREGUNTA"
+
+msgid "BLOKLANDI  -{}"
+msgstr "BLOQUEADO  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "FIN DO TEMPO!"
+
+msgid "Süre bitti!"
+msgstr "Fin do tempo!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Tes que practicar máis!"
+
+msgid "TEBRİKLER!"
+msgstr "PARABÉNS!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Tes que practicar moito máis!"
+
+msgid "Toplama Dövüşü"
+msgstr "Duelo de sumas"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Versión {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Xogo de loita con sumas para dous en encerado táctil"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "É software libre: GNU GPL 3.0 ou posterior"
+
+msgid "Sistem dili"
+msgstr "Idioma do sistema"
+
+msgid "KAPAT"
+msgstr "PECHAR"
+
+msgid "KOLAY"
+msgstr "FÁCIL"
+
+msgid "ORTA"
+msgstr "MEDIO"
+
+msgid "ZOR"
+msgstr "DIFÍCIL"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Números dunha cifra"
+
+msgid "İki basamaklı sayılar"
+msgstr "Números de dúas cifras"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Números de tres cifras"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Non se atopou a letra grosa (cómpre o paquete fonts-dejavu-core)"
+
+msgid "Birinci tur"
+msgstr "Primeira rolda"
+
+msgid "İkinci tur"
+msgstr "Segunda rolda"
+
+msgid "Üçüncü tur"
+msgstr "Terceira rolda"
+
+msgid "Dördüncü tur"
+msgstr "Cuarta rolda"
+
+msgid "Beşinci tur"
+msgstr "Quinta rolda"
+
+msgid "Son tur"
+msgstr "Última rolda"
+
+msgid "Aferin!"
+msgstr "Ben feito!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Xenial!"
+
+msgid "Süpersin!"
+msgstr "Es incrible!"
+
+msgid "Çok güzel!"
+msgstr "Moi ben!"
+
+msgid "Tebrikler!"
+msgstr "Parabéns!"
+
+msgid "Şimşek gibi!"
+msgstr "Coma un raio!"
+
+msgid "Çok hızlısın!"
+msgstr "Que rapidez!"
+
+msgid "Müthiş refleks!"
+msgstr "Que reflexos!"
+
+msgid "İşte böyle!"
+msgstr "Así se fai!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Ves como podes?"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Imparable!"
+
+msgid "Seri devam ediyor!"
+msgstr "A xeira continúa!"
+
+msgid "Süper güç hazır!"
+msgstr "Superpoder listo!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SUPERPODER LISTO!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "ASÍ SE FAI!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "TI PODES!"
+
+msgid "DURDURULAMAZ!"
+msgstr "IMPARABLE!"
+
+msgid "SERİ DEVAM!"
+msgstr "SEGUE A XEIRA!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "COMA UN RAIO!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "QUE RAPIDEZ!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "QUE REFLEXOS!"
+
+msgid "AFERİN!"
+msgstr "BEN FEITO!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "XENIAL!"
+
+msgid "SÜPERSİN!"
+msgstr "ES INCRIBLE!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "MOI BEN!"
+
+msgid "KARATECİ"
+msgstr "KARATECA"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDISTA"
+
+msgid "MAVİ KARATECİ"
+msgstr "KARATECA AZUL"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "TAEKWONDISTA AZUL"
+
+msgid "SES: AÇIK"
+msgstr "SON: SI"
+
+msgid "SES: KAPALI"
+msgstr "SON: NON"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "ESCOLLE A TÚA PERSONAXE"
+
+msgid "GERİ"
+msgstr "ATRÁS"
+
+msgid "DÖVÜŞ!"
+msgstr "A LOITAR!"
+
+msgid "RAKİPTE"
+msgstr "OCUPADO"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "DUELO DE SUMAS"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Duelo para dous con sumas: toca e comeza!"
+
+msgid "ÇIKIŞ"
+msgstr "SAÍR"
+
+msgid "HAKKINDA"
+msgstr "SOBRE"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Metade esquerda, xogador 1; metade dereita, xogador 2.  Ataca quen toque antes a resposta correcta!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Acerto rápido: PATADA TRIPLA  •  Algo máis lento: PATADA DOBRE  •  Se o rival acerta xusto despois: BLOQUEO!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Fallo: quedas atordado   •   3 acertos seguidos: ATAQUE ESPECIAL   •   Gaña quen leve 2 roldas"
+
+msgid "SÜPER"
+msgstr "SÚPER"
+
+msgid "TUR {}"
+msgstr "ROLDA {}"
+
+msgid "TEKRAR"
+msgstr "OUTRA VEZ"
+
+msgid "EMİN MİSİN?"
+msgstr "SEGURO?"
+
+msgid "MENÜ"
+msgstr "MENÚ"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "RÁPIDO! RESPONDE PARA BLOQUEAR"
+
+msgid "SERSEMLEDİN!"
+msgstr "ESTÁS ATORDADO!"
+
+msgid "DOĞRU!"
+msgstr "CORRECTO!"
+
+msgid "ÖZEL"
+msgstr "ATAQUE"
+
+msgid "SALDIRI"
+msgstr "ESPECIAL"
+
+msgid "SON TUR"
+msgstr "ÚLTIMA ROLDA"
+
+msgid "TUR BİTTİ!"
+msgstr "FIN DA ROLDA!"
+
+msgid "{} TURU ALDI"
+msgstr "{} GAÑA A ROLDA"
+
+msgid "BERABERE!"
+msgstr "EMPATE!"
+
+msgid "{} KAZANDI!"
+msgstr "GAÑA {}!"
+
+msgid "Mod: {} ({})"
+msgstr "Modo: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Acertos: {}"
+
+msgid "Yanlış: {}"
+msgstr "Fallos: {}"
+
+msgid "Başarı: %{}"
+msgstr "Éxito: {} %"
+
+msgid "En uzun seri: {}"
+msgstr "Mellor xeira: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Máis rápida: {} s"
+
+msgid "En hızlı: —"
+msgstr "Máis rápida: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Non respondiches nunca!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Nin un só fallo!"
+
+msgid "Tekrar çalış:"
+msgstr "Repasa:"
+
+msgid "TEKRAR OYNA"
+msgstr "XOGAR OUTRA VEZ"
+
+msgid "ANA MENÜ"
+msgstr "MENÚ PRINCIPAL"
+
+msgid "Toplama Oyunu"
+msgstr "Xogo de sumas"

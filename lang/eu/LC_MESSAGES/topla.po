@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: eu\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "OSTIKO HIRUKOITZA"
+
+msgid "ÇİFT TEKME"
+msgstr "OSTIKO BIKOITZA"
+
+msgid "HAFİF VURUŞ"
+msgstr "KOLPE ARINA"
+
+msgid "ENERJİ DALGASI"
+msgstr "ENERGIA-UHINA"
+
+msgid "1. OYUNCU"
+msgstr "1. JOKALARIA"
+
+msgid "2. OYUNCU"
+msgstr "2. JOKALARIA"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Lehen jokalariak irabazi du txanda"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Bigarren jokalariak irabazi du txanda"
+
+msgid "Berabere!"
+msgstr "Berdinketa!"
+
+msgid "{} {} sn"
+msgstr "{} {} s"
+
+msgid "BLOK!"
+msgstr "BLOKEOA!"
+
+msgid "Blok!"
+msgstr "Blokeoa!"
+
+msgid "SERSEMLEDİ!"
+msgstr "ZORABIATUTA!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ENERGIA-UHINA!"
+
+msgid "Enerji dalgası!"
+msgstr "Energia-uhina!"
+
+msgid "Dövüş!"
+msgstr "Borrokara!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Lehen jokalariak irabazi du!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Bigarren jokalariak irabazi du!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "DENBORA AGORTU DA — HURRENGO GALDERA"
+
+msgid "BLOKLANDI  -{}"
+msgstr "BLOKEATUTA  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "DENBORA AMAITU DA!"
+
+msgid "Süre bitti!"
+msgstr "Denbora amaitu da!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Gehiago landu behar duzu!"
+
+msgid "TEBRİKLER!"
+msgstr "ZORIONAK!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Askoz gehiago landu behar duzu!"
+
+msgid "Toplama Dövüşü"
+msgstr "Batuketa-borroka"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "{} bertsioa"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Birentzako batuketa-borroka ukipen-arbelerako"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Software librea: GNU GPL 3.0 edo berriagoa"
+
+msgid "Sistem dili"
+msgstr "Sistemaren hizkuntza"
+
+msgid "KAPAT"
+msgstr "ITXI"
+
+msgid "KOLAY"
+msgstr "ERRAZA"
+
+msgid "ORTA"
+msgstr "ERTAINA"
+
+msgid "ZOR"
+msgstr "ZAILA"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Zifra bateko zenbakiak"
+
+msgid "İki basamaklı sayılar"
+msgstr "Bi zifrako zenbakiak"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Hiru zifrako zenbakiak"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Ez da letra lodirik aurkitu (fonts-dejavu-core paketea behar da)"
+
+msgid "Birinci tur"
+msgstr "Lehen txanda"
+
+msgid "İkinci tur"
+msgstr "Bigarren txanda"
+
+msgid "Üçüncü tur"
+msgstr "Hirugarren txanda"
+
+msgid "Dördüncü tur"
+msgstr "Laugarren txanda"
+
+msgid "Beşinci tur"
+msgstr "Bosgarren txanda"
+
+msgid "Son tur"
+msgstr "Azken txanda"
+
+msgid "Aferin!"
+msgstr "Ongi egina!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Bikain!"
+
+msgid "Süpersin!"
+msgstr "Izugarria zara!"
+
+msgid "Çok güzel!"
+msgstr "Oso ondo!"
+
+msgid "Tebrikler!"
+msgstr "Zorionak!"
+
+msgid "Şimşek gibi!"
+msgstr "Tximista bezala!"
+
+msgid "Çok hızlısın!"
+msgstr "Zein azkarra!"
+
+msgid "Müthiş refleks!"
+msgstr "Zer erreflexuak!"
+
+msgid "İşte böyle!"
+msgstr "Horrela egiten da!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Ikusten? Badakizu!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Geldiezina zara!"
+
+msgid "Seri devam ediyor!"
+msgstr "Segidak aurrera darrai!"
+
+msgid "Süper güç hazır!"
+msgstr "Superboterea prest!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SUPERBOTEREA PREST!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "HORRELA EGITEN DA!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "BAI, AHAL DUZU!"
+
+msgid "DURDURULAMAZ!"
+msgstr "GELDIEZINA!"
+
+msgid "SERİ DEVAM!"
+msgstr "SEGIDAK DARRAI!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "TXIMISTA BEZALA!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "ZEIN AZKARRA!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "ZER ERREFLEXUAK!"
+
+msgid "AFERİN!"
+msgstr "ONGI EGINA!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "BIKAIN!"
+
+msgid "SÜPERSİN!"
+msgstr "IZUGARRIA ZARA!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "OSO ONDO!"
+
+msgid "KARATECİ"
+msgstr "KARATEKA"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDISTA"
+
+msgid "MAVİ KARATECİ"
+msgstr "KARATEKA URDINA"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "TAEKWONDISTA URDINA"
+
+msgid "SES: AÇIK"
+msgstr "SOINUA: BAI"
+
+msgid "SES: KAPALI"
+msgstr "SOINUA: EZ"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "AUKERATU PERTSONAIA"
+
+msgid "GERİ"
+msgstr "ATZERA"
+
+msgid "DÖVÜŞ!"
+msgstr "BORROKARA!"
+
+msgid "RAKİPTE"
+msgstr "HARTUTA"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "BATUKETA-BORROKA"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Batuketekin birentzako borroka — ukitu eta hasi!"
+
+msgid "ÇIKIŞ"
+msgstr "IRTEN"
+
+msgid "HAKKINDA"
+msgstr "HONI BURUZ"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Ezkerreko erdia 1. jokalariarena, eskuinekoa 2.arena.  Erantzun zuzena lehenik ukitzen duenak eraso egiten du!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Azkar asmatuta: OSTIKO HIRUKOITZA  •  Pixka bat motelago: OSTIKO BIKOITZA  •  Aurkariak berehala asmatzen badu: BLOKEOA!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Okerra: zorabiatuta geratzen zara   •   3 zuzen jarraian: ERASO BEREZIA   •   2 txanda irabazten dituenak irabazten du"
+
+msgid "SÜPER"
+msgstr "SUPER"
+
+msgid "TUR {}"
+msgstr "{}. TXANDA"
+
+msgid "TEKRAR"
+msgstr "BERRIRO"
+
+msgid "EMİN MİSİN?"
+msgstr "ZIUR?"
+
+msgid "MENÜ"
+msgstr "MENUA"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "AZKAR! ERANTZUN BLOKEATZEKO"
+
+msgid "SERSEMLEDİN!"
+msgstr "ZORABIATUTA ZAUDE!"
+
+msgid "DOĞRU!"
+msgstr "ZUZEN!"
+
+msgid "ÖZEL"
+msgstr "ERASO"
+
+msgid "SALDIRI"
+msgstr "BEREZIA"
+
+msgid "SON TUR"
+msgstr "AZKEN TXANDA"
+
+msgid "TUR BİTTİ!"
+msgstr "TXANDA AMAITU DA!"
+
+msgid "{} TURU ALDI"
+msgstr "{}(E)K IRABAZI DU TXANDA"
+
+msgid "BERABERE!"
+msgstr "BERDINKETA!"
+
+msgid "{} KAZANDI!"
+msgstr "{}(E)K IRABAZI DU!"
+
+msgid "Mod: {} ({})"
+msgstr "Modua: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Zuzenak: {}"
+
+msgid "Yanlış: {}"
+msgstr "Okerrak: {}"
+
+msgid "Başarı: %{}"
+msgstr "Arrakasta: % {}"
+
+msgid "En uzun seri: {}"
+msgstr "Segidarik luzeena: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Azkarrena: {} s"
+
+msgid "En hızlı: —"
+msgstr "Azkarrena: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Ez duzu inoiz erantzun!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Hutsik ere ez!"
+
+msgid "Tekrar çalış:"
+msgstr "Berriz landu:"
+
+msgid "TEKRAR OYNA"
+msgstr "JOLASTU BERRIRO"
+
+msgid "ANA MENÜ"
+msgstr "MENU NAGUSIA"
+
+msgid "Toplama Oyunu"
+msgstr "Batuketa-jokoa"

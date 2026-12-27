@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "3단 발차기"
+
+msgid "ÇİFT TEKME"
+msgstr "2단 발차기"
+
+msgid "HAFİF VURUŞ"
+msgstr "가벼운 타격"
+
+msgid "ENERJİ DALGASI"
+msgstr "에너지 파동"
+
+msgid "1. OYUNCU"
+msgstr "플레이어 1"
+
+msgid "2. OYUNCU"
+msgstr "플레이어 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "첫 번째 플레이어가 라운드를 이겼습니다"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "두 번째 플레이어가 라운드를 이겼습니다"
+
+msgid "Berabere!"
+msgstr "무승부!"
+
+msgid "{} {} sn"
+msgstr "{} {}초"
+
+msgid "BLOK!"
+msgstr "방어!"
+
+msgid "Blok!"
+msgstr "방어!"
+
+msgid "SERSEMLEDİ!"
+msgstr "기절!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "에너지 파동!"
+
+msgid "Enerji dalgası!"
+msgstr "에너지 파동!"
+
+msgid "Dövüş!"
+msgstr "시작!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "첫 번째 플레이어 승리!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "두 번째 플레이어 승리!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "시간 끝 — 다음 문제"
+
+msgid "BLOKLANDI  -{}"
+msgstr "방어함  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "시간이 끝났습니다!"
+
+msgid "Süre bitti!"
+msgstr "시간이 끝났습니다!"
+
+msgid "Çok çalışmalısın!"
+msgstr "연습이 필요해요!"
+
+msgid "TEBRİKLER!"
+msgstr "축하합니다!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "더 많이 연습해야 해요!"
+
+msgid "Toplama Dövüşü"
+msgstr "덧셈 대결"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "버전 {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "터치 칠판용 2인 덧셈 대결 게임"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "자유 소프트웨어: GNU GPL 3.0 이상"
+
+msgid "Sistem dili"
+msgstr "시스템 언어"
+
+msgid "KAPAT"
+msgstr "닫기"
+
+msgid "KOLAY"
+msgstr "쉬움"
+
+msgid "ORTA"
+msgstr "보통"
+
+msgid "ZOR"
+msgstr "어려움"
+
+msgid "Tek basamaklı sayılar"
+msgstr "한 자리 수"
+
+msgid "İki basamaklı sayılar"
+msgstr "두 자리 수"
+
+msgid "Üç basamaklı sayılar"
+msgstr "세 자리 수"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "굵은 글꼴을 찾을 수 없음 (fonts-dejavu-core 패키지 필요)"
+
+msgid "Birinci tur"
+msgstr "1라운드"
+
+msgid "İkinci tur"
+msgstr "2라운드"
+
+msgid "Üçüncü tur"
+msgstr "3라운드"
+
+msgid "Dördüncü tur"
+msgstr "4라운드"
+
+msgid "Beşinci tur"
+msgstr "5라운드"
+
+msgid "Son tur"
+msgstr "마지막 라운드"
+
+msgid "Aferin!"
+msgstr "잘했어요!"
+
+msgid "Bravo!"
+msgstr "브라보!"
+
+msgid "Harika!"
+msgstr "훌륭해요!"
+
+msgid "Süpersin!"
+msgstr "최고예요!"
+
+msgid "Çok güzel!"
+msgstr "아주 좋아요!"
+
+msgid "Tebrikler!"
+msgstr "축하합니다!"
+
+msgid "Şimşek gibi!"
+msgstr "번개 같아요!"
+
+msgid "Çok hızlısın!"
+msgstr "정말 빨라요!"
+
+msgid "Müthiş refleks!"
+msgstr "놀라운 반사 신경!"
+
+msgid "İşte böyle!"
+msgstr "바로 그거예요!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "봐요, 할 수 있잖아요!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "막을 수 없어요!"
+
+msgid "Seri devam ediyor!"
+msgstr "연속 정답이 이어집니다!"
+
+msgid "Süper güç hazır!"
+msgstr "슈퍼 파워 준비!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "슈퍼 파워 준비!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "바로 그거예요!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "할 수 있어요!"
+
+msgid "DURDURULAMAZ!"
+msgstr "막을 수 없어요!"
+
+msgid "SERİ DEVAM!"
+msgstr "연속 정답!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "번개 같아요!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "정말 빨라요!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "놀라운 반사 신경!"
+
+msgid "AFERİN!"
+msgstr "잘했어요!"
+
+msgid "BRAVO!"
+msgstr "브라보!"
+
+msgid "HARİKA!"
+msgstr "훌륭해요!"
+
+msgid "SÜPERSİN!"
+msgstr "최고예요!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "아주 좋아요!"
+
+msgid "KARATECİ"
+msgstr "가라테 선수"
+
+msgid "TEKVANDOCU"
+msgstr "태권도 선수"
+
+msgid "MAVİ KARATECİ"
+msgstr "파란 가라테 선수"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "파란 태권도 선수"
+
+msgid "SES: AÇIK"
+msgstr "소리: 켬"
+
+msgid "SES: KAPALI"
+msgstr "소리: 끔"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "캐릭터를 고르세요"
+
+msgid "GERİ"
+msgstr "뒤로"
+
+msgid "DÖVÜŞ!"
+msgstr "시작!"
+
+msgid "RAKİPTE"
+msgstr "상대가 선택함"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "덧셈 대결"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "덧셈으로 겨루는 2인 대결 — 터치해서 시작!"
+
+msgid "ÇIKIŞ"
+msgstr "나가기"
+
+msgid "HAKKINDA"
+msgstr "정보"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "왼쪽은 플레이어 1, 오른쪽은 플레이어 2.  정답을 먼저 터치한 사람이 공격합니다!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "빠른 정답: 3단 발차기  •  조금 느리면: 2단 발차기  •  상대가 바로 뒤에 맞히면: 방어!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "오답: 기절   •   3연속 정답: 특수 공격   •   2라운드를 먼저 이기면 승리"
+
+msgid "SÜPER"
+msgstr "슈퍼"
+
+msgid "TUR {}"
+msgstr "라운드 {}"
+
+msgid "TEKRAR"
+msgstr "다시"
+
+msgid "EMİN MİSİN?"
+msgstr "정말요?"
+
+msgid "MENÜ"
+msgstr "메뉴"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "빨리! 막으려면 답하세요"
+
+msgid "SERSEMLEDİN!"
+msgstr "기절했습니다!"
+
+msgid "DOĞRU!"
+msgstr "정답!"
+
+msgid "ÖZEL"
+msgstr "특수"
+
+msgid "SALDIRI"
+msgstr "공격"
+
+msgid "SON TUR"
+msgstr "마지막 라운드"
+
+msgid "TUR BİTTİ!"
+msgstr "라운드 종료!"
+
+msgid "{} TURU ALDI"
+msgstr "{} 라운드 승리"
+
+msgid "BERABERE!"
+msgstr "무승부!"
+
+msgid "{} KAZANDI!"
+msgstr "{} 승리!"
+
+msgid "Mod: {} ({})"
+msgstr "모드: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "정답: {}"
+
+msgid "Yanlış: {}"
+msgstr "오답: {}"
+
+msgid "Başarı: %{}"
+msgstr "성공률: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "최다 연속: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "최고 속도: {}초"
+
+msgid "En hızlı: —"
+msgstr "최고 속도: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "한 번도 답하지 않았어요!"
+
+msgid "Hiç yanlış yok!"
+msgstr "틀린 문제가 없어요!"
+
+msgid "Tekrar çalış:"
+msgstr "다시 연습:"
+
+msgid "TEKRAR OYNA"
+msgstr "다시 하기"
+
+msgid "ANA MENÜ"
+msgstr "메인 메뉴"
+
+msgid "Toplama Oyunu"
+msgstr "덧셈 게임"

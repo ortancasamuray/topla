@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ml\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "മൂന്ന് ചവിട്ട്"
+
+msgid "ÇİFT TEKME"
+msgstr "ഇരട്ട ചവിട്ട്"
+
+msgid "HAFİF VURUŞ"
+msgstr "നേരിയ അടി"
+
+msgid "ENERJİ DALGASI"
+msgstr "ഊർജ തരംഗം"
+
+msgid "1. OYUNCU"
+msgstr "കളിക്കാരൻ 1"
+
+msgid "2. OYUNCU"
+msgstr "കളിക്കാരൻ 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "ഒന്നാം കളിക്കാരൻ റൗണ്ട് നേടി"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "രണ്ടാം കളിക്കാരൻ റൗണ്ട് നേടി"
+
+msgid "Berabere!"
+msgstr "സമനില!"
+
+msgid "{} {} sn"
+msgstr "{} {} സെ."
+
+msgid "BLOK!"
+msgstr "തടഞ്ഞു!"
+
+msgid "Blok!"
+msgstr "തടഞ്ഞു!"
+
+msgid "SERSEMLEDİ!"
+msgstr "തലകറക്കം!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ഊർജ തരംഗം!"
+
+msgid "Enerji dalgası!"
+msgstr "ഊർജ തരംഗം!"
+
+msgid "Dövüş!"
+msgstr "പോരാട്ടം!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "ഒന്നാം കളിക്കാരൻ ജയിച്ചു!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "രണ്ടാം കളിക്കാരൻ ജയിച്ചു!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "സമയം കഴിഞ്ഞു — അടുത്ത ചോദ്യം"
+
+msgid "BLOKLANDI  -{}"
+msgstr "തടഞ്ഞു  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "സമയം തീർന്നു!"
+
+msgid "Süre bitti!"
+msgstr "സമയം തീർന്നു!"
+
+msgid "Çok çalışmalısın!"
+msgstr "പരിശീലിക്കണം!"
+
+msgid "TEBRİKLER!"
+msgstr "അഭിനന്ദനങ്ങൾ!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "കൂടുതൽ പരിശീലിക്കണം!"
+
+msgid "Toplama Dövüşü"
+msgstr "സങ്കലന പോര്"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "പതിപ്പ് {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "ടച്ച് ബോർഡിനായി രണ്ടുപേരുടെ സങ്കലന പോരാട്ട കളി"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "സ്വതന്ത്ര സോഫ്റ്റ്‌വെയർ: GNU GPL 3.0 അല്ലെങ്കിൽ പുതിയത്"
+
+msgid "Sistem dili"
+msgstr "സിസ്റ്റം ഭാഷ"
+
+msgid "KAPAT"
+msgstr "അടയ്ക്കുക"
+
+msgid "KOLAY"
+msgstr "എളുപ്പം"
+
+msgid "ORTA"
+msgstr "ഇടത്തരം"
+
+msgid "ZOR"
+msgstr "പ്രയാസം"
+
+msgid "Tek basamaklı sayılar"
+msgstr "ഒരക്ക സംഖ്യകൾ"
+
+msgid "İki basamaklı sayılar"
+msgstr "രണ്ടക്ക സംഖ്യകൾ"
+
+msgid "Üç basamaklı sayılar"
+msgstr "മൂന്നക്ക സംഖ്യകൾ"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "കട്ടിയുള്ള ഫോണ്ട് കണ്ടെത്തിയില്ല (fonts-dejavu-core പാക്കേജ് വേണം)"
+
+msgid "Birinci tur"
+msgstr "ഒന്നാം റൗണ്ട്"
+
+msgid "İkinci tur"
+msgstr "രണ്ടാം റൗണ്ട്"
+
+msgid "Üçüncü tur"
+msgstr "മൂന്നാം റൗണ്ട്"
+
+msgid "Dördüncü tur"
+msgstr "നാലാം റൗണ്ട്"
+
+msgid "Beşinci tur"
+msgstr "അഞ്ചാം റൗണ്ട്"
+
+msgid "Son tur"
+msgstr "അവസാന റൗണ്ട്"
+
+msgid "Aferin!"
+msgstr "കൊള്ളാം!"
+
+msgid "Bravo!"
+msgstr "ഭേഷ്!"
+
+msgid "Harika!"
+msgstr "ഗംഭീരം!"
+
+msgid "Süpersin!"
+msgstr "നിങ്ങൾ സൂപ്പർ!"
+
+msgid "Çok güzel!"
+msgstr "വളരെ നന്നായി!"
+
+msgid "Tebrikler!"
+msgstr "അഭിനന്ദനങ്ങൾ!"
+
+msgid "Şimşek gibi!"
+msgstr "മിന്നൽ പോലെ!"
+
+msgid "Çok hızlısın!"
+msgstr "എന്തൊരു വേഗം!"
+
+msgid "Müthiş refleks!"
+msgstr "എന്തൊരു ചടുലത!"
+
+msgid "İşte böyle!"
+msgstr "അങ്ങനെ തന്നെ!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "കണ്ടോ, നിങ്ങൾക്ക് കഴിയും!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "നിങ്ങളെ തടയാനാവില്ല!"
+
+msgid "Seri devam ediyor!"
+msgstr "തുടർച്ച നീളുന്നു!"
+
+msgid "Süper güç hazır!"
+msgstr "മഹാശക്തി തയ്യാർ!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "മഹാശക്തി തയ്യാർ!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "അങ്ങനെ തന്നെ!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "നിങ്ങൾക്ക് കഴിയും!"
+
+msgid "DURDURULAMAZ!"
+msgstr "തടയാനാവില്ല!"
+
+msgid "SERİ DEVAM!"
+msgstr "തുടർച്ച നീളുന്നു!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "മിന്നൽ പോലെ!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "എന്തൊരു വേഗം!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "എന്തൊരു ചടുലത!"
+
+msgid "AFERİN!"
+msgstr "കൊള്ളാം!"
+
+msgid "BRAVO!"
+msgstr "ഭേഷ്!"
+
+msgid "HARİKA!"
+msgstr "ഗംഭീരം!"
+
+msgid "SÜPERSİN!"
+msgstr "നിങ്ങൾ സൂപ്പർ!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "വളരെ നന്നായി!"
+
+msgid "KARATECİ"
+msgstr "കരാട്ടെ താരം"
+
+msgid "TEKVANDOCU"
+msgstr "തായ്ക്വോണ്ടോ താരം"
+
+msgid "MAVİ KARATECİ"
+msgstr "നീല കരാട്ടെ താരം"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "നീല തായ്ക്വോണ്ടോ താരം"
+
+msgid "SES: AÇIK"
+msgstr "ശബ്ദം: ഓൺ"
+
+msgid "SES: KAPALI"
+msgstr "ശബ്ദം: ഓഫ്"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "കഥാപാത്രത്തെ തിരഞ്ഞെടുക്കൂ"
+
+msgid "GERİ"
+msgstr "പിന്നോട്ട്"
+
+msgid "DÖVÜŞ!"
+msgstr "പോരാട്ടം!"
+
+msgid "RAKİPTE"
+msgstr "എതിരാളിയുടെ പക്കൽ"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "സങ്കലന പോര്"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "സങ്കലനം കൊണ്ട് രണ്ടുപേരുടെ പോരാട്ടം — തൊട്ട് തുടങ്ങൂ!"
+
+msgid "ÇIKIŞ"
+msgstr "നിർത്തുക"
+
+msgid "HAKKINDA"
+msgstr "ആമുഖം"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "ഇടതുപകുതി കളിക്കാരൻ 1, വലതുപകുതി കളിക്കാരൻ 2.  ശരിയുത്തരം ആദ്യം തൊടുന്നയാൾ ആക്രമിക്കും!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "വേഗം ശരി: മൂന്ന് ചവിട്ട്  •  അല്പം പതുക്കെ: ഇരട്ട ചവിട്ട്  •  എതിരാളി ഉടനെ പറഞ്ഞാൽ: തടയൽ!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "തെറ്റ്: നിങ്ങൾക്ക് തലകറക്കം   •   തുടർച്ചയായി 3 ശരി: പ്രത്യേക ആക്രമണം   •   2 റൗണ്ട് നേടുന്നയാൾ ജയിക്കും"
+
+msgid "SÜPER"
+msgstr "സൂപ്പർ"
+
+msgid "TUR {}"
+msgstr "റൗണ്ട് {}"
+
+msgid "TEKRAR"
+msgstr "വീണ്ടും"
+
+msgid "EMİN MİSİN?"
+msgstr "ഉറപ്പാണോ?"
+
+msgid "MENÜ"
+msgstr "മെനു"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "വേഗം! തടയാൻ ഉത്തരം പറയൂ"
+
+msgid "SERSEMLEDİN!"
+msgstr "നിങ്ങൾക്ക് തലകറക്കം!"
+
+msgid "DOĞRU!"
+msgstr "ശരി!"
+
+msgid "ÖZEL"
+msgstr "പ്രത്യേക"
+
+msgid "SALDIRI"
+msgstr "ആക്രമണം"
+
+msgid "SON TUR"
+msgstr "അവസാന റൗണ്ട്"
+
+msgid "TUR BİTTİ!"
+msgstr "റൗണ്ട് കഴിഞ്ഞു!"
+
+msgid "{} TURU ALDI"
+msgstr "{} റൗണ്ട് നേടി"
+
+msgid "BERABERE!"
+msgstr "സമനില!"
+
+msgid "{} KAZANDI!"
+msgstr "{} ജയിച്ചു!"
+
+msgid "Mod: {} ({})"
+msgstr "മോഡ്: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "ശരി: {}"
+
+msgid "Yanlış: {}"
+msgstr "തെറ്റ്: {}"
+
+msgid "Başarı: %{}"
+msgstr "വിജയം: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "ഏറ്റവും നീണ്ട തുടർച്ച: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "ഏറ്റവും വേഗം: {} സെ."
+
+msgid "En hızlı: —"
+msgstr "ഏറ്റവും വേഗം: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "നിങ്ങൾ ഉത്തരമേ പറഞ്ഞില്ല!"
+
+msgid "Hiç yanlış yok!"
+msgstr "ഒരു തെറ്റുപോലുമില്ല!"
+
+msgid "Tekrar çalış:"
+msgstr "വീണ്ടും പരിശീലിക്കുക:"
+
+msgid "TEKRAR OYNA"
+msgstr "വീണ്ടും കളിക്കുക"
+
+msgid "ANA MENÜ"
+msgstr "പ്രധാന മെനു"
+
+msgid "Toplama Oyunu"
+msgstr "സങ്കലന കളി"

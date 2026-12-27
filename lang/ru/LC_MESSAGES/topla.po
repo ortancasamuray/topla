@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "ТРОЙНОЙ ПИНОК"
+
+msgid "ÇİFT TEKME"
+msgstr "ДВОЙНОЙ ПИНОК"
+
+msgid "HAFİF VURUŞ"
+msgstr "ЛЁГКИЙ УДАР"
+
+msgid "ENERJİ DALGASI"
+msgstr "ВОЛНА ЭНЕРГИИ"
+
+msgid "1. OYUNCU"
+msgstr "ИГРОК 1"
+
+msgid "2. OYUNCU"
+msgstr "ИГРОК 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Первый игрок берёт раунд"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Второй игрок берёт раунд"
+
+msgid "Berabere!"
+msgstr "Ничья!"
+
+msgid "{} {} sn"
+msgstr "{} {} с"
+
+msgid "BLOK!"
+msgstr "БЛОК!"
+
+msgid "Blok!"
+msgstr "Блок!"
+
+msgid "SERSEMLEDİ!"
+msgstr "ОГЛУШЕНИЕ!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ВОЛНА ЭНЕРГИИ!"
+
+msgid "Enerji dalgası!"
+msgstr "Волна энергии!"
+
+msgid "Dövüş!"
+msgstr "Бой!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Победил первый игрок!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Победил второй игрок!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "ВРЕМЯ ВЫШЛО — СЛЕДУЮЩИЙ ВОПРОС"
+
+msgid "BLOKLANDI  -{}"
+msgstr "БЛОК  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "ВРЕМЯ ВЫШЛО!"
+
+msgid "Süre bitti!"
+msgstr "Время вышло!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Нужно больше заниматься!"
+
+msgid "TEBRİKLER!"
+msgstr "ПОЗДРАВЛЯЕМ!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Нужно заниматься ещё больше!"
+
+msgid "Toplama Dövüşü"
+msgstr "Битва сложения"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Версия {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Бой на сложение на двоих для сенсорной доски"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Свободная программа: GNU GPL 3.0 или новее"
+
+msgid "Sistem dili"
+msgstr "Язык системы"
+
+msgid "KAPAT"
+msgstr "ЗАКРЫТЬ"
+
+msgid "KOLAY"
+msgstr "ЛЕГКО"
+
+msgid "ORTA"
+msgstr "СРЕДНЕ"
+
+msgid "ZOR"
+msgstr "ТРУДНО"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Однозначные числа"
+
+msgid "İki basamaklı sayılar"
+msgstr "Двузначные числа"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Трёхзначные числа"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Жирный шрифт не найден (нужен пакет fonts-dejavu-core)"
+
+msgid "Birinci tur"
+msgstr "Раунд первый"
+
+msgid "İkinci tur"
+msgstr "Раунд второй"
+
+msgid "Üçüncü tur"
+msgstr "Раунд третий"
+
+msgid "Dördüncü tur"
+msgstr "Раунд четвёртый"
+
+msgid "Beşinci tur"
+msgstr "Раунд пятый"
+
+msgid "Son tur"
+msgstr "Последний раунд"
+
+msgid "Aferin!"
+msgstr "Молодец!"
+
+msgid "Bravo!"
+msgstr "Браво!"
+
+msgid "Harika!"
+msgstr "Отлично!"
+
+msgid "Süpersin!"
+msgstr "Ты супер!"
+
+msgid "Çok güzel!"
+msgstr "Очень хорошо!"
+
+msgid "Tebrikler!"
+msgstr "Поздравляем!"
+
+msgid "Şimşek gibi!"
+msgstr "Как молния!"
+
+msgid "Çok hızlısın!"
+msgstr "Очень быстро!"
+
+msgid "Müthiş refleks!"
+msgstr "Отличная реакция!"
+
+msgid "İşte böyle!"
+msgstr "Вот так!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Видишь, у тебя получается!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Тебя не остановить!"
+
+msgid "Seri devam ediyor!"
+msgstr "Серия продолжается!"
+
+msgid "Süper güç hazır!"
+msgstr "Суперсила готова!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "СУПЕРСИЛА ГОТОВА!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "ВОТ ТАК!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "У ТЕБЯ ПОЛУЧИТСЯ!"
+
+msgid "DURDURULAMAZ!"
+msgstr "НЕ ОСТАНОВИТЬ!"
+
+msgid "SERİ DEVAM!"
+msgstr "СЕРИЯ ИДЁТ!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "КАК МОЛНИЯ!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "ОЧЕНЬ БЫСТРО!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "ОТЛИЧНАЯ РЕАКЦИЯ!"
+
+msgid "AFERİN!"
+msgstr "МОЛОДЕЦ!"
+
+msgid "BRAVO!"
+msgstr "БРАВО!"
+
+msgid "HARİKA!"
+msgstr "ОТЛИЧНО!"
+
+msgid "SÜPERSİN!"
+msgstr "ТЫ СУПЕР!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "ОЧЕНЬ ХОРОШО!"
+
+msgid "KARATECİ"
+msgstr "КАРАТИСТ"
+
+msgid "TEKVANDOCU"
+msgstr "ТХЭКВОНДИСТ"
+
+msgid "MAVİ KARATECİ"
+msgstr "СИНИЙ КАРАТИСТ"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "СИНИЙ ТХЭКВОНДИСТ"
+
+msgid "SES: AÇIK"
+msgstr "ЗВУК: ВКЛ"
+
+msgid "SES: KAPALI"
+msgstr "ЗВУК: ВЫКЛ"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "ВЫБЕРИ ПЕРСОНАЖА"
+
+msgid "GERİ"
+msgstr "НАЗАД"
+
+msgid "DÖVÜŞ!"
+msgstr "БОЙ!"
+
+msgid "RAKİPTE"
+msgstr "ЗАНЯТ"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "БИТВА СЛОЖЕНИЯ"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Бой на двоих со сложением — коснись и начинай!"
+
+msgid "ÇIKIŞ"
+msgstr "ВЫХОД"
+
+msgid "HAKKINDA"
+msgstr "О ПРОГРАММЕ"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Левая половина — игрок 1, правая — игрок 2.  Кто первым коснётся верного ответа, тот атакует!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Быстро и верно: ТРОЙНОЙ ПИНОК  •  Чуть медленнее: ДВОЙНОЙ ПИНОК  •  Соперник ответил сразу следом: БЛОК!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Ошибка: ты оглушён   •   3 верных подряд: ОСОБАЯ АТАКА   •   Побеждает взявший 2 раунда"
+
+msgid "SÜPER"
+msgstr "СУПЕР"
+
+msgid "TUR {}"
+msgstr "РАУНД {}"
+
+msgid "TEKRAR"
+msgstr "ЕЩЁ РАЗ"
+
+msgid "EMİN MİSİN?"
+msgstr "УВЕРЕНЫ?"
+
+msgid "MENÜ"
+msgstr "МЕНЮ"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "БЫСТРО! ОТВЕТЬ ДЛЯ БЛОКА"
+
+msgid "SERSEMLEDİN!"
+msgstr "ТЫ ОГЛУШЁН!"
+
+msgid "DOĞRU!"
+msgstr "ВЕРНО!"
+
+msgid "ÖZEL"
+msgstr "ОСОБАЯ"
+
+msgid "SALDIRI"
+msgstr "АТАКА"
+
+msgid "SON TUR"
+msgstr "ПОСЛЕДНИЙ РАУНД"
+
+msgid "TUR BİTTİ!"
+msgstr "РАУНД ОКОНЧЕН!"
+
+msgid "{} TURU ALDI"
+msgstr "{} БЕРЁТ РАУНД"
+
+msgid "BERABERE!"
+msgstr "НИЧЬЯ!"
+
+msgid "{} KAZANDI!"
+msgstr "{} ПОБЕЖДАЕТ!"
+
+msgid "Mod: {} ({})"
+msgstr "Режим: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Верно: {}"
+
+msgid "Yanlış: {}"
+msgstr "Неверно: {}"
+
+msgid "Başarı: %{}"
+msgstr "Успех: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "Лучшая серия: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Быстрейший: {} с"
+
+msgid "En hızlı: —"
+msgstr "Быстрейший: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Ни одного ответа!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Ни одной ошибки!"
+
+msgid "Tekrar çalış:"
+msgstr "Повтори:"
+
+msgid "TEKRAR OYNA"
+msgstr "ИГРАТЬ СНОВА"
+
+msgid "ANA MENÜ"
+msgstr "ГЛАВНОЕ МЕНЮ"
+
+msgid "Toplama Oyunu"
+msgstr "Игра «Сложение»"

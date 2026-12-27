@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: kn\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "ಮೂರು ಒದೆ"
+
+msgid "ÇİFT TEKME"
+msgstr "ಜೋಡಿ ಒದೆ"
+
+msgid "HAFİF VURUŞ"
+msgstr "ಹಗುರ ಹೊಡೆತ"
+
+msgid "ENERJİ DALGASI"
+msgstr "ಶಕ್ತಿ ಅಲೆ"
+
+msgid "1. OYUNCU"
+msgstr "ಆಟಗಾರ 1"
+
+msgid "2. OYUNCU"
+msgstr "ಆಟಗಾರ 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "ಮೊದಲ ಆಟಗಾರ ಸುತ್ತು ಗೆದ್ದರು"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "ಎರಡನೇ ಆಟಗಾರ ಸುತ್ತು ಗೆದ್ದರು"
+
+msgid "Berabere!"
+msgstr "ಸಮಬಲ!"
+
+msgid "{} {} sn"
+msgstr "{} {} ಸೆ."
+
+msgid "BLOK!"
+msgstr "ತಡೆ!"
+
+msgid "Blok!"
+msgstr "ತಡೆ!"
+
+msgid "SERSEMLEDİ!"
+msgstr "ತಲೆಸುತ್ತು!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ಶಕ್ತಿ ಅಲೆ!"
+
+msgid "Enerji dalgası!"
+msgstr "ಶಕ್ತಿ ಅಲೆ!"
+
+msgid "Dövüş!"
+msgstr "ಹೋರಾಟ!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "ಮೊದಲ ಆಟಗಾರ ಗೆದ್ದರು!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "ಎರಡನೇ ಆಟಗಾರ ಗೆದ್ದರು!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "ಸಮಯ ಮುಗಿಯಿತು — ಮುಂದಿನ ಪ್ರಶ್ನೆ"
+
+msgid "BLOKLANDI  -{}"
+msgstr "ತಡೆದರು  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "ಸಮಯ ಮುಗಿಯಿತು!"
+
+msgid "Süre bitti!"
+msgstr "ಸಮಯ ಮುಗಿಯಿತು!"
+
+msgid "Çok çalışmalısın!"
+msgstr "ಅಭ್ಯಾಸ ಮಾಡಬೇಕು!"
+
+msgid "TEBRİKLER!"
+msgstr "ಅಭಿನಂದನೆಗಳು!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "ಇನ್ನೂ ಹೆಚ್ಚು ಅಭ್ಯಾಸ ಮಾಡಬೇಕು!"
+
+msgid "Toplama Dövüşü"
+msgstr "ಸಂಕಲನ ಹೋರಾಟ"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "ಆವೃತ್ತಿ {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "ಟಚ್ ಬೋರ್ಡ್‌ಗಾಗಿ ಇಬ್ಬರ ಸಂಕಲನ ಹೋರಾಟದ ಆಟ"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "ಮುಕ್ತ ತಂತ್ರಾಂಶ: GNU GPL 3.0 ಅಥವಾ ನಂತರದ್ದು"
+
+msgid "Sistem dili"
+msgstr "ವ್ಯವಸ್ಥೆಯ ಭಾಷೆ"
+
+msgid "KAPAT"
+msgstr "ಮುಚ್ಚಿ"
+
+msgid "KOLAY"
+msgstr "ಸುಲಭ"
+
+msgid "ORTA"
+msgstr "ಮಧ್ಯಮ"
+
+msgid "ZOR"
+msgstr "ಕಠಿಣ"
+
+msgid "Tek basamaklı sayılar"
+msgstr "ಒಂದು ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳು"
+
+msgid "İki basamaklı sayılar"
+msgstr "ಎರಡು ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳು"
+
+msgid "Üç basamaklı sayılar"
+msgstr "ಮೂರು ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳು"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "ದಪ್ಪ ಅಕ್ಷರಶೈಲಿ ಸಿಗಲಿಲ್ಲ (fonts-dejavu-core ಪ್ಯಾಕೇಜ್ ಬೇಕು)"
+
+msgid "Birinci tur"
+msgstr "ಮೊದಲ ಸುತ್ತು"
+
+msgid "İkinci tur"
+msgstr "ಎರಡನೇ ಸುತ್ತು"
+
+msgid "Üçüncü tur"
+msgstr "ಮೂರನೇ ಸುತ್ತು"
+
+msgid "Dördüncü tur"
+msgstr "ನಾಲ್ಕನೇ ಸುತ್ತು"
+
+msgid "Beşinci tur"
+msgstr "ಐದನೇ ಸುತ್ತು"
+
+msgid "Son tur"
+msgstr "ಕೊನೆಯ ಸುತ್ತು"
+
+msgid "Aferin!"
+msgstr "ಶಭಾಷ್!"
+
+msgid "Bravo!"
+msgstr "ಭಲೇ!"
+
+msgid "Harika!"
+msgstr "ಅದ್ಭುತ!"
+
+msgid "Süpersin!"
+msgstr "ನೀವು ಸೂಪರ್!"
+
+msgid "Çok güzel!"
+msgstr "ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ!"
+
+msgid "Tebrikler!"
+msgstr "ಅಭಿನಂದನೆಗಳು!"
+
+msgid "Şimşek gibi!"
+msgstr "ಮಿಂಚಿನಂತೆ!"
+
+msgid "Çok hızlısın!"
+msgstr "ಎಷ್ಟು ವೇಗ!"
+
+msgid "Müthiş refleks!"
+msgstr "ಅದ್ಭುತ ಚುರುಕು!"
+
+msgid "İşte böyle!"
+msgstr "ಹಾಗೆಯೇ!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "ನೋಡಿ, ನಿಮಗೆ ಆಗುತ್ತದೆ!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "ನಿಮ್ಮನ್ನು ತಡೆಯಲಾಗದು!"
+
+msgid "Seri devam ediyor!"
+msgstr "ಸರಣಿ ಮುಂದುವರಿದಿದೆ!"
+
+msgid "Süper güç hazır!"
+msgstr "ಮಹಾಶಕ್ತಿ ಸಿದ್ಧ!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "ಮಹಾಶಕ್ತಿ ಸಿದ್ಧ!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "ಹಾಗೆಯೇ!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "ನಿಮಗೆ ಆಗುತ್ತದೆ!"
+
+msgid "DURDURULAMAZ!"
+msgstr "ತಡೆಯಲಾಗದು!"
+
+msgid "SERİ DEVAM!"
+msgstr "ಸರಣಿ ಮುಂದುವರಿದಿದೆ!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "ಮಿಂಚಿನಂತೆ!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "ಎಷ್ಟು ವೇಗ!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "ಅದ್ಭುತ ಚುರುಕು!"
+
+msgid "AFERİN!"
+msgstr "ಶಭಾಷ್!"
+
+msgid "BRAVO!"
+msgstr "ಭಲೇ!"
+
+msgid "HARİKA!"
+msgstr "ಅದ್ಭುತ!"
+
+msgid "SÜPERSİN!"
+msgstr "ನೀವು ಸೂಪರ್!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ!"
+
+msgid "KARATECİ"
+msgstr "ಕರಾಟೆ ಪಟು"
+
+msgid "TEKVANDOCU"
+msgstr "ಟೇಕ್ವಾಂಡೊ ಪಟು"
+
+msgid "MAVİ KARATECİ"
+msgstr "ನೀಲಿ ಕರಾಟೆ ಪಟು"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "ನೀಲಿ ಟೇಕ್ವಾಂಡೊ ಪಟು"
+
+msgid "SES: AÇIK"
+msgstr "ಧ್ವನಿ: ಆನ್"
+
+msgid "SES: KAPALI"
+msgstr "ಧ್ವನಿ: ಆಫ್"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "ನಿಮ್ಮ ಪಾತ್ರ ಆರಿಸಿ"
+
+msgid "GERİ"
+msgstr "ಹಿಂದೆ"
+
+msgid "DÖVÜŞ!"
+msgstr "ಹೋರಾಟ!"
+
+msgid "RAKİPTE"
+msgstr "ಎದುರಾಳಿ ಬಳಿ"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "ಸಂಕಲನ ಹೋರಾಟ"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "ಸಂಕಲನದೊಂದಿಗೆ ಇಬ್ಬರ ಹೋರಾಟ — ಮುಟ್ಟಿ ಆರಂಭಿಸಿ!"
+
+msgid "ÇIKIŞ"
+msgstr "ನಿರ್ಗಮಿಸಿ"
+
+msgid "HAKKINDA"
+msgstr "ಪರಿಚಯ"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "ಎಡ ಅರ್ಧ ಆಟಗಾರ 1, ಬಲ ಅರ್ಧ ಆಟಗಾರ 2.  ಸರಿ ಉತ್ತರ ಮೊದಲು ಮುಟ್ಟಿದವರು ದಾಳಿ ಮಾಡುತ್ತಾರೆ!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "ಬೇಗ ಸರಿ ಉತ್ತರ: ಮೂರು ಒದೆ  •  ಸ್ವಲ್ಪ ನಿಧಾನ: ಜೋಡಿ ಒದೆ  •  ಎದುರಾಳಿ ತಕ್ಷಣ ಹೇಳಿದರೆ: ತಡೆ!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "ತಪ್ಪು ಉತ್ತರ: ನಿಮಗೆ ತಲೆಸುತ್ತು   •   ಸತತ 3 ಸರಿ: ವಿಶೇಷ ದಾಳಿ   •   2 ಸುತ್ತು ಗೆದ್ದವರು ವಿಜೇತರು"
+
+msgid "SÜPER"
+msgstr "ಸೂಪರ್"
+
+msgid "TUR {}"
+msgstr "ಸುತ್ತು {}"
+
+msgid "TEKRAR"
+msgstr "ಮತ್ತೆ"
+
+msgid "EMİN MİSİN?"
+msgstr "ಖಚಿತವೇ?"
+
+msgid "MENÜ"
+msgstr "ಮೆನು"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "ಬೇಗ! ತಡೆಯಲು ಉತ್ತರಿಸಿ"
+
+msgid "SERSEMLEDİN!"
+msgstr "ನಿಮಗೆ ತಲೆಸುತ್ತು!"
+
+msgid "DOĞRU!"
+msgstr "ಸರಿ!"
+
+msgid "ÖZEL"
+msgstr "ವಿಶೇಷ"
+
+msgid "SALDIRI"
+msgstr "ದಾಳಿ"
+
+msgid "SON TUR"
+msgstr "ಕೊನೆಯ ಸುತ್ತು"
+
+msgid "TUR BİTTİ!"
+msgstr "ಸುತ್ತು ಮುಗಿಯಿತು!"
+
+msgid "{} TURU ALDI"
+msgstr "{} ಸುತ್ತು ಗೆದ್ದರು"
+
+msgid "BERABERE!"
+msgstr "ಸಮಬಲ!"
+
+msgid "{} KAZANDI!"
+msgstr "{} ಗೆದ್ದರು!"
+
+msgid "Mod: {} ({})"
+msgstr "ವಿಧಾನ: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "ಸರಿ: {}"
+
+msgid "Yanlış: {}"
+msgstr "ತಪ್ಪು: {}"
+
+msgid "Başarı: %{}"
+msgstr "ಯಶಸ್ಸು: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "ಅತಿ ಉದ್ದ ಸರಣಿ: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "ಅತಿ ವೇಗ: {} ಸೆ."
+
+msgid "En hızlı: —"
+msgstr "ಅತಿ ವೇಗ: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "ನೀವು ಉತ್ತರಿಸಲೇ ಇಲ್ಲ!"
+
+msgid "Hiç yanlış yok!"
+msgstr "ಒಂದೂ ತಪ್ಪಿಲ್ಲ!"
+
+msgid "Tekrar çalış:"
+msgstr "ಮತ್ತೆ ಅಭ್ಯಾಸ ಮಾಡಿ:"
+
+msgid "TEKRAR OYNA"
+msgstr "ಮತ್ತೆ ಆಡಿ"
+
+msgid "ANA MENÜ"
+msgstr "ಮುಖ್ಯ ಮೆನು"
+
+msgid "Toplama Oyunu"
+msgstr "ಸಂಕಲನ ಆಟ"

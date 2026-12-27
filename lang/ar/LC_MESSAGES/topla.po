@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "ركلة ثلاثية"
+
+msgid "ÇİFT TEKME"
+msgstr "ركلة مزدوجة"
+
+msgid "HAFİF VURUŞ"
+msgstr "ضربة خفيفة"
+
+msgid "ENERJİ DALGASI"
+msgstr "موجة طاقة"
+
+msgid "1. OYUNCU"
+msgstr "اللاعب 1"
+
+msgid "2. OYUNCU"
+msgstr "اللاعب 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "فاز اللاعب الأول بالجولة"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "فاز اللاعب الثاني بالجولة"
+
+msgid "Berabere!"
+msgstr "تعادل!"
+
+msgid "{} {} sn"
+msgstr "{} {} ث"
+
+msgid "BLOK!"
+msgstr "صدّ!"
+
+msgid "Blok!"
+msgstr "صدّ!"
+
+msgid "SERSEMLEDİ!"
+msgstr "دوار!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "موجة طاقة!"
+
+msgid "Enerji dalgası!"
+msgstr "موجة طاقة!"
+
+msgid "Dövüş!"
+msgstr "قتال!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "فاز اللاعب الأول!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "فاز اللاعب الثاني!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "انتهى الوقت — السؤال التالي"
+
+msgid "BLOKLANDI  -{}"
+msgstr "تم الصد  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "انتهى الوقت!"
+
+msgid "Süre bitti!"
+msgstr "انتهى الوقت!"
+
+msgid "Çok çalışmalısın!"
+msgstr "عليك أن تتدرب!"
+
+msgid "TEBRİKLER!"
+msgstr "تهانينا!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "عليك أن تتدرب أكثر!"
+
+msgid "Toplama Dövüşü"
+msgstr "مبارزة الجمع"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "الإصدار {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "لعبة مبارزة بالجمع للاعبين على السبورة اللمسية"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "برنامج حر: GNU GPL 3.0 أو أحدث"
+
+msgid "Sistem dili"
+msgstr "لغة النظام"
+
+msgid "KAPAT"
+msgstr "إغلاق"
+
+msgid "KOLAY"
+msgstr "سهل"
+
+msgid "ORTA"
+msgstr "متوسط"
+
+msgid "ZOR"
+msgstr "صعب"
+
+msgid "Tek basamaklı sayılar"
+msgstr "أعداد من رقم واحد"
+
+msgid "İki basamaklı sayılar"
+msgstr "أعداد من رقمين"
+
+msgid "Üç basamaklı sayılar"
+msgstr "أعداد من ثلاثة أرقام"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "لم يُعثر على خط عريض (يجب تثبيت الحزمة fonts-dejavu-core)"
+
+msgid "Birinci tur"
+msgstr "الجولة الأولى"
+
+msgid "İkinci tur"
+msgstr "الجولة الثانية"
+
+msgid "Üçüncü tur"
+msgstr "الجولة الثالثة"
+
+msgid "Dördüncü tur"
+msgstr "الجولة الرابعة"
+
+msgid "Beşinci tur"
+msgstr "الجولة الخامسة"
+
+msgid "Son tur"
+msgstr "الجولة الأخيرة"
+
+msgid "Aferin!"
+msgstr "أحسنت!"
+
+msgid "Bravo!"
+msgstr "برافو!"
+
+msgid "Harika!"
+msgstr "رائع!"
+
+msgid "Süpersin!"
+msgstr "أنت مذهل!"
+
+msgid "Çok güzel!"
+msgstr "جميل جدًا!"
+
+msgid "Tebrikler!"
+msgstr "تهانينا!"
+
+msgid "Şimşek gibi!"
+msgstr "كالبرق!"
+
+msgid "Çok hızlısın!"
+msgstr "ما أسرعك!"
+
+msgid "Müthiş refleks!"
+msgstr "ردة فعل مذهلة!"
+
+msgid "İşte böyle!"
+msgstr "هكذا تمامًا!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "أرأيت؟ أنت تستطيع!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "لا شيء يوقفك!"
+
+msgid "Seri devam ediyor!"
+msgstr "السلسلة مستمرة!"
+
+msgid "Süper güç hazır!"
+msgstr "القوة الخارقة جاهزة!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "القوة الخارقة جاهزة!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "هكذا تمامًا!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "أنت تستطيع!"
+
+msgid "DURDURULAMAZ!"
+msgstr "لا شيء يوقفك!"
+
+msgid "SERİ DEVAM!"
+msgstr "السلسلة مستمرة!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "كالبرق!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "ما أسرعك!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "ردة فعل مذهلة!"
+
+msgid "AFERİN!"
+msgstr "أحسنت!"
+
+msgid "BRAVO!"
+msgstr "برافو!"
+
+msgid "HARİKA!"
+msgstr "رائع!"
+
+msgid "SÜPERSİN!"
+msgstr "أنت مذهل!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "جميل جدًا!"
+
+msgid "KARATECİ"
+msgstr "لاعب الكاراتيه"
+
+msgid "TEKVANDOCU"
+msgstr "لاعب التايكواندو"
+
+msgid "MAVİ KARATECİ"
+msgstr "لاعب الكاراتيه الأزرق"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "لاعب التايكواندو الأزرق"
+
+msgid "SES: AÇIK"
+msgstr "الصوت: يعمل"
+
+msgid "SES: KAPALI"
+msgstr "الصوت: متوقف"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "اختر شخصيتك"
+
+msgid "GERİ"
+msgstr "رجوع"
+
+msgid "DÖVÜŞ!"
+msgstr "قتال!"
+
+msgid "RAKİPTE"
+msgstr "لدى الخصم"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "مبارزة الجمع"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "مبارزة للاعبين بالجمع — المس وابدأ!"
+
+msgid "ÇIKIŞ"
+msgstr "خروج"
+
+msgid "HAKKINDA"
+msgstr "حول"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "النصف الأيسر للاعب 1 والأيمن للاعب 2.  يهاجم من يلمس الإجابة الصحيحة أولًا!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "إجابة سريعة: ركلة ثلاثية  •  أبطأ قليلًا: ركلة مزدوجة  •  إن أجاب الخصم بعدك مباشرة: صدّ!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "إجابة خاطئة: يصيبك الدوار   •   3 صحيحة متتالية: هجوم خاص   •   يفوز من يكسب جولتين"
+
+msgid "SÜPER"
+msgstr "خارق"
+
+msgid "TUR {}"
+msgstr "الجولة {}"
+
+msgid "TEKRAR"
+msgstr "مجددًا"
+
+msgid "EMİN MİSİN?"
+msgstr "متأكد؟"
+
+msgid "MENÜ"
+msgstr "القائمة"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "أسرع! أجب لتصد الضربة"
+
+msgid "SERSEMLEDİN!"
+msgstr "أصابك الدوار!"
+
+msgid "DOĞRU!"
+msgstr "صحيح!"
+
+msgid "ÖZEL"
+msgstr "هجوم"
+
+msgid "SALDIRI"
+msgstr "خاص"
+
+msgid "SON TUR"
+msgstr "الجولة الأخيرة"
+
+msgid "TUR BİTTİ!"
+msgstr "انتهت الجولة!"
+
+msgid "{} TURU ALDI"
+msgstr "{} يفوز بالجولة"
+
+msgid "BERABERE!"
+msgstr "تعادل!"
+
+msgid "{} KAZANDI!"
+msgstr "{} يفوز!"
+
+msgid "Mod: {} ({})"
+msgstr "الوضع: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "الصحيحة: {}"
+
+msgid "Yanlış: {}"
+msgstr "الخاطئة: {}"
+
+msgid "Başarı: %{}"
+msgstr "النجاح: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "أطول سلسلة: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "الأسرع: {} ث"
+
+msgid "En hızlı: —"
+msgstr "الأسرع: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "لم تُجب أبدًا!"
+
+msgid "Hiç yanlış yok!"
+msgstr "دون أي خطأ!"
+
+msgid "Tekrar çalış:"
+msgstr "راجع مجددًا:"
+
+msgid "TEKRAR OYNA"
+msgstr "العب مجددًا"
+
+msgid "ANA MENÜ"
+msgstr "القائمة الرئيسية"
+
+msgid "Toplama Oyunu"
+msgstr "لعبة الجمع"

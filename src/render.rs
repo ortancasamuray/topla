@@ -5,6 +5,7 @@
 
 use std::collections::HashMap;
 
+use bacak_dil::yazi::Yazici;
 use tiny_skia::{
     Color, FillRule, GradientStop, LineCap, LineJoin, LinearGradient, Paint, Path, PathBuilder, Pixmap, Point,
     Rect as SkRect, SpreadMode, Stroke, Transform,
@@ -49,11 +50,8 @@ const FONT_PATHS: &[&str] = &[
     "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
 ];
 
-type Glyph = (fontdue::Metrics, Vec<u8>);
-
 pub struct TextEngine {
-    font: fontdue::Font,
-    cache: HashMap<(char, u32), Glyph>,
+    yazici: Yazici,
 }
 
 impl TextEngine {
@@ -61,24 +59,20 @@ impl TextEngine {
         for p in FONT_PATHS {
             if let Ok(bytes) = std::fs::read(p) {
                 if let Ok(font) = fontdue::Font::from_bytes(bytes, fontdue::FontSettings::default()) {
-                    return Ok(Self { font, cache: HashMap::new() });
+                    return Ok(Self { yazici: Yazici::yeni(font, true) });
                 }
             }
         }
         Err("Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)".into())
     }
 
-    fn glyph(&mut self, c: char, px: u32) -> &Glyph {
-        if self.cache.len() > 6000 {
-            self.cache.clear();
-        }
-        let font = &self.font;
-        self.cache.entry((c, px)).or_insert_with(|| font.rasterize(c, px as f32))
+    pub fn measure(&mut self, text: &str, px: f32) -> f32 {
+        self.yazici.hazirla(text, px).0.genislik
     }
 
-    pub fn measure(&mut self, text: &str, px: f32) -> f32 {
-        let size = px.round().max(1.0) as u32;
-        text.chars().map(|c| self.glyph(c, size).0.advance_width).sum()
+    /// `text`i `en` genişliğine sığan satırlara böler (çevrilmiş olmalı).
+    pub fn wrap(&mut self, text: &str, px: f32, en: f32) -> Vec<String> {
+        self.yazici.sar(text, px, en)
     }
 }
 
@@ -87,6 +81,7 @@ pub struct Canvas {
     pub text: TextEngine,
     /// Hazır çizilmiş parçalar (düğmeler, arka plan); boyut değişince silinir.
     cache: HashMap<String, Pixmap>,
+    lang: u32,
     /// Seçilebilen PNG karakterler (boşsa geometrik çizim).
     pub roster: Vec<Character>,
     /// Oyuncuların karakteri (`roster` sırası).
@@ -169,7 +164,7 @@ pub fn rrect_path(x: f32, y: f32, w: f32, h: f32, r: f32) -> Option<Path> {
 
 impl Canvas {
     pub fn new(w: u32, h: u32, text: TextEngine) -> Self {
-        Self { pm: Pixmap::new(w.max(1), h.max(1)).expect("tuval"), text, cache: HashMap::new(), roster: Vec::new(), pick: [0, 1] }
+        Self { pm: Pixmap::new(w.max(1), h.max(1)).expect("tuval"), text, cache: HashMap::new(), lang: 0, roster: Vec::new(), pick: [0, 1] }
     }
 
     pub fn has_sprite(&self, p: usize) -> bool {
@@ -187,6 +182,11 @@ impl Canvas {
     }
 
     fn ensure_cached(&mut self, key: &str, w: u32, h: u32, draw: impl FnOnce(&mut Canvas)) {
+        // Dil değişince üzerinde yazı olan bütün parçalar yeniden çizilir.
+        if self.lang != bacak_dil::surum() {
+            self.lang = bacak_dil::surum();
+            self.cache.clear();
+        }
         if self.cache.contains_key(key) {
             return;
         }
@@ -335,9 +335,9 @@ impl Canvas {
 
     /// Yazıyı `y` dikey merkezine hizalı çizer; genişliği döner.
     pub fn text(&mut self, s: &str, x: f32, y: f32, px: f32, c: Color, align: Align) -> f32 {
-        let size = px.round().max(1.0) as u32;
-        let w = self.text.measure(s, px);
-        let mut pen = match align {
+        let (line, size) = self.text.yazici.hazirla(s, px);
+        let (w, px) = (line.genislik, if size as f32 == px.round() { px } else { size as f32 });
+        let pen = match align {
             Align::Left => x,
             Align::Center => x - w / 2.0,
             Align::Right => x - w,
@@ -348,17 +348,17 @@ impl Canvas {
         let pw = self.pm.width() as i32;
         let ph = self.pm.height() as i32;
         let data = self.pm.data_mut();
-        for ch in s.chars() {
-            let (m, bmp) = self.text.glyph(ch, size);
-            let gx = (pen + m.xmin as f32).round() as i32;
-            let gy = (baseline - m.height as f32 - m.ymin as f32).round() as i32;
+        for g in &line.yerler {
+            let m = self.text.yazici.glif(g.font, g.glif, size);
+            let gx = (pen + g.x + m.xmin as f32).round() as i32;
+            let gy = (baseline - g.y - m.height as f32 - m.ymin as f32).round() as i32;
             for row in 0..m.height {
                 let yy = gy + row as i32;
                 if yy < 0 || yy >= ph {
                     continue;
                 }
                 for col in 0..m.width {
-                    let cov = bmp[row * m.width + col];
+                    let cov = m.bitmap[row * m.width + col];
                     if cov == 0 {
                         continue;
                     }
@@ -375,7 +375,6 @@ impl Canvas {
                     data[i + 3] = (255.0 * a + data[i + 3] as f32 * inv) as u8;
                 }
             }
-            pen += m.advance_width;
         }
         w
     }

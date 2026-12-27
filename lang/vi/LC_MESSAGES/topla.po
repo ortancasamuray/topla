@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "CÚ ĐÁ BA"
+
+msgid "ÇİFT TEKME"
+msgstr "CÚ ĐÁ ĐÔI"
+
+msgid "HAFİF VURUŞ"
+msgstr "ĐÒN NHẸ"
+
+msgid "ENERJİ DALGASI"
+msgstr "SÓNG NĂNG LƯỢNG"
+
+msgid "1. OYUNCU"
+msgstr "NGƯỜI CHƠI 1"
+
+msgid "2. OYUNCU"
+msgstr "NGƯỜI CHƠI 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Người chơi một thắng hiệp này"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Người chơi hai thắng hiệp này"
+
+msgid "Berabere!"
+msgstr "Hòa!"
+
+msgid "{} {} sn"
+msgstr "{} {} giây"
+
+msgid "BLOK!"
+msgstr "ĐỠ!"
+
+msgid "Blok!"
+msgstr "Đỡ!"
+
+msgid "SERSEMLEDİ!"
+msgstr "CHOÁNG!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "SÓNG NĂNG LƯỢNG!"
+
+msgid "Enerji dalgası!"
+msgstr "Sóng năng lượng!"
+
+msgid "Dövüş!"
+msgstr "Đấu!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Người chơi một thắng!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Người chơi hai thắng!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "HẾT GIỜ — CÂU TIẾP THEO"
+
+msgid "BLOKLANDI  -{}"
+msgstr "ĐÃ ĐỠ  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "HẾT GIỜ!"
+
+msgid "Süre bitti!"
+msgstr "Hết giờ!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Bạn cần luyện tập thêm!"
+
+msgid "TEBRİKLER!"
+msgstr "CHÚC MỪNG!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Bạn cần luyện tập nhiều hơn!"
+
+msgid "Toplama Dövüşü"
+msgstr "Đấu phép cộng"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Phiên bản {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Trò đấu phép cộng cho hai người trên bảng cảm ứng"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Phần mềm tự do: GNU GPL 3.0 trở lên"
+
+msgid "Sistem dili"
+msgstr "Ngôn ngữ hệ thống"
+
+msgid "KAPAT"
+msgstr "ĐÓNG"
+
+msgid "KOLAY"
+msgstr "DỄ"
+
+msgid "ORTA"
+msgstr "VỪA"
+
+msgid "ZOR"
+msgstr "KHÓ"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Số có một chữ số"
+
+msgid "İki basamaklı sayılar"
+msgstr "Số có hai chữ số"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Số có ba chữ số"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Không tìm thấy phông chữ đậm (cần gói fonts-dejavu-core)"
+
+msgid "Birinci tur"
+msgstr "Hiệp một"
+
+msgid "İkinci tur"
+msgstr "Hiệp hai"
+
+msgid "Üçüncü tur"
+msgstr "Hiệp ba"
+
+msgid "Dördüncü tur"
+msgstr "Hiệp bốn"
+
+msgid "Beşinci tur"
+msgstr "Hiệp năm"
+
+msgid "Son tur"
+msgstr "Hiệp cuối"
+
+msgid "Aferin!"
+msgstr "Giỏi lắm!"
+
+msgid "Bravo!"
+msgstr "Hoan hô!"
+
+msgid "Harika!"
+msgstr "Tuyệt vời!"
+
+msgid "Süpersin!"
+msgstr "Bạn thật siêu!"
+
+msgid "Çok güzel!"
+msgstr "Rất tốt!"
+
+msgid "Tebrikler!"
+msgstr "Chúc mừng!"
+
+msgid "Şimşek gibi!"
+msgstr "Nhanh như chớp!"
+
+msgid "Çok hızlısın!"
+msgstr "Bạn nhanh quá!"
+
+msgid "Müthiş refleks!"
+msgstr "Phản xạ tuyệt vời!"
+
+msgid "İşte böyle!"
+msgstr "Đúng thế!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Thấy chưa, bạn làm được!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Không ai cản nổi bạn!"
+
+msgid "Seri devam ediyor!"
+msgstr "Chuỗi thắng tiếp tục!"
+
+msgid "Süper güç hazır!"
+msgstr "Siêu năng lực sẵn sàng!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SIÊU NĂNG LỰC SẴN SÀNG!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "ĐÚNG THẾ!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "BẠN LÀM ĐƯỢC!"
+
+msgid "DURDURULAMAZ!"
+msgstr "KHÔNG AI CẢN NỔI!"
+
+msgid "SERİ DEVAM!"
+msgstr "CHUỖI TIẾP TỤC!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "NHANH NHƯ CHỚP!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "BẠN NHANH QUÁ!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "PHẢN XẠ TUYỆT VỜI!"
+
+msgid "AFERİN!"
+msgstr "GIỎI LẮM!"
+
+msgid "BRAVO!"
+msgstr "HOAN HÔ!"
+
+msgid "HARİKA!"
+msgstr "TUYỆT VỜI!"
+
+msgid "SÜPERSİN!"
+msgstr "BẠN THẬT SIÊU!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "RẤT TỐT!"
+
+msgid "KARATECİ"
+msgstr "VÕ SĨ KARATE"
+
+msgid "TEKVANDOCU"
+msgstr "VÕ SĨ TAEKWONDO"
+
+msgid "MAVİ KARATECİ"
+msgstr "VÕ SĨ KARATE XANH"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "VÕ SĨ TAEKWONDO XANH"
+
+msgid "SES: AÇIK"
+msgstr "ÂM THANH: BẬT"
+
+msgid "SES: KAPALI"
+msgstr "ÂM THANH: TẮT"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "CHỌN NHÂN VẬT"
+
+msgid "GERİ"
+msgstr "QUAY LẠI"
+
+msgid "DÖVÜŞ!"
+msgstr "ĐẤU!"
+
+msgid "RAKİPTE"
+msgstr "ĐÃ CÓ NGƯỜI CHỌN"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "ĐẤU PHÉP CỘNG"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Trận đấu phép cộng cho hai người — chạm để bắt đầu!"
+
+msgid "ÇIKIŞ"
+msgstr "THOÁT"
+
+msgid "HAKKINDA"
+msgstr "GIỚI THIỆU"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Nửa trái của người chơi 1, nửa phải của người chơi 2.  Ai chạm đáp án đúng trước sẽ tấn công!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Đúng và nhanh: CÚ ĐÁ BA  •  Chậm hơn một chút: CÚ ĐÁ ĐÔI  •  Đối thủ đáp đúng ngay sau đó: ĐỠ!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Sai: bạn bị choáng   •   Đúng 3 câu liền: ĐÒN ĐẶC BIỆT   •   Thắng 2 hiệp là thắng trận"
+
+msgid "SÜPER"
+msgstr "SIÊU"
+
+msgid "TUR {}"
+msgstr "HIỆP {}"
+
+msgid "TEKRAR"
+msgstr "LẠI"
+
+msgid "EMİN MİSİN?"
+msgstr "CHẮC CHƯA?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "NHANH! TRẢ LỜI ĐỂ ĐỠ"
+
+msgid "SERSEMLEDİN!"
+msgstr "BẠN BỊ CHOÁNG!"
+
+msgid "DOĞRU!"
+msgstr "ĐÚNG!"
+
+msgid "ÖZEL"
+msgstr "ĐÒN"
+
+msgid "SALDIRI"
+msgstr "ĐẶC BIỆT"
+
+msgid "SON TUR"
+msgstr "HIỆP CUỐI"
+
+msgid "TUR BİTTİ!"
+msgstr "HẾT HIỆP!"
+
+msgid "{} TURU ALDI"
+msgstr "{} THẮNG HIỆP"
+
+msgid "BERABERE!"
+msgstr "HÒA!"
+
+msgid "{} KAZANDI!"
+msgstr "{} THẮNG!"
+
+msgid "Mod: {} ({})"
+msgstr "Chế độ: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Đúng: {}"
+
+msgid "Yanlış: {}"
+msgstr "Sai: {}"
+
+msgid "Başarı: %{}"
+msgstr "Tỉ lệ đúng: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "Chuỗi dài nhất: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Nhanh nhất: {} giây"
+
+msgid "En hızlı: —"
+msgstr "Nhanh nhất: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Bạn chưa trả lời lần nào!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Không sai câu nào!"
+
+msgid "Tekrar çalış:"
+msgstr "Ôn lại:"
+
+msgid "TEKRAR OYNA"
+msgstr "CHƠI LẠI"
+
+msgid "ANA MENÜ"
+msgstr "MENU CHÍNH"
+
+msgid "Toplama Oyunu"
+msgstr "Trò chơi phép cộng"

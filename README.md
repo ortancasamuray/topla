@@ -20,7 +20,7 @@ Doğru cevaba ilk dokunan oyuncunun karakteri saldırır. Sayıların basamak sa
 ## Kurulum
 
 ```sh
-sudo apt install ./topla_0.1.0-3_amd64.deb
+sudo apt install ./topla_0.1.0-4_amd64.deb
 ```
 
 ## Derleme

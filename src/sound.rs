@@ -133,7 +133,12 @@ fn voice_dirs() -> Vec<std::path::PathBuf> {
 }
 
 /// Hazır kayıt varsa onu, yoksa espeak-ng ile üretilen sesi verir.
+/// Kayıtlar Türkçedir: başka dilde yalnız espeak-ng konuşur.
 fn load_phrase(text: &str, file: &str, dirs: &[std::path::PathBuf]) -> Option<(Clip, bool)> {
+    if bacak_dil::etkin() != "tr" {
+        let said = bacak_dil::tr(text);
+        return (said != text).then(|| speak(said)).flatten().map(|c| (c, false));
+    }
     for d in dirs {
         if let Ok(b) = std::fs::read(d.join(format!("{file}.wav"))) {
             if let Some(c) = parse_wav(&b) {
@@ -363,8 +368,12 @@ fn parse_wav(b: &[u8]) -> Option<Clip> {
 }
 
 fn speak(text: &str) -> Option<Clip> {
+    let voice = match bacak_dil::etkin() {
+        "zh_CN" | "zh_TW" => "cmn",
+        l => l,
+    };
     let out = std::process::Command::new("espeak-ng")
-        .args(["-v", "tr", "-s", "145", "-p", "45", "-a", "180", "--stdout", text])
+        .args(["-v", voice, "-s", "145", "-p", "45", "-a", "180", "--stdout", text])
         .output()
         .ok()?;
     if !out.status.success() {
@@ -381,6 +390,34 @@ pub struct Audio {
     voice: rodio::Sink,
     sfx: HashMap<Sfx, Arc<Vec<f32>>>,
     phrases: Arc<Mutex<HashMap<&'static str, Clip>>>,
+    lang: std::cell::Cell<u32>,
+}
+
+/// Anonsları arka planda, seçili dilde yükler.
+fn load_phrases(p: Arc<Mutex<HashMap<&'static str, Clip>>>) {
+    let lang = bacak_dil::surum();
+    p.lock().unwrap_or_else(|e| e.into_inner()).clear();
+    std::thread::spawn(move || {
+        let dirs = voice_dirs();
+        let (mut rec, mut tts) = (0, 0);
+        for (text, file) in PHRASES {
+            if bacak_dil::surum() != lang {
+                return;
+            }
+            if let Some((c, recorded)) = load_phrase(text, file, &dirs) {
+                p.lock().unwrap_or_else(|e| e.into_inner()).insert(text, c);
+                if recorded {
+                    rec += 1
+                } else {
+                    tts += 1
+                }
+            }
+        }
+        match (rec, tts) {
+            (0, 0) => eprintln!("topla: anons kaydı da espeak-ng de yok; anons kapalı"),
+            (r, t) => eprintln!("topla: anonslar: {r} hazır kayıt, {t} espeak-ng"),
+        }
+    });
 }
 
 impl Audio {
@@ -395,29 +432,14 @@ impl Audio {
         let voice = rodio::Sink::try_new(&handle).ok()?;
         let sfx = Sfx::ALL.iter().map(|&s| (s, Arc::new(synth(s)))).collect();
         let phrases: Arc<Mutex<HashMap<&'static str, Clip>>> = Arc::default();
-        let p = phrases.clone();
-        std::thread::spawn(move || {
-            let dirs = voice_dirs();
-            let (mut rec, mut tts) = (0, 0);
-            for (text, file) in PHRASES {
-                if let Some((c, recorded)) = load_phrase(text, file, &dirs) {
-                    p.lock().unwrap_or_else(|e| e.into_inner()).insert(text, c);
-                    if recorded {
-                        rec += 1
-                    } else {
-                        tts += 1
-                    }
-                }
-            }
-            match (rec, tts) {
-                (0, 0) => eprintln!("topla: anons kaydı da espeak-ng de yok; anons kapalı"),
-                (r, t) => eprintln!("topla: anonslar: {r} hazır kayıt, {t} espeak-ng"),
-            }
-        });
-        Some(Self { _stream: stream, handle, voice, sfx, phrases })
+        load_phrases(phrases.clone());
+        Some(Self { _stream: stream, handle, voice, sfx, phrases, lang: std::cell::Cell::new(bacak_dil::surum()) })
     }
 
     pub fn play(&self, cue: &Cue) {
+        if self.lang.replace(bacak_dil::surum()) != bacak_dil::surum() {
+            load_phrases(self.phrases.clone());
+        }
         match cue {
             Cue::Sfx(s) => {
                 if let Some(d) = self.sfx.get(s) {

@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ro\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "LOVITURĂ TRIPLĂ"
+
+msgid "ÇİFT TEKME"
+msgstr "LOVITURĂ DUBLĂ"
+
+msgid "HAFİF VURUŞ"
+msgstr "LOVITURĂ UȘOARĂ"
+
+msgid "ENERJİ DALGASI"
+msgstr "VAL DE ENERGIE"
+
+msgid "1. OYUNCU"
+msgstr "JUCĂTORUL 1"
+
+msgid "2. OYUNCU"
+msgstr "JUCĂTORUL 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Primul jucător câștigă runda"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Al doilea jucător câștigă runda"
+
+msgid "Berabere!"
+msgstr "Egalitate!"
+
+msgid "{} {} sn"
+msgstr "{} {} s"
+
+msgid "BLOK!"
+msgstr "BLOCAJ!"
+
+msgid "Blok!"
+msgstr "Blocaj!"
+
+msgid "SERSEMLEDİ!"
+msgstr "AMEȚIT!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "VAL DE ENERGIE!"
+
+msgid "Enerji dalgası!"
+msgstr "Val de energie!"
+
+msgid "Dövüş!"
+msgstr "La luptă!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "A câștigat primul jucător!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "A câștigat al doilea jucător!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "TIMP EXPIRAT — ÎNTREBAREA URMĂTOARE"
+
+msgid "BLOKLANDI  -{}"
+msgstr "BLOCAT  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "S-A TERMINAT TIMPUL!"
+
+msgid "Süre bitti!"
+msgstr "S-a terminat timpul!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Trebuie să exersezi!"
+
+msgid "TEBRİKLER!"
+msgstr "FELICITĂRI!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Trebuie să exersezi mai mult!"
+
+msgid "Toplama Dövüşü"
+msgstr "Duelul adunării"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Versiunea {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Joc de luptă cu adunări pentru doi, pe tablă tactilă"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Software liber: GNU GPL 3.0 sau ulterioară"
+
+msgid "Sistem dili"
+msgstr "Limba sistemului"
+
+msgid "KAPAT"
+msgstr "ÎNCHIDE"
+
+msgid "KOLAY"
+msgstr "UȘOR"
+
+msgid "ORTA"
+msgstr "MEDIU"
+
+msgid "ZOR"
+msgstr "GREU"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Numere de o cifră"
+
+msgid "İki basamaklı sayılar"
+msgstr "Numere de două cifre"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Numere de trei cifre"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Fontul aldin nu a fost găsit (pachetul fonts-dejavu-core trebuie instalat)"
+
+msgid "Birinci tur"
+msgstr "Prima rundă"
+
+msgid "İkinci tur"
+msgstr "A doua rundă"
+
+msgid "Üçüncü tur"
+msgstr "A treia rundă"
+
+msgid "Dördüncü tur"
+msgstr "A patra rundă"
+
+msgid "Beşinci tur"
+msgstr "A cincea rundă"
+
+msgid "Son tur"
+msgstr "Ultima rundă"
+
+msgid "Aferin!"
+msgstr "Bine lucrat!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Minunat!"
+
+msgid "Süpersin!"
+msgstr "Ești super!"
+
+msgid "Çok güzel!"
+msgstr "Foarte frumos!"
+
+msgid "Tebrikler!"
+msgstr "Felicitări!"
+
+msgid "Şimşek gibi!"
+msgstr "Ca fulgerul!"
+
+msgid "Çok hızlısın!"
+msgstr "Ce viteză!"
+
+msgid "Müthiş refleks!"
+msgstr "Ce reflexe!"
+
+msgid "İşte böyle!"
+msgstr "Chiar așa!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Vezi că poți?"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Ești de neoprit!"
+
+msgid "Seri devam ediyor!"
+msgstr "Seria continuă!"
+
+msgid "Süper güç hazır!"
+msgstr "Superputere gata!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SUPERPUTERE GATA!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "CHIAR AȘA!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "POȚI!"
+
+msgid "DURDURULAMAZ!"
+msgstr "DE NEOPRIT!"
+
+msgid "SERİ DEVAM!"
+msgstr "SERIA CONTINUĂ!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "CA FULGERUL!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "CE VITEZĂ!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "CE REFLEXE!"
+
+msgid "AFERİN!"
+msgstr "BINE LUCRAT!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "MINUNAT!"
+
+msgid "SÜPERSİN!"
+msgstr "EȘTI SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "FOARTE FRUMOS!"
+
+msgid "KARATECİ"
+msgstr "KARATIST"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDIST"
+
+msgid "MAVİ KARATECİ"
+msgstr "KARATIST ALBASTRU"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "TAEKWONDIST ALBASTRU"
+
+msgid "SES: AÇIK"
+msgstr "SUNET: DA"
+
+msgid "SES: KAPALI"
+msgstr "SUNET: NU"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "ALEGE-ȚI PERSONAJUL"
+
+msgid "GERİ"
+msgstr "ÎNAPOI"
+
+msgid "DÖVÜŞ!"
+msgstr "LA LUPTĂ!"
+
+msgid "RAKİPTE"
+msgstr "OCUPAT"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "DUELUL ADUNĂRII"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Duel în doi cu adunări — atinge și începe!"
+
+msgid "ÇIKIŞ"
+msgstr "IEȘIRE"
+
+msgid "HAKKINDA"
+msgstr "DESPRE"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Jumătatea stângă: jucătorul 1, cea dreaptă: jucătorul 2.  Atacă cine atinge primul răspunsul corect!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Corect și rapid: LOVITURĂ TRIPLĂ  •  Puțin mai lent: LOVITURĂ DUBLĂ  •  Dacă adversarul răspunde imediat după: BLOCAJ!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Greșeală: ești amețit   •   3 corecte la rând: ATAC SPECIAL   •   Câștigă cine ia 2 runde"
+
+msgid "SÜPER"
+msgstr "SUPER"
+
+msgid "TUR {}"
+msgstr "RUNDA {}"
+
+msgid "TEKRAR"
+msgstr "DIN NOU"
+
+msgid "EMİN MİSİN?"
+msgstr "SIGUR?"
+
+msgid "MENÜ"
+msgstr "MENIU"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "REPEDE! RĂSPUNDE PENTRU BLOCAJ"
+
+msgid "SERSEMLEDİN!"
+msgstr "EȘTI AMEȚIT!"
+
+msgid "DOĞRU!"
+msgstr "CORECT!"
+
+msgid "ÖZEL"
+msgstr "ATAC"
+
+msgid "SALDIRI"
+msgstr "SPECIAL"
+
+msgid "SON TUR"
+msgstr "ULTIMA RUNDĂ"
+
+msgid "TUR BİTTİ!"
+msgstr "RUNDĂ TERMINATĂ!"
+
+msgid "{} TURU ALDI"
+msgstr "{} CÂȘTIGĂ RUNDA"
+
+msgid "BERABERE!"
+msgstr "EGALITATE!"
+
+msgid "{} KAZANDI!"
+msgstr "{} A CÂȘTIGAT!"
+
+msgid "Mod: {} ({})"
+msgstr "Mod: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Corecte: {}"
+
+msgid "Yanlış: {}"
+msgstr "Greșite: {}"
+
+msgid "Başarı: %{}"
+msgstr "Reușită: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "Cea mai lungă serie: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Cel mai rapid: {} s"
+
+msgid "En hızlı: —"
+msgstr "Cel mai rapid: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Nu ai răspuns deloc!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Nicio greșeală!"
+
+msgid "Tekrar çalış:"
+msgstr "Mai exersează:"
+
+msgid "TEKRAR OYNA"
+msgstr "JOACĂ DIN NOU"
+
+msgid "ANA MENÜ"
+msgstr "MENIU PRINCIPAL"
+
+msgid "Toplama Oyunu"
+msgstr "Jocul adunării"

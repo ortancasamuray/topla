@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "TRIPLE COUP DE PIED"
+
+msgid "ÇİFT TEKME"
+msgstr "DOUBLE COUP DE PIED"
+
+msgid "HAFİF VURUŞ"
+msgstr "COUP LÉGER"
+
+msgid "ENERJİ DALGASI"
+msgstr "VAGUE D'ÉNERGIE"
+
+msgid "1. OYUNCU"
+msgstr "JOUEUR 1"
+
+msgid "2. OYUNCU"
+msgstr "JOUEUR 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Le joueur un remporte la manche"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Le joueur deux remporte la manche"
+
+msgid "Berabere!"
+msgstr "Égalité !"
+
+msgid "{} {} sn"
+msgstr "{} {} s"
+
+msgid "BLOK!"
+msgstr "PARADE !"
+
+msgid "Blok!"
+msgstr "Parade !"
+
+msgid "SERSEMLEDİ!"
+msgstr "SONNÉ !"
+
+msgid "ENERJİ DALGASI!"
+msgstr "VAGUE D'ÉNERGIE !"
+
+msgid "Enerji dalgası!"
+msgstr "Vague d'énergie !"
+
+msgid "Dövüş!"
+msgstr "Combat !"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Le joueur un gagne !"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Le joueur deux gagne !"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "TEMPS ÉCOULÉ — QUESTION SUIVANTE"
+
+msgid "BLOKLANDI  -{}"
+msgstr "PARÉ  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "C'EST FINI !"
+
+msgid "Süre bitti!"
+msgstr "C'est fini !"
+
+msgid "Çok çalışmalısın!"
+msgstr "Il faut t'entraîner !"
+
+msgid "TEBRİKLER!"
+msgstr "FÉLICITATIONS !"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Il faut t'entraîner davantage !"
+
+msgid "Toplama Dövüşü"
+msgstr "Duel d'additions"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Jeu de combat à deux sur les additions pour tableau tactile"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Logiciel libre : GNU GPL 3.0 ou ultérieure"
+
+msgid "Sistem dili"
+msgstr "Langue du système"
+
+msgid "KAPAT"
+msgstr "FERMER"
+
+msgid "KOLAY"
+msgstr "FACILE"
+
+msgid "ORTA"
+msgstr "MOYEN"
+
+msgid "ZOR"
+msgstr "DIFFICILE"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Nombres à un chiffre"
+
+msgid "İki basamaklı sayılar"
+msgstr "Nombres à deux chiffres"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Nombres à trois chiffres"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Police grasse introuvable (le paquet fonts-dejavu-core doit être installé)"
+
+msgid "Birinci tur"
+msgstr "Première manche"
+
+msgid "İkinci tur"
+msgstr "Deuxième manche"
+
+msgid "Üçüncü tur"
+msgstr "Troisième manche"
+
+msgid "Dördüncü tur"
+msgstr "Quatrième manche"
+
+msgid "Beşinci tur"
+msgstr "Cinquième manche"
+
+msgid "Son tur"
+msgstr "Dernière manche"
+
+msgid "Aferin!"
+msgstr "Bien joué !"
+
+msgid "Bravo!"
+msgstr "Bravo !"
+
+msgid "Harika!"
+msgstr "Magnifique !"
+
+msgid "Süpersin!"
+msgstr "Tu es génial !"
+
+msgid "Çok güzel!"
+msgstr "Très bien !"
+
+msgid "Tebrikler!"
+msgstr "Félicitations !"
+
+msgid "Şimşek gibi!"
+msgstr "Rapide comme l'éclair !"
+
+msgid "Çok hızlısın!"
+msgstr "Que tu es rapide !"
+
+msgid "Müthiş refleks!"
+msgstr "Quels réflexes !"
+
+msgid "İşte böyle!"
+msgstr "Voilà, comme ça !"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Tu vois, tu y arrives !"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Rien ne t'arrête !"
+
+msgid "Seri devam ediyor!"
+msgstr "La série continue !"
+
+msgid "Süper güç hazır!"
+msgstr "Super pouvoir prêt !"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SUPER POUVOIR PRÊT !"
+
+msgid "İŞTE BÖYLE!"
+msgstr "VOILÀ, COMME ÇA !"
+
+msgid "YAPABİLİRSİN!"
+msgstr "TU PEUX LE FAIRE !"
+
+msgid "DURDURULAMAZ!"
+msgstr "RIEN NE T'ARRÊTE !"
+
+msgid "SERİ DEVAM!"
+msgstr "SÉRIE EN COURS !"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "COMME L'ÉCLAIR !"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "QUE TU ES RAPIDE !"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "QUELS RÉFLEXES !"
+
+msgid "AFERİN!"
+msgstr "BIEN JOUÉ !"
+
+msgid "BRAVO!"
+msgstr "BRAVO !"
+
+msgid "HARİKA!"
+msgstr "MAGNIFIQUE !"
+
+msgid "SÜPERSİN!"
+msgstr "TU ES GÉNIAL !"
+
+msgid "ÇOK GÜZEL!"
+msgstr "TRÈS BIEN !"
+
+msgid "KARATECİ"
+msgstr "KARATÉKA"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDOÏSTE"
+
+msgid "MAVİ KARATECİ"
+msgstr "KARATÉKA BLEU"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "TAEKWONDOÏSTE BLEU"
+
+msgid "SES: AÇIK"
+msgstr "SON : OUI"
+
+msgid "SES: KAPALI"
+msgstr "SON : NON"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "CHOISIS TON PERSONNAGE"
+
+msgid "GERİ"
+msgstr "RETOUR"
+
+msgid "DÖVÜŞ!"
+msgstr "COMBAT !"
+
+msgid "RAKİPTE"
+msgstr "DÉJÀ PRIS"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "DUEL D'ADDITIONS"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Duel à deux avec des additions — touche et commence !"
+
+msgid "ÇIKIŞ"
+msgstr "QUITTER"
+
+msgid "HAKKINDA"
+msgstr "À PROPOS"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Moitié gauche : joueur 1, moitié droite : joueur 2.  Le premier à toucher la bonne réponse attaque !"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Réponse rapide : TRIPLE COUP DE PIED  •  Un peu plus lente : DOUBLE COUP DE PIED  •  Si l'adversaire trouve juste après : PARADE !"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Erreur : tu es sonné   •   3 bonnes de suite : ATTAQUE SPÉCIALE   •   2 manches pour gagner"
+
+msgid "SÜPER"
+msgstr "SUPER"
+
+msgid "TUR {}"
+msgstr "MANCHE {}"
+
+msgid "TEKRAR"
+msgstr "ENCORE"
+
+msgid "EMİN MİSİN?"
+msgstr "CERTAIN ?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "VITE ! RÉPONDS POUR PARER"
+
+msgid "SERSEMLEDİN!"
+msgstr "TU ES SONNÉ !"
+
+msgid "DOĞRU!"
+msgstr "JUSTE !"
+
+msgid "ÖZEL"
+msgstr "ATTAQUE"
+
+msgid "SALDIRI"
+msgstr "SPÉCIALE"
+
+msgid "SON TUR"
+msgstr "DERNIÈRE MANCHE"
+
+msgid "TUR BİTTİ!"
+msgstr "MANCHE TERMINÉE !"
+
+msgid "{} TURU ALDI"
+msgstr "{} REMPORTE LA MANCHE"
+
+msgid "BERABERE!"
+msgstr "ÉGALITÉ !"
+
+msgid "{} KAZANDI!"
+msgstr "{} GAGNE !"
+
+msgid "Mod: {} ({})"
+msgstr "Mode : {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Justes : {}"
+
+msgid "Yanlış: {}"
+msgstr "Fausses : {}"
+
+msgid "Başarı: %{}"
+msgstr "Réussite : {} %"
+
+msgid "En uzun seri: {}"
+msgstr "Meilleure série : {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Plus rapide : {} s"
+
+msgid "En hızlı: —"
+msgstr "Plus rapide : —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Tu n'as jamais répondu !"
+
+msgid "Hiç yanlış yok!"
+msgstr "Aucune erreur !"
+
+msgid "Tekrar çalış:"
+msgstr "À revoir :"
+
+msgid "TEKRAR OYNA"
+msgstr "REJOUER"
+
+msgid "ANA MENÜ"
+msgstr "MENU PRINCIPAL"
+
+msgid "Toplama Oyunu"
+msgstr "Jeu d'additions"

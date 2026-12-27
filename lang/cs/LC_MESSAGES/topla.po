@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "TROJITÝ KOP"
+
+msgid "ÇİFT TEKME"
+msgstr "DVOJITÝ KOP"
+
+msgid "HAFİF VURUŞ"
+msgstr "LEHKÁ RÁNA"
+
+msgid "ENERJİ DALGASI"
+msgstr "ENERGETICKÁ VLNA"
+
+msgid "1. OYUNCU"
+msgstr "HRÁČ 1"
+
+msgid "2. OYUNCU"
+msgstr "HRÁČ 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "První hráč bere kolo"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Druhý hráč bere kolo"
+
+msgid "Berabere!"
+msgstr "Remíza!"
+
+msgid "{} {} sn"
+msgstr "{} {} s"
+
+msgid "BLOK!"
+msgstr "BLOK!"
+
+msgid "Blok!"
+msgstr "Blok!"
+
+msgid "SERSEMLEDİ!"
+msgstr "OMRÁČENÍ!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ENERGETICKÁ VLNA!"
+
+msgid "Enerji dalgası!"
+msgstr "Energetická vlna!"
+
+msgid "Dövüş!"
+msgstr "Boj!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Vyhrál první hráč!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Vyhrál druhý hráč!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "ČAS VYPRŠEL — DALŠÍ OTÁZKA"
+
+msgid "BLOKLANDI  -{}"
+msgstr "BLOK  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "KONEC ČASU!"
+
+msgid "Süre bitti!"
+msgstr "Konec času!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Musíš víc cvičit!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATULUJEME!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Musíš cvičit ještě víc!"
+
+msgid "Toplama Dövüşü"
+msgstr "Souboj sčítání"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Verze {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Bojová hra se sčítáním pro dva na dotykovou tabuli"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Svobodný software: GNU GPL 3.0 nebo novější"
+
+msgid "Sistem dili"
+msgstr "Jazyk systému"
+
+msgid "KAPAT"
+msgstr "ZAVŘÍT"
+
+msgid "KOLAY"
+msgstr "LEHKÁ"
+
+msgid "ORTA"
+msgstr "STŘEDNÍ"
+
+msgid "ZOR"
+msgstr "TĚŽKÁ"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Jednociferná čísla"
+
+msgid "İki basamaklı sayılar"
+msgstr "Dvojciferná čísla"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Trojciferná čísla"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Tučné písmo nenalezeno (je třeba balíček fonts-dejavu-core)"
+
+msgid "Birinci tur"
+msgstr "První kolo"
+
+msgid "İkinci tur"
+msgstr "Druhé kolo"
+
+msgid "Üçüncü tur"
+msgstr "Třetí kolo"
+
+msgid "Dördüncü tur"
+msgstr "Čtvrté kolo"
+
+msgid "Beşinci tur"
+msgstr "Páté kolo"
+
+msgid "Son tur"
+msgstr "Poslední kolo"
+
+msgid "Aferin!"
+msgstr "Dobrá práce!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Skvělé!"
+
+msgid "Süpersin!"
+msgstr "Jsi super!"
+
+msgid "Çok güzel!"
+msgstr "Moc hezké!"
+
+msgid "Tebrikler!"
+msgstr "Gratulujeme!"
+
+msgid "Şimşek gibi!"
+msgstr "Jako blesk!"
+
+msgid "Çok hızlısın!"
+msgstr "To je rychlost!"
+
+msgid "Müthiş refleks!"
+msgstr "Úžasný postřeh!"
+
+msgid "İşte böyle!"
+msgstr "Přesně tak!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Vidíš, že to umíš!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Nejsi k zastavení!"
+
+msgid "Seri devam ediyor!"
+msgstr "Série pokračuje!"
+
+msgid "Süper güç hazır!"
+msgstr "Supersíla připravena!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SUPERSÍLA PŘIPRAVENA!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "PŘESNĚ TAK!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "DOKÁŽEŠ TO!"
+
+msgid "DURDURULAMAZ!"
+msgstr "K NEZASTAVENÍ!"
+
+msgid "SERİ DEVAM!"
+msgstr "SÉRIE POKRAČUJE!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "JAKO BLESK!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "TO JE RYCHLOST!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "ÚŽASNÝ POSTŘEH!"
+
+msgid "AFERİN!"
+msgstr "DOBRÁ PRÁCE!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "SKVĚLÉ!"
+
+msgid "SÜPERSİN!"
+msgstr "JSI SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "MOC HEZKÉ!"
+
+msgid "KARATECİ"
+msgstr "KARATISTA"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDISTA"
+
+msgid "MAVİ KARATECİ"
+msgstr "MODRÝ KARATISTA"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "MODRÝ TAEKWONDISTA"
+
+msgid "SES: AÇIK"
+msgstr "ZVUK: ZAP."
+
+msgid "SES: KAPALI"
+msgstr "ZVUK: VYP."
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "VYBER SI POSTAVU"
+
+msgid "GERİ"
+msgstr "ZPĚT"
+
+msgid "DÖVÜŞ!"
+msgstr "BOJ!"
+
+msgid "RAKİPTE"
+msgstr "MÁ SOUPEŘ"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "SOUBOJ SČÍTÁNÍ"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Souboj dvou hráčů ve sčítání — dotkni se a začni!"
+
+msgid "ÇIKIŞ"
+msgstr "KONEC"
+
+msgid "HAKKINDA"
+msgstr "O APLIKACI"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Levá půlka patří hráči 1, pravá hráči 2.  Útočí ten, kdo se první dotkne správné odpovědi!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Rychle a správně: TROJITÝ KOP  •  O něco pomaleji: DVOJITÝ KOP  •  Když soupeř odpoví hned po tobě: BLOK!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Chyba: omráčení   •   3 správně za sebou: ZVLÁŠTNÍ ÚTOK   •   Vyhrává, kdo získá 2 kola"
+
+msgid "SÜPER"
+msgstr "SUPER"
+
+msgid "TUR {}"
+msgstr "KOLO {}"
+
+msgid "TEKRAR"
+msgstr "ZNOVU"
+
+msgid "EMİN MİSİN?"
+msgstr "OPRAVDU?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "RYCHLE! ODPOVĚZ PRO BLOK"
+
+msgid "SERSEMLEDİN!"
+msgstr "JSI OMRÁČEN!"
+
+msgid "DOĞRU!"
+msgstr "SPRÁVNĚ!"
+
+msgid "ÖZEL"
+msgstr "ZVLÁŠTNÍ"
+
+msgid "SALDIRI"
+msgstr "ÚTOK"
+
+msgid "SON TUR"
+msgstr "POSLEDNÍ KOLO"
+
+msgid "TUR BİTTİ!"
+msgstr "KONEC KOLA!"
+
+msgid "{} TURU ALDI"
+msgstr "{} BERE KOLO"
+
+msgid "BERABERE!"
+msgstr "REMÍZA!"
+
+msgid "{} KAZANDI!"
+msgstr "{} VYHRÁVÁ!"
+
+msgid "Mod: {} ({})"
+msgstr "Režim: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Správně: {}"
+
+msgid "Yanlış: {}"
+msgstr "Špatně: {}"
+
+msgid "Başarı: %{}"
+msgstr "Úspěšnost: {} %"
+
+msgid "En uzun seri: {}"
+msgstr "Nejdelší série: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Nejrychlejší: {} s"
+
+msgid "En hızlı: —"
+msgstr "Nejrychlejší: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Žádná odpověď!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Žádná chyba!"
+
+msgid "Tekrar çalış:"
+msgstr "Zopakuj si:"
+
+msgid "TEKRAR OYNA"
+msgstr "HRÁT ZNOVU"
+
+msgid "ANA MENÜ"
+msgstr "HLAVNÍ MENU"
+
+msgid "Toplama Oyunu"
+msgstr "Hra se sčítáním"

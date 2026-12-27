@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "DRIEDUBBELE TRAP"
+
+msgid "ÇİFT TEKME"
+msgstr "DUBBELE TRAP"
+
+msgid "HAFİF VURUŞ"
+msgstr "LICHTE TIK"
+
+msgid "ENERJİ DALGASI"
+msgstr "ENERGIEGOLF"
+
+msgid "1. OYUNCU"
+msgstr "SPELER 1"
+
+msgid "2. OYUNCU"
+msgstr "SPELER 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Speler één wint de ronde"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Speler twee wint de ronde"
+
+msgid "Berabere!"
+msgstr "Gelijkspel!"
+
+msgid "{} {} sn"
+msgstr "{} {} s"
+
+msgid "BLOK!"
+msgstr "BLOK!"
+
+msgid "Blok!"
+msgstr "Blok!"
+
+msgid "SERSEMLEDİ!"
+msgstr "VERDOOFD!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ENERGIEGOLF!"
+
+msgid "Enerji dalgası!"
+msgstr "Energiegolf!"
+
+msgid "Dövüş!"
+msgstr "Vecht!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Speler één wint!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Speler twee wint!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "TIJD OM — VOLGENDE VRAAG"
+
+msgid "BLOKLANDI  -{}"
+msgstr "GEBLOKT  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "DE TIJD IS OM!"
+
+msgid "Süre bitti!"
+msgstr "De tijd is om!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Je moet meer oefenen!"
+
+msgid "TEBRİKLER!"
+msgstr "GEFELICITEERD!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Je moet nog meer oefenen!"
+
+msgid "Toplama Dövüşü"
+msgstr "Optelduel"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Versie {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Vechtspel met optellen voor twee op een touchbord"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Vrije software: GNU GPL 3.0 of later"
+
+msgid "Sistem dili"
+msgstr "Systeemtaal"
+
+msgid "KAPAT"
+msgstr "SLUITEN"
+
+msgid "KOLAY"
+msgstr "MAKKELIJK"
+
+msgid "ORTA"
+msgstr "GEMIDDELD"
+
+msgid "ZOR"
+msgstr "MOEILIJK"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Getallen van één cijfer"
+
+msgid "İki basamaklı sayılar"
+msgstr "Getallen van twee cijfers"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Getallen van drie cijfers"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Vet lettertype niet gevonden (pakket fonts-dejavu-core moet geïnstalleerd zijn)"
+
+msgid "Birinci tur"
+msgstr "Ronde één"
+
+msgid "İkinci tur"
+msgstr "Ronde twee"
+
+msgid "Üçüncü tur"
+msgstr "Ronde drie"
+
+msgid "Dördüncü tur"
+msgstr "Ronde vier"
+
+msgid "Beşinci tur"
+msgstr "Ronde vijf"
+
+msgid "Son tur"
+msgstr "Laatste ronde"
+
+msgid "Aferin!"
+msgstr "Goed gedaan!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Geweldig!"
+
+msgid "Süpersin!"
+msgstr "Je bent super!"
+
+msgid "Çok güzel!"
+msgstr "Heel mooi!"
+
+msgid "Tebrikler!"
+msgstr "Gefeliciteerd!"
+
+msgid "Şimşek gibi!"
+msgstr "Bliksemsnel!"
+
+msgid "Çok hızlısın!"
+msgstr "Wat ben je snel!"
+
+msgid "Müthiş refleks!"
+msgstr "Wat een reflexen!"
+
+msgid "İşte böyle!"
+msgstr "Zo doe je dat!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Zie je wel, je kunt het!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Je bent niet te stoppen!"
+
+msgid "Seri devam ediyor!"
+msgstr "De reeks gaat door!"
+
+msgid "Süper güç hazır!"
+msgstr "Superkracht klaar!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SUPERKRACHT KLAAR!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "ZO DOE JE DAT!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "JE KUNT HET!"
+
+msgid "DURDURULAMAZ!"
+msgstr "NIET TE STOPPEN!"
+
+msgid "SERİ DEVAM!"
+msgstr "REEKS GAAT DOOR!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "BLIKSEMSNEL!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "WAT BEN JE SNEL!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "WAT EEN REFLEXEN!"
+
+msgid "AFERİN!"
+msgstr "GOED GEDAAN!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "GEWELDIG!"
+
+msgid "SÜPERSİN!"
+msgstr "JE BENT SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "HEEL MOOI!"
+
+msgid "KARATECİ"
+msgstr "KARATEKA"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDOKA"
+
+msgid "MAVİ KARATECİ"
+msgstr "BLAUWE KARATEKA"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "BLAUWE TAEKWONDOKA"
+
+msgid "SES: AÇIK"
+msgstr "GELUID: AAN"
+
+msgid "SES: KAPALI"
+msgstr "GELUID: UIT"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "KIES JE PERSONAGE"
+
+msgid "GERİ"
+msgstr "TERUG"
+
+msgid "DÖVÜŞ!"
+msgstr "VECHT!"
+
+msgid "RAKİPTE"
+msgstr "BEZET"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "OPTELDUEL"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Optelgevecht voor twee — tik en begin!"
+
+msgid "ÇIKIŞ"
+msgstr "AFSLUITEN"
+
+msgid "HAKKINDA"
+msgstr "OVER"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Linkerhelft speler 1, rechterhelft speler 2.  Wie het eerst het goede antwoord aantikt, valt aan!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Snel goed: DRIEDUBBELE TRAP  •  Iets trager: DUBBELE TRAP  •  Weet de ander het direct daarna: BLOK!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Fout: je bent verdoofd   •   3 goed op rij: SPECIALE AANVAL   •   Wie 2 rondes pakt, wint"
+
+msgid "SÜPER"
+msgstr "SUPER"
+
+msgid "TUR {}"
+msgstr "RONDE {}"
+
+msgid "TEKRAR"
+msgstr "OPNIEUW"
+
+msgid "EMİN MİSİN?"
+msgstr "ZEKER?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "SNEL! ANTWOORD OM TE BLOKKEN"
+
+msgid "SERSEMLEDİN!"
+msgstr "JE BENT VERDOOFD!"
+
+msgid "DOĞRU!"
+msgstr "GOED!"
+
+msgid "ÖZEL"
+msgstr "SPECIALE"
+
+msgid "SALDIRI"
+msgstr "AANVAL"
+
+msgid "SON TUR"
+msgstr "LAATSTE RONDE"
+
+msgid "TUR BİTTİ!"
+msgstr "RONDE VOORBIJ!"
+
+msgid "{} TURU ALDI"
+msgstr "{} WINT DE RONDE"
+
+msgid "BERABERE!"
+msgstr "GELIJKSPEL!"
+
+msgid "{} KAZANDI!"
+msgstr "{} WINT!"
+
+msgid "Mod: {} ({})"
+msgstr "Modus: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Goed: {}"
+
+msgid "Yanlış: {}"
+msgstr "Fout: {}"
+
+msgid "Başarı: %{}"
+msgstr "Score: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "Langste reeks: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Snelste: {} s"
+
+msgid "En hızlı: —"
+msgstr "Snelste: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Je hebt nooit geantwoord!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Geen enkele fout!"
+
+msgid "Tekrar çalış:"
+msgstr "Oefen nog eens:"
+
+msgid "TEKRAR OYNA"
+msgstr "NOG EENS SPELEN"
+
+msgid "ANA MENÜ"
+msgstr "HOOFDMENU"
+
+msgid "Toplama Oyunu"
+msgstr "Optelspel"

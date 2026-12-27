@@ -18,6 +18,7 @@
 //! `~/.config/topla/sessiz` dosyasıyla hatırlanır.
 
 mod combat;
+mod diller;
 mod game;
 mod hakkinda;
 mod input;
@@ -500,6 +501,7 @@ fn sample_sprites(dir: &str) -> Result<(), String> {
 }
 
 fn main() {
+    bacak_dil::baslat(diller::KATALOGLAR);
     let args: Vec<String> = std::env::args().collect();
     if args.iter().any(|a| a == "--anons-listesi") {
         // tools/anons_uret.py için: "<dosya>\t<metin>"

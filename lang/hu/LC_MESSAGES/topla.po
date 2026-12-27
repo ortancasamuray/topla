@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: hu\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "TRIPLA RÚGÁS"
+
+msgid "ÇİFT TEKME"
+msgstr "DUPLA RÚGÁS"
+
+msgid "HAFİF VURUŞ"
+msgstr "ENYHE ÜTÉS"
+
+msgid "ENERJİ DALGASI"
+msgstr "ENERGIAHULLÁM"
+
+msgid "1. OYUNCU"
+msgstr "1. JÁTÉKOS"
+
+msgid "2. OYUNCU"
+msgstr "2. JÁTÉKOS"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Az első játékos nyerte a kört"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "A második játékos nyerte a kört"
+
+msgid "Berabere!"
+msgstr "Döntetlen!"
+
+msgid "{} {} sn"
+msgstr "{} {} mp"
+
+msgid "BLOK!"
+msgstr "VÉDÉS!"
+
+msgid "Blok!"
+msgstr "Védés!"
+
+msgid "SERSEMLEDİ!"
+msgstr "KÁBULT!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ENERGIAHULLÁM!"
+
+msgid "Enerji dalgası!"
+msgstr "Energiahullám!"
+
+msgid "Dövüş!"
+msgstr "Küzdelem!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Az első játékos nyert!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "A második játékos nyert!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "LEJÁRT AZ IDŐ — KÖVETKEZŐ KÉRDÉS"
+
+msgid "BLOKLANDI  -{}"
+msgstr "KIVÉDVE  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "LEJÁRT AZ IDŐ!"
+
+msgid "Süre bitti!"
+msgstr "Lejárt az idő!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Gyakorolnod kell!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATULÁLUNK!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Többet kell gyakorolnod!"
+
+msgid "Toplama Dövüşü"
+msgstr "Összeadás-párbaj"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "{} verzió"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Kétszemélyes összeadás-küzdelem érintőtáblára"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Szabad szoftver: GNU GPL 3.0 vagy újabb"
+
+msgid "Sistem dili"
+msgstr "Rendszernyelv"
+
+msgid "KAPAT"
+msgstr "BEZÁRÁS"
+
+msgid "KOLAY"
+msgstr "KÖNNYŰ"
+
+msgid "ORTA"
+msgstr "KÖZEPES"
+
+msgid "ZOR"
+msgstr "NEHÉZ"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Egyjegyű számok"
+
+msgid "İki basamaklı sayılar"
+msgstr "Kétjegyű számok"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Háromjegyű számok"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Nincs félkövér betűtípus (a fonts-dejavu-core csomag szükséges)"
+
+msgid "Birinci tur"
+msgstr "Első kör"
+
+msgid "İkinci tur"
+msgstr "Második kör"
+
+msgid "Üçüncü tur"
+msgstr "Harmadik kör"
+
+msgid "Dördüncü tur"
+msgstr "Negyedik kör"
+
+msgid "Beşinci tur"
+msgstr "Ötödik kör"
+
+msgid "Son tur"
+msgstr "Utolsó kör"
+
+msgid "Aferin!"
+msgstr "Szép munka!"
+
+msgid "Bravo!"
+msgstr "Bravó!"
+
+msgid "Harika!"
+msgstr "Nagyszerű!"
+
+msgid "Süpersin!"
+msgstr "Szuper vagy!"
+
+msgid "Çok güzel!"
+msgstr "Nagyon szép!"
+
+msgid "Tebrikler!"
+msgstr "Gratulálunk!"
+
+msgid "Şimşek gibi!"
+msgstr "Mint a villám!"
+
+msgid "Çok hızlısın!"
+msgstr "De gyors vagy!"
+
+msgid "Müthiş refleks!"
+msgstr "Remek reflex!"
+
+msgid "İşte böyle!"
+msgstr "Így kell ezt!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Látod, megy ez!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Megállíthatatlan vagy!"
+
+msgid "Seri devam ediyor!"
+msgstr "Folytatódik a sorozat!"
+
+msgid "Süper güç hazır!"
+msgstr "Szupererő kész!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SZUPERERŐ KÉSZ!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "ÍGY KELL EZT!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "MENNI FOG!"
+
+msgid "DURDURULAMAZ!"
+msgstr "MEGÁLLÍTHATATLAN!"
+
+msgid "SERİ DEVAM!"
+msgstr "TART A SOROZAT!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "MINT A VILLÁM!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "DE GYORS VAGY!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "REMEK REFLEX!"
+
+msgid "AFERİN!"
+msgstr "SZÉP MUNKA!"
+
+msgid "BRAVO!"
+msgstr "BRAVÓ!"
+
+msgid "HARİKA!"
+msgstr "NAGYSZERŰ!"
+
+msgid "SÜPERSİN!"
+msgstr "SZUPER VAGY!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "NAGYON SZÉP!"
+
+msgid "KARATECİ"
+msgstr "KARATÉS"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDÓS"
+
+msgid "MAVİ KARATECİ"
+msgstr "KÉK KARATÉS"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "KÉK TAEKWONDÓS"
+
+msgid "SES: AÇIK"
+msgstr "HANG: BE"
+
+msgid "SES: KAPALI"
+msgstr "HANG: KI"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "VÁLASSZ KARAKTERT"
+
+msgid "GERİ"
+msgstr "VISSZA"
+
+msgid "DÖVÜŞ!"
+msgstr "KÜZDELEM!"
+
+msgid "RAKİPTE"
+msgstr "FOGLALT"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "ÖSSZEADÁS-PÁRBAJ"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Kétszemélyes küzdelem összeadással — érintsd meg és kezdd!"
+
+msgid "ÇIKIŞ"
+msgstr "KILÉPÉS"
+
+msgid "HAKKINDA"
+msgstr "NÉVJEGY"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "A bal oldal az 1., a jobb a 2. játékosé.  Az támad, aki előbb érinti meg a helyes választ!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Gyors jó válasz: TRIPLA RÚGÁS  •  Kicsit lassabb: DUPLA RÚGÁS  •  Ha az ellenfél rögtön utána tudja: VÉDÉS!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Rossz válasz: elkábulsz   •   3 jó egymás után: KÜLÖNLEGES TÁMADÁS   •   2 megnyert kör a győzelem"
+
+msgid "SÜPER"
+msgstr "SZUPER"
+
+msgid "TUR {}"
+msgstr "{}. KÖR"
+
+msgid "TEKRAR"
+msgstr "ÚJRA"
+
+msgid "EMİN MİSİN?"
+msgstr "BIZTOS?"
+
+msgid "MENÜ"
+msgstr "MENÜ"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "GYORSAN! VÁLASZOLJ A VÉDÉSHEZ"
+
+msgid "SERSEMLEDİN!"
+msgstr "ELKÁBULTÁL!"
+
+msgid "DOĞRU!"
+msgstr "HELYES!"
+
+msgid "ÖZEL"
+msgstr "KÜLÖNLEGES"
+
+msgid "SALDIRI"
+msgstr "TÁMADÁS"
+
+msgid "SON TUR"
+msgstr "UTOLSÓ KÖR"
+
+msgid "TUR BİTTİ!"
+msgstr "VÉGE A KÖRNEK!"
+
+msgid "{} TURU ALDI"
+msgstr "{} NYERTE A KÖRT"
+
+msgid "BERABERE!"
+msgstr "DÖNTETLEN!"
+
+msgid "{} KAZANDI!"
+msgstr "{} NYERT!"
+
+msgid "Mod: {} ({})"
+msgstr "Mód: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Helyes: {}"
+
+msgid "Yanlış: {}"
+msgstr "Hibás: {}"
+
+msgid "Başarı: %{}"
+msgstr "Siker: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "Leghosszabb sorozat: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Leggyorsabb: {} mp"
+
+msgid "En hızlı: —"
+msgstr "Leggyorsabb: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Egyszer sem válaszoltál!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Egy hiba sem volt!"
+
+msgid "Tekrar çalış:"
+msgstr "Gyakorold még:"
+
+msgid "TEKRAR OYNA"
+msgstr "JÁTÉK ÚJRA"
+
+msgid "ANA MENÜ"
+msgstr "FŐMENÜ"
+
+msgid "Toplama Oyunu"
+msgstr "Összeadásos játék"

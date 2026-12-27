@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "CALCIO TRIPLO"
+
+msgid "ÇİFT TEKME"
+msgstr "CALCIO DOPPIO"
+
+msgid "HAFİF VURUŞ"
+msgstr "COLPO LEGGERO"
+
+msgid "ENERJİ DALGASI"
+msgstr "ONDA DI ENERGIA"
+
+msgid "1. OYUNCU"
+msgstr "GIOCATORE 1"
+
+msgid "2. OYUNCU"
+msgstr "GIOCATORE 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Il giocatore uno vince il round"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Il giocatore due vince il round"
+
+msgid "Berabere!"
+msgstr "Pareggio!"
+
+msgid "{} {} sn"
+msgstr "{} {} s"
+
+msgid "BLOK!"
+msgstr "PARATA!"
+
+msgid "Blok!"
+msgstr "Parata!"
+
+msgid "SERSEMLEDİ!"
+msgstr "STORDITO!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ONDA DI ENERGIA!"
+
+msgid "Enerji dalgası!"
+msgstr "Onda di energia!"
+
+msgid "Dövüş!"
+msgstr "Si combatte!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Vince il giocatore uno!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Vince il giocatore due!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "TEMPO SCADUTO — PROSSIMA DOMANDA"
+
+msgid "BLOKLANDI  -{}"
+msgstr "PARATO  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "TEMPO SCADUTO!"
+
+msgid "Süre bitti!"
+msgstr "Tempo scaduto!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Devi esercitarti!"
+
+msgid "TEBRİKLER!"
+msgstr "CONGRATULAZIONI!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Devi esercitarti di più!"
+
+msgid "Toplama Dövüşü"
+msgstr "Duello di addizioni"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Versione {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Gioco di combattimento a due con le addizioni per lavagna touch"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Software libero: GNU GPL 3.0 o successiva"
+
+msgid "Sistem dili"
+msgstr "Lingua del sistema"
+
+msgid "KAPAT"
+msgstr "CHIUDI"
+
+msgid "KOLAY"
+msgstr "FACILE"
+
+msgid "ORTA"
+msgstr "MEDIO"
+
+msgid "ZOR"
+msgstr "DIFFICILE"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Numeri a una cifra"
+
+msgid "İki basamaklı sayılar"
+msgstr "Numeri a due cifre"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Numeri a tre cifre"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Carattere grassetto non trovato (serve il pacchetto fonts-dejavu-core)"
+
+msgid "Birinci tur"
+msgstr "Primo round"
+
+msgid "İkinci tur"
+msgstr "Secondo round"
+
+msgid "Üçüncü tur"
+msgstr "Terzo round"
+
+msgid "Dördüncü tur"
+msgstr "Quarto round"
+
+msgid "Beşinci tur"
+msgstr "Quinto round"
+
+msgid "Son tur"
+msgstr "Ultimo round"
+
+msgid "Aferin!"
+msgstr "Ben fatto!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Fantastico!"
+
+msgid "Süpersin!"
+msgstr "Sei super!"
+
+msgid "Çok güzel!"
+msgstr "Molto bene!"
+
+msgid "Tebrikler!"
+msgstr "Congratulazioni!"
+
+msgid "Şimşek gibi!"
+msgstr "Come un fulmine!"
+
+msgid "Çok hızlısın!"
+msgstr "Che velocità!"
+
+msgid "Müthiş refleks!"
+msgstr "Che riflessi!"
+
+msgid "İşte böyle!"
+msgstr "Così si fa!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Visto? Ce la fai!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Sei inarrestabile!"
+
+msgid "Seri devam ediyor!"
+msgstr "La serie continua!"
+
+msgid "Süper güç hazır!"
+msgstr "Superpotere pronto!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SUPERPOTERE PRONTO!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "COSÌ SI FA!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "CE LA FAI!"
+
+msgid "DURDURULAMAZ!"
+msgstr "INARRESTABILE!"
+
+msgid "SERİ DEVAM!"
+msgstr "LA SERIE CONTINUA!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "COME UN FULMINE!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "CHE VELOCITÀ!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "CHE RIFLESSI!"
+
+msgid "AFERİN!"
+msgstr "BEN FATTO!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "FANTASTICO!"
+
+msgid "SÜPERSİN!"
+msgstr "SEI SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "MOLTO BENE!"
+
+msgid "KARATECİ"
+msgstr "KARATEKA"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDOKA"
+
+msgid "MAVİ KARATECİ"
+msgstr "KARATEKA BLU"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "TAEKWONDOKA BLU"
+
+msgid "SES: AÇIK"
+msgstr "AUDIO: SÌ"
+
+msgid "SES: KAPALI"
+msgstr "AUDIO: NO"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "SCEGLI IL TUO PERSONAGGIO"
+
+msgid "GERİ"
+msgstr "INDIETRO"
+
+msgid "DÖVÜŞ!"
+msgstr "SI COMBATTE!"
+
+msgid "RAKİPTE"
+msgstr "OCCUPATO"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "DUELLO DI ADDIZIONI"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Duello a due con le addizioni — tocca e inizia!"
+
+msgid "ÇIKIŞ"
+msgstr "ESCI"
+
+msgid "HAKKINDA"
+msgstr "INFORMAZIONI"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Metà sinistra: giocatore 1, metà destra: giocatore 2.  Attacca chi tocca per primo la risposta giusta!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Risposta rapida: CALCIO TRIPLO  •  Un po' più lenta: CALCIO DOPPIO  •  Se l'avversario risponde subito dopo: PARATA!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Errore: resti stordito   •   3 giuste di fila: ATTACCO SPECIALE   •   Vince chi prende 2 round"
+
+msgid "SÜPER"
+msgstr "SUPER"
+
+msgid "TUR {}"
+msgstr "ROUND {}"
+
+msgid "TEKRAR"
+msgstr "ANCORA"
+
+msgid "EMİN MİSİN?"
+msgstr "SICURO?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "PRESTO! RISPONDI PER PARARE"
+
+msgid "SERSEMLEDİN!"
+msgstr "SEI STORDITO!"
+
+msgid "DOĞRU!"
+msgstr "GIUSTO!"
+
+msgid "ÖZEL"
+msgstr "ATTACCO"
+
+msgid "SALDIRI"
+msgstr "SPECIALE"
+
+msgid "SON TUR"
+msgstr "ULTIMO ROUND"
+
+msgid "TUR BİTTİ!"
+msgstr "ROUND FINITO!"
+
+msgid "{} TURU ALDI"
+msgstr "{} VINCE IL ROUND"
+
+msgid "BERABERE!"
+msgstr "PAREGGIO!"
+
+msgid "{} KAZANDI!"
+msgstr "VINCE {}!"
+
+msgid "Mod: {} ({})"
+msgstr "Modalità: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Giuste: {}"
+
+msgid "Yanlış: {}"
+msgstr "Sbagliate: {}"
+
+msgid "Başarı: %{}"
+msgstr "Successo: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "Serie più lunga: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Più veloce: {} s"
+
+msgid "En hızlı: —"
+msgstr "Più veloce: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Non hai mai risposto!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Nessun errore!"
+
+msgid "Tekrar çalış:"
+msgstr "Ripassa:"
+
+msgid "TEKRAR OYNA"
+msgstr "GIOCA ANCORA"
+
+msgid "ANA MENÜ"
+msgstr "MENU PRINCIPALE"
+
+msgid "Toplama Oyunu"
+msgstr "Gioco di addizioni"

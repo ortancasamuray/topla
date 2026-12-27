@@ -15,6 +15,7 @@ winit = "0.30"
 softbuffer = "0.4"
 tiny-skia = "0.11"
 fontdue = "0.9"
+bacak-dil = { path = "dil", features = ["yazi"] }
 fastrand = "2"
 rodio = { version = "0.20", default-features = false }
 
@@ -31,7 +32,9 @@ copyright  = "2026, Bacak Desktop Project"
 section    = "games"
 priority   = "optional"
 extended-description = "BacakOS için iki kişilik toplama dövüşü oyunu. Etkileşimli tahtada sol yarı 1. oyuncuya, sağ yarı 2. oyuncuya ayrılır; doğru cevaba ilk dokunan saldırır."
-depends    = "$auto, libwayland-client0, libxkbcommon0, fonts-dejavu-core, pipewire-alsa | libasound2-plugins"
+depends    = "$auto, libwayland-client0, libxkbcommon0, fonts-dejavu-core, fontconfig, pipewire-alsa | libasound2-plugins"
+# Korece harfler; öteki yazılar DejaVu, FreeFont ve Droid ile çizilir.
+recommends = "fonts-nanum"
 suggests   = "espeak-ng"
 assets = [
     ["target/release/topla", "usr/bin/", "755"],

@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "तिहरी किक"
+
+msgid "ÇİFT TEKME"
+msgstr "दोहरी किक"
+
+msgid "HAFİF VURUŞ"
+msgstr "हल्का वार"
+
+msgid "ENERJİ DALGASI"
+msgstr "ऊर्जा तरंग"
+
+msgid "1. OYUNCU"
+msgstr "खिलाड़ी 1"
+
+msgid "2. OYUNCU"
+msgstr "खिलाड़ी 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "पहले खिलाड़ी ने राउंड जीता"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "दूसरे खिलाड़ी ने राउंड जीता"
+
+msgid "Berabere!"
+msgstr "बराबरी!"
+
+msgid "{} {} sn"
+msgstr "{} {} से॰"
+
+msgid "BLOK!"
+msgstr "बचाव!"
+
+msgid "Blok!"
+msgstr "बचाव!"
+
+msgid "SERSEMLEDİ!"
+msgstr "चकराया!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ऊर्जा तरंग!"
+
+msgid "Enerji dalgası!"
+msgstr "ऊर्जा तरंग!"
+
+msgid "Dövüş!"
+msgstr "मुक़ाबला!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "पहला खिलाड़ी जीता!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "दूसरा खिलाड़ी जीता!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "समय समाप्त — अगला प्रश्न"
+
+msgid "BLOKLANDI  -{}"
+msgstr "बचाव  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "समय पूरा हुआ!"
+
+msgid "Süre bitti!"
+msgstr "समय पूरा हुआ!"
+
+msgid "Çok çalışmalısın!"
+msgstr "आपको अभ्यास करना होगा!"
+
+msgid "TEBRİKLER!"
+msgstr "बधाई हो!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "आपको और अभ्यास करना होगा!"
+
+msgid "Toplama Dövüşü"
+msgstr "जोड़ मुक़ाबला"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "संस्करण {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "टच बोर्ड के लिए दो खिलाड़ियों का जोड़ मुक़ाबला"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "मुक्त सॉफ़्टवेयर: GNU GPL 3.0 या बाद का"
+
+msgid "Sistem dili"
+msgstr "सिस्टम की भाषा"
+
+msgid "KAPAT"
+msgstr "बंद करें"
+
+msgid "KOLAY"
+msgstr "आसान"
+
+msgid "ORTA"
+msgstr "मध्यम"
+
+msgid "ZOR"
+msgstr "कठिन"
+
+msgid "Tek basamaklı sayılar"
+msgstr "एक अंक की संख्याएँ"
+
+msgid "İki basamaklı sayılar"
+msgstr "दो अंकों की संख्याएँ"
+
+msgid "Üç basamaklı sayılar"
+msgstr "तीन अंकों की संख्याएँ"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "मोटा फ़ॉन्ट नहीं मिला (fonts-dejavu-core पैकेज चाहिए)"
+
+msgid "Birinci tur"
+msgstr "पहला राउंड"
+
+msgid "İkinci tur"
+msgstr "दूसरा राउंड"
+
+msgid "Üçüncü tur"
+msgstr "तीसरा राउंड"
+
+msgid "Dördüncü tur"
+msgstr "चौथा राउंड"
+
+msgid "Beşinci tur"
+msgstr "पाँचवाँ राउंड"
+
+msgid "Son tur"
+msgstr "आख़िरी राउंड"
+
+msgid "Aferin!"
+msgstr "शाबाश!"
+
+msgid "Bravo!"
+msgstr "वाह!"
+
+msgid "Harika!"
+msgstr "कमाल!"
+
+msgid "Süpersin!"
+msgstr "आप ज़बरदस्त हैं!"
+
+msgid "Çok güzel!"
+msgstr "बहुत बढ़िया!"
+
+msgid "Tebrikler!"
+msgstr "बधाई हो!"
+
+msgid "Şimşek gibi!"
+msgstr "बिजली जैसा!"
+
+msgid "Çok hızlısın!"
+msgstr "कितनी तेज़ी!"
+
+msgid "Müthiş refleks!"
+msgstr "ग़ज़ब की फुर्ती!"
+
+msgid "İşte böyle!"
+msgstr "ऐसे ही!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "देखा, आप कर सकते हैं!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "आपको कोई नहीं रोक सकता!"
+
+msgid "Seri devam ediyor!"
+msgstr "सिलसिला जारी है!"
+
+msgid "Süper güç hazır!"
+msgstr "सुपर शक्ति तैयार!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "सुपर शक्ति तैयार!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "ऐसे ही!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "आप कर सकते हैं!"
+
+msgid "DURDURULAMAZ!"
+msgstr "कोई नहीं रोक सकता!"
+
+msgid "SERİ DEVAM!"
+msgstr "सिलसिला जारी!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "बिजली जैसा!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "कितनी तेज़ी!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "ग़ज़ब की फुर्ती!"
+
+msgid "AFERİN!"
+msgstr "शाबाश!"
+
+msgid "BRAVO!"
+msgstr "वाह!"
+
+msgid "HARİKA!"
+msgstr "कमाल!"
+
+msgid "SÜPERSİN!"
+msgstr "आप ज़बरदस्त हैं!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "बहुत बढ़िया!"
+
+msgid "KARATECİ"
+msgstr "कराटे खिलाड़ी"
+
+msgid "TEKVANDOCU"
+msgstr "ताइक्वांडो खिलाड़ी"
+
+msgid "MAVİ KARATECİ"
+msgstr "नीला कराटे खिलाड़ी"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "नीला ताइक्वांडो खिलाड़ी"
+
+msgid "SES: AÇIK"
+msgstr "आवाज़: चालू"
+
+msgid "SES: KAPALI"
+msgstr "आवाज़: बंद"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "अपना पात्र चुनें"
+
+msgid "GERİ"
+msgstr "वापस"
+
+msgid "DÖVÜŞ!"
+msgstr "मुक़ाबला!"
+
+msgid "RAKİPTE"
+msgstr "विरोधी के पास"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "जोड़ मुक़ाबला"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "जोड़ से दो खिलाड़ियों का मुक़ाबला — छुएँ और शुरू करें!"
+
+msgid "ÇIKIŞ"
+msgstr "बाहर"
+
+msgid "HAKKINDA"
+msgstr "परिचय"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "बायाँ आधा खिलाड़ी 1 का, दायाँ आधा खिलाड़ी 2 का।  जो पहले सही उत्तर छुए, वही हमला करे!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "जल्दी सही: तिहरी किक  •  थोड़ा धीमे: दोहरी किक  •  विरोधी तुरंत बाद बता दे: बचाव!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "ग़लत उत्तर: आपको चक्कर आएगा   •   लगातार 3 सही: विशेष हमला   •   2 राउंड जीतने वाला विजेता"
+
+msgid "SÜPER"
+msgstr "सुपर"
+
+msgid "TUR {}"
+msgstr "राउंड {}"
+
+msgid "TEKRAR"
+msgstr "फिर से"
+
+msgid "EMİN MİSİN?"
+msgstr "पक्का?"
+
+msgid "MENÜ"
+msgstr "मेनू"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "जल्दी! बचाव के लिए उत्तर दें"
+
+msgid "SERSEMLEDİN!"
+msgstr "आप चकरा गए!"
+
+msgid "DOĞRU!"
+msgstr "सही!"
+
+msgid "ÖZEL"
+msgstr "विशेष"
+
+msgid "SALDIRI"
+msgstr "हमला"
+
+msgid "SON TUR"
+msgstr "आख़िरी राउंड"
+
+msgid "TUR BİTTİ!"
+msgstr "राउंड समाप्त!"
+
+msgid "{} TURU ALDI"
+msgstr "{} ने राउंड जीता"
+
+msgid "BERABERE!"
+msgstr "बराबरी!"
+
+msgid "{} KAZANDI!"
+msgstr "{} की जीत!"
+
+msgid "Mod: {} ({})"
+msgstr "मोड: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "सही: {}"
+
+msgid "Yanlış: {}"
+msgstr "ग़लत: {}"
+
+msgid "Başarı: %{}"
+msgstr "सफलता: {}%"
+
+msgid "En uzun seri: {}"
+msgstr "सबसे लंबा सिलसिला: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "सबसे तेज़: {} से॰"
+
+msgid "En hızlı: —"
+msgstr "सबसे तेज़: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "आपने कोई उत्तर नहीं दिया!"
+
+msgid "Hiç yanlış yok!"
+msgstr "एक भी ग़लती नहीं!"
+
+msgid "Tekrar çalış:"
+msgstr "फिर अभ्यास करें:"
+
+msgid "TEKRAR OYNA"
+msgstr "फिर खेलें"
+
+msgid "ANA MENÜ"
+msgstr "मुख्य मेनू"
+
+msgid "Toplama Oyunu"
+msgstr "जोड़ का खेल"

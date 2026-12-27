@@ -17,6 +17,7 @@
 //! `Fighting` içinde her soru kendi küçük döngüsünden geçer (`Exchange`):
 //! `Asking → BlockWindow → Impact → Pause → Asking …`
 
+use bacak_dil::trt;
 use crate::combat::{self, AttackKind, Fighter, Pose};
 use crate::input::Side;
 use crate::math_engine::{Difficulty, MathEngine, Question, Tempo};
@@ -288,7 +289,7 @@ impl Game {
         match self.state {
             State::Menu => {
                 if self.about {
-                    if crate::hakkinda::kapat(l.w, l.h, l.s).contains(x, y) {
+                    if crate::hakkinda::dokun(l.w, l.h, l.s, x, y) {
                         self.about = false;
                         self.sfx(Sfx::Tap);
                     }
@@ -397,7 +398,7 @@ impl Game {
                     self.praise_n = self.praise_n.wrapping_add(1);
                     self.last_wrong[p] = false;
                     let (x, y) = self.head_pos(p);
-                    self.text(format!("{shown} {secs:.1} sn"), x, y - 40.0 * self.layout.s, 46.0, 0x7CFF6B);
+                    self.text(trt("{} {} sn", &[&shown, &format!("{:.1}", secs)]), x, y - 40.0 * self.layout.s, 46.0, 0x7CFF6B);
                     self.sfx(Sfx::Correct);
                     self.say(say);
                     self.exchange = Exchange::BlockWindow { attacker: p, kind, left: self.tempo().block, blocked: false };
@@ -599,7 +600,7 @@ impl Game {
             self.burst(self.layout.fighter_x[d], hy, color, 60.0);
             self.shake = 0.1;
             if last {
-                self.text(format!("BLOKLANDI  -{total}"), x, y - 90.0 * s, 50.0, color);
+                self.text(trt("BLOKLANDI  -{}", &[&total]), x, y - 90.0 * s, 50.0, color);
             }
             return;
         }
@@ -613,7 +614,7 @@ impl Game {
         self.burst(self.layout.fighter_x[d], hy, color, if heavy { 120.0 } else { 80.0 });
         self.shake = if heavy { 0.35 } else { 0.15 };
         if last {
-            self.text(format!("{}!  -{total}", kind.label()), x, y - 90.0 * s, 54.0, 0xFFFFFF);
+            self.text(trt("{}!  -{}", &[&kind.label(), &total]), x, y - 90.0 * s, 54.0, 0xFFFFFF);
         }
     }
 

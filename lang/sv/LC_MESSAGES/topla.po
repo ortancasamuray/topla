@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "TRIPPELSPARK"
+
+msgid "ÇİFT TEKME"
+msgstr "DUBBELSPARK"
+
+msgid "HAFİF VURUŞ"
+msgstr "LÄTT SLAG"
+
+msgid "ENERJİ DALGASI"
+msgstr "ENERGIVÅG"
+
+msgid "1. OYUNCU"
+msgstr "SPELARE 1"
+
+msgid "2. OYUNCU"
+msgstr "SPELARE 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Spelare ett tar ronden"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Spelare två tar ronden"
+
+msgid "Berabere!"
+msgstr "Oavgjort!"
+
+msgid "{} {} sn"
+msgstr "{} {} s"
+
+msgid "BLOK!"
+msgstr "BLOCK!"
+
+msgid "Blok!"
+msgstr "Block!"
+
+msgid "SERSEMLEDİ!"
+msgstr "OMTÖCKNAD!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ENERGIVÅG!"
+
+msgid "Enerji dalgası!"
+msgstr "Energivåg!"
+
+msgid "Dövüş!"
+msgstr "Kämpa!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Spelare ett vann!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Spelare två vann!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "TIDEN UTE — NÄSTA FRÅGA"
+
+msgid "BLOKLANDI  -{}"
+msgstr "BLOCKERAT  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "TIDEN ÄR UTE!"
+
+msgid "Süre bitti!"
+msgstr "Tiden är ute!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Du behöver öva mer!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATTIS!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Du behöver öva ännu mer!"
+
+msgid "Toplama Dövüşü"
+msgstr "Additionsduellen"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Kampspel med addition för två på pektavla"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Fri programvara: GNU GPL 3.0 eller senare"
+
+msgid "Sistem dili"
+msgstr "Systemspråk"
+
+msgid "KAPAT"
+msgstr "STÄNG"
+
+msgid "KOLAY"
+msgstr "LÄTT"
+
+msgid "ORTA"
+msgstr "MEDEL"
+
+msgid "ZOR"
+msgstr "SVÅR"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Ensiffriga tal"
+
+msgid "İki basamaklı sayılar"
+msgstr "Tvåsiffriga tal"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Tresiffriga tal"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Fet stil hittades inte (paketet fonts-dejavu-core måste vara installerat)"
+
+msgid "Birinci tur"
+msgstr "Rond ett"
+
+msgid "İkinci tur"
+msgstr "Rond två"
+
+msgid "Üçüncü tur"
+msgstr "Rond tre"
+
+msgid "Dördüncü tur"
+msgstr "Rond fyra"
+
+msgid "Beşinci tur"
+msgstr "Rond fem"
+
+msgid "Son tur"
+msgstr "Sista ronden"
+
+msgid "Aferin!"
+msgstr "Bra jobbat!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Underbart!"
+
+msgid "Süpersin!"
+msgstr "Du är super!"
+
+msgid "Çok güzel!"
+msgstr "Mycket fint!"
+
+msgid "Tebrikler!"
+msgstr "Grattis!"
+
+msgid "Şimşek gibi!"
+msgstr "Som blixten!"
+
+msgid "Çok hızlısın!"
+msgstr "Vad snabb du är!"
+
+msgid "Müthiş refleks!"
+msgstr "Vilka reflexer!"
+
+msgid "İşte böyle!"
+msgstr "Just så!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Ser du, du kan!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Du går inte att stoppa!"
+
+msgid "Seri devam ediyor!"
+msgstr "Sviten fortsätter!"
+
+msgid "Süper güç hazır!"
+msgstr "Superkraft redo!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SUPERKRAFT REDO!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "JUST SÅ!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "DU KAN!"
+
+msgid "DURDURULAMAZ!"
+msgstr "OSTOPPBAR!"
+
+msgid "SERİ DEVAM!"
+msgstr "SVITEN FORTSÄTTER!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "SOM BLIXTEN!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "VAD SNABB DU ÄR!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "VILKA REFLEXER!"
+
+msgid "AFERİN!"
+msgstr "BRA JOBBAT!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "UNDERBART!"
+
+msgid "SÜPERSİN!"
+msgstr "DU ÄR SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "MYCKET FINT!"
+
+msgid "KARATECİ"
+msgstr "KARATEKA"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDOUTÖVARE"
+
+msgid "MAVİ KARATECİ"
+msgstr "BLÅ KARATEKA"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "BLÅ TAEKWONDOUTÖVARE"
+
+msgid "SES: AÇIK"
+msgstr "LJUD: PÅ"
+
+msgid "SES: KAPALI"
+msgstr "LJUD: AV"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "VÄLJ DIN FIGUR"
+
+msgid "GERİ"
+msgstr "TILLBAKA"
+
+msgid "DÖVÜŞ!"
+msgstr "KÄMPA!"
+
+msgid "RAKİPTE"
+msgstr "UPPTAGEN"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "ADDITIONSDUELLEN"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Additionsduell för två — tryck och börja!"
+
+msgid "ÇIKIŞ"
+msgstr "AVSLUTA"
+
+msgid "HAKKINDA"
+msgstr "OM"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Vänster halva är spelare 1, höger är spelare 2.  Den som först trycker på rätt svar anfaller!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Snabbt rätt: TRIPPELSPARK  •  Lite långsammare: DUBBELSPARK  •  Svarar motståndaren direkt efter: BLOCK!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Fel svar: du blir omtöcknad   •   3 rätt i rad: SPECIALATTACK   •   Den som tar 2 ronder vinner"
+
+msgid "SÜPER"
+msgstr "SUPER"
+
+msgid "TUR {}"
+msgstr "ROND {}"
+
+msgid "TEKRAR"
+msgstr "IGEN"
+
+msgid "EMİN MİSİN?"
+msgstr "SÄKERT?"
+
+msgid "MENÜ"
+msgstr "MENY"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "SNABBT! SVARA FÖR ATT BLOCKA"
+
+msgid "SERSEMLEDİN!"
+msgstr "DU ÄR OMTÖCKNAD!"
+
+msgid "DOĞRU!"
+msgstr "RÄTT!"
+
+msgid "ÖZEL"
+msgstr "SPECIAL-"
+
+msgid "SALDIRI"
+msgstr "ATTACK"
+
+msgid "SON TUR"
+msgstr "SISTA RONDEN"
+
+msgid "TUR BİTTİ!"
+msgstr "RONDEN SLUT!"
+
+msgid "{} TURU ALDI"
+msgstr "{} TAR RONDEN"
+
+msgid "BERABERE!"
+msgstr "OAVGJORT!"
+
+msgid "{} KAZANDI!"
+msgstr "{} VANN!"
+
+msgid "Mod: {} ({})"
+msgstr "Läge: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Rätt: {}"
+
+msgid "Yanlış: {}"
+msgstr "Fel: {}"
+
+msgid "Başarı: %{}"
+msgstr "Resultat: {} %"
+
+msgid "En uzun seri: {}"
+msgstr "Längsta svit: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Snabbast: {} s"
+
+msgid "En hızlı: —"
+msgstr "Snabbast: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Du svarade aldrig!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Inte ett enda fel!"
+
+msgid "Tekrar çalış:"
+msgstr "Öva igen:"
+
+msgid "TEKRAR OYNA"
+msgstr "SPELA IGEN"
+
+msgid "ANA MENÜ"
+msgstr "HUVUDMENY"
+
+msgid "Toplama Oyunu"
+msgstr "Additionsspel"

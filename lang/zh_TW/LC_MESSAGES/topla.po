@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_TW\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "三連踢"
+
+msgid "ÇİFT TEKME"
+msgstr "二連踢"
+
+msgid "HAFİF VURUŞ"
+msgstr "輕擊"
+
+msgid "ENERJİ DALGASI"
+msgstr "能量波"
+
+msgid "1. OYUNCU"
+msgstr "玩家 1"
+
+msgid "2. OYUNCU"
+msgstr "玩家 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "玩家一贏得本回合"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "玩家二贏得本回合"
+
+msgid "Berabere!"
+msgstr "平手！"
+
+msgid "{} {} sn"
+msgstr "{} {} 秒"
+
+msgid "BLOK!"
+msgstr "格擋！"
+
+msgid "Blok!"
+msgstr "格擋！"
+
+msgid "SERSEMLEDİ!"
+msgstr "暈眩！"
+
+msgid "ENERJİ DALGASI!"
+msgstr "能量波！"
+
+msgid "Enerji dalgası!"
+msgstr "能量波！"
+
+msgid "Dövüş!"
+msgstr "開戰！"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "玩家一獲勝！"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "玩家二獲勝！"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "時間到 — 下一題"
+
+msgid "BLOKLANDI  -{}"
+msgstr "已格擋  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "時間到！"
+
+msgid "Süre bitti!"
+msgstr "時間到！"
+
+msgid "Çok çalışmalısın!"
+msgstr "還要多練習！"
+
+msgid "TEBRİKLER!"
+msgstr "恭喜！"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "還要多多練習！"
+
+msgid "Toplama Dövüşü"
+msgstr "加法對決"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "版本 {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "適用於觸控白板的雙人加法對戰遊戲"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "自由軟體：GNU GPL 3.0 或更新版本"
+
+msgid "Sistem dili"
+msgstr "系統語言"
+
+msgid "KAPAT"
+msgstr "關閉"
+
+msgid "KOLAY"
+msgstr "簡單"
+
+msgid "ORTA"
+msgstr "中等"
+
+msgid "ZOR"
+msgstr "困難"
+
+msgid "Tek basamaklı sayılar"
+msgstr "一位數"
+
+msgid "İki basamaklı sayılar"
+msgstr "兩位數"
+
+msgid "Üç basamaklı sayılar"
+msgstr "三位數"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "找不到粗體字型（需要安裝 fonts-dejavu-core 套件）"
+
+msgid "Birinci tur"
+msgstr "第一回合"
+
+msgid "İkinci tur"
+msgstr "第二回合"
+
+msgid "Üçüncü tur"
+msgstr "第三回合"
+
+msgid "Dördüncü tur"
+msgstr "第四回合"
+
+msgid "Beşinci tur"
+msgstr "第五回合"
+
+msgid "Son tur"
+msgstr "最後一回合"
+
+msgid "Aferin!"
+msgstr "做得好！"
+
+msgid "Bravo!"
+msgstr "太棒了！"
+
+msgid "Harika!"
+msgstr "真精彩！"
+
+msgid "Süpersin!"
+msgstr "你真厲害！"
+
+msgid "Çok güzel!"
+msgstr "非常好！"
+
+msgid "Tebrikler!"
+msgstr "恭喜！"
+
+msgid "Şimşek gibi!"
+msgstr "快如閃電！"
+
+msgid "Çok hızlısın!"
+msgstr "你真快！"
+
+msgid "Müthiş refleks!"
+msgstr "反應神速！"
+
+msgid "İşte böyle!"
+msgstr "就是這樣！"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "看，你做得到！"
+
+msgid "Durdurulamıyorsun!"
+msgstr "勢不可擋！"
+
+msgid "Seri devam ediyor!"
+msgstr "連勝繼續！"
+
+msgid "Süper güç hazır!"
+msgstr "超能力就緒！"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "超能力就緒！"
+
+msgid "İŞTE BÖYLE!"
+msgstr "就是這樣！"
+
+msgid "YAPABİLİRSİN!"
+msgstr "你可以的！"
+
+msgid "DURDURULAMAZ!"
+msgstr "勢不可擋！"
+
+msgid "SERİ DEVAM!"
+msgstr "連勝繼續！"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "快如閃電！"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "你真快！"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "反應神速！"
+
+msgid "AFERİN!"
+msgstr "做得好！"
+
+msgid "BRAVO!"
+msgstr "太棒了！"
+
+msgid "HARİKA!"
+msgstr "真精彩！"
+
+msgid "SÜPERSİN!"
+msgstr "你真厲害！"
+
+msgid "ÇOK GÜZEL!"
+msgstr "非常好！"
+
+msgid "KARATECİ"
+msgstr "空手道選手"
+
+msgid "TEKVANDOCU"
+msgstr "跆拳道選手"
+
+msgid "MAVİ KARATECİ"
+msgstr "藍色空手道選手"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "藍色跆拳道選手"
+
+msgid "SES: AÇIK"
+msgstr "聲音：開"
+
+msgid "SES: KAPALI"
+msgstr "聲音：關"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "選擇你的角色"
+
+msgid "GERİ"
+msgstr "返回"
+
+msgid "DÖVÜŞ!"
+msgstr "開戰！"
+
+msgid "RAKİPTE"
+msgstr "對手已選"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "加法對決"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "雙人加法對戰 — 點一下開始！"
+
+msgid "ÇIKIŞ"
+msgstr "離開"
+
+msgid "HAKKINDA"
+msgstr "關於"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "左半邊是玩家 1，右半邊是玩家 2。  先點中正確答案的人發動攻擊！"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "答得快：三連踢  •  稍慢：二連踢  •  對手緊接著答對：格擋！"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "答錯：你會暈眩   •   連續答對 3 題：特殊攻擊   •   先贏 2 回合者獲勝"
+
+msgid "SÜPER"
+msgstr "超級"
+
+msgid "TUR {}"
+msgstr "第 {} 回合"
+
+msgid "TEKRAR"
+msgstr "再來"
+
+msgid "EMİN MİSİN?"
+msgstr "確定嗎？"
+
+msgid "MENÜ"
+msgstr "選單"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "快！答對即可格擋"
+
+msgid "SERSEMLEDİN!"
+msgstr "你被擊暈了！"
+
+msgid "DOĞRU!"
+msgstr "正確！"
+
+msgid "ÖZEL"
+msgstr "特殊"
+
+msgid "SALDIRI"
+msgstr "攻擊"
+
+msgid "SON TUR"
+msgstr "最後回合"
+
+msgid "TUR BİTTİ!"
+msgstr "回合結束！"
+
+msgid "{} TURU ALDI"
+msgstr "{} 贏得回合"
+
+msgid "BERABERE!"
+msgstr "平手！"
+
+msgid "{} KAZANDI!"
+msgstr "{} 獲勝！"
+
+msgid "Mod: {} ({})"
+msgstr "模式：{}（{}）"
+
+msgid "Doğru: {}"
+msgstr "正確：{}"
+
+msgid "Yanlış: {}"
+msgstr "錯誤：{}"
+
+msgid "Başarı: %{}"
+msgstr "正確率：{}%"
+
+msgid "En uzun seri: {}"
+msgstr "最長連對：{}"
+
+msgid "En hızlı: {} sn"
+msgstr "最快：{} 秒"
+
+msgid "En hızlı: —"
+msgstr "最快：—"
+
+msgid "Hiç cevap vermedin!"
+msgstr "你一題都沒答！"
+
+msgid "Hiç yanlış yok!"
+msgstr "一題都沒錯！"
+
+msgid "Tekrar çalış:"
+msgstr "再練練："
+
+msgid "TEKRAR OYNA"
+msgstr "再玩一次"
+
+msgid "ANA MENÜ"
+msgstr "主選單"
+
+msgid "Toplama Oyunu"
+msgstr "加法遊戲"

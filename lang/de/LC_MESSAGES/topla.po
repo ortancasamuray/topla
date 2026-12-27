@@ -1,0 +1,354 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+
+msgid "ÜÇLÜ TEKME"
+msgstr "DREIFACHKICK"
+
+msgid "ÇİFT TEKME"
+msgstr "DOPPELKICK"
+
+msgid "HAFİF VURUŞ"
+msgstr "LEICHTER TREFFER"
+
+msgid "ENERJİ DALGASI"
+msgstr "ENERGIEWELLE"
+
+msgid "1. OYUNCU"
+msgstr "SPIELER 1"
+
+msgid "2. OYUNCU"
+msgstr "SPIELER 2"
+
+msgid "Birinci oyuncu turu aldı"
+msgstr "Spieler eins gewinnt die Runde"
+
+msgid "İkinci oyuncu turu aldı"
+msgstr "Spieler zwei gewinnt die Runde"
+
+msgid "Berabere!"
+msgstr "Unentschieden!"
+
+msgid "{} {} sn"
+msgstr "{} {} s"
+
+msgid "BLOK!"
+msgstr "BLOCK!"
+
+msgid "Blok!"
+msgstr "Block!"
+
+msgid "SERSEMLEDİ!"
+msgstr "BENOMMEN!"
+
+msgid "ENERJİ DALGASI!"
+msgstr "ENERGIEWELLE!"
+
+msgid "Enerji dalgası!"
+msgstr "Energiewelle!"
+
+msgid "Dövüş!"
+msgstr "Kampf!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Spieler eins gewinnt!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Spieler zwei gewinnt!"
+
+msgid "SÜRE DOLDU — SIRADAKİ SORU"
+msgstr "ZEIT UM — NÄCHSTE AUFGABE"
+
+msgid "BLOKLANDI  -{}"
+msgstr "GEBLOCKT  -{}"
+
+msgid "SÜRE BİTTİ!"
+msgstr "ZEIT ABGELAUFEN!"
+
+msgid "Süre bitti!"
+msgstr "Zeit abgelaufen!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Du musst mehr üben!"
+
+msgid "TEBRİKLER!"
+msgstr "GLÜCKWUNSCH!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Du musst noch mehr üben!"
+
+msgid "Toplama Dövüşü"
+msgstr "Additions-Kampf"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için toplama dövüşü oyunu"
+msgstr "Additions-Kampfspiel für zwei an der Touch-Tafel"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Freie Software: GNU GPL 3.0 oder später"
+
+msgid "Sistem dili"
+msgstr "Systemsprache"
+
+msgid "KAPAT"
+msgstr "SCHLIESSEN"
+
+msgid "KOLAY"
+msgstr "LEICHT"
+
+msgid "ORTA"
+msgstr "MITTEL"
+
+msgid "ZOR"
+msgstr "SCHWER"
+
+msgid "Tek basamaklı sayılar"
+msgstr "Einstellige Zahlen"
+
+msgid "İki basamaklı sayılar"
+msgstr "Zweistellige Zahlen"
+
+msgid "Üç basamaklı sayılar"
+msgstr "Dreistellige Zahlen"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Fette Schrift nicht gefunden (Paket fonts-dejavu-core muss installiert sein)"
+
+msgid "Birinci tur"
+msgstr "Runde eins"
+
+msgid "İkinci tur"
+msgstr "Runde zwei"
+
+msgid "Üçüncü tur"
+msgstr "Runde drei"
+
+msgid "Dördüncü tur"
+msgstr "Runde vier"
+
+msgid "Beşinci tur"
+msgstr "Runde fünf"
+
+msgid "Son tur"
+msgstr "Letzte Runde"
+
+msgid "Aferin!"
+msgstr "Gut gemacht!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Wunderbar!"
+
+msgid "Süpersin!"
+msgstr "Du bist super!"
+
+msgid "Çok güzel!"
+msgstr "Sehr schön!"
+
+msgid "Tebrikler!"
+msgstr "Glückwunsch!"
+
+msgid "Şimşek gibi!"
+msgstr "Blitzschnell!"
+
+msgid "Çok hızlısın!"
+msgstr "Du bist sehr schnell!"
+
+msgid "Müthiş refleks!"
+msgstr "Tolle Reflexe!"
+
+msgid "İşte böyle!"
+msgstr "Genau so!"
+
+msgid "Gördün mü, yapabilirsin!"
+msgstr "Siehst du, du kannst es!"
+
+msgid "Durdurulamıyorsun!"
+msgstr "Du bist nicht zu stoppen!"
+
+msgid "Seri devam ediyor!"
+msgstr "Die Serie geht weiter!"
+
+msgid "Süper güç hazır!"
+msgstr "Superkraft bereit!"
+
+msgid "SÜPER GÜÇ HAZIR!"
+msgstr "SUPERKRAFT BEREIT!"
+
+msgid "İŞTE BÖYLE!"
+msgstr "GENAU SO!"
+
+msgid "YAPABİLİRSİN!"
+msgstr "DU KANNST ES!"
+
+msgid "DURDURULAMAZ!"
+msgstr "NICHT ZU STOPPEN!"
+
+msgid "SERİ DEVAM!"
+msgstr "SERIE LÄUFT!"
+
+msgid "ŞİMŞEK GİBİ!"
+msgstr "BLITZSCHNELL!"
+
+msgid "ÇOK HIZLISIN!"
+msgstr "SEHR SCHNELL!"
+
+msgid "MÜTHİŞ REFLEKS!"
+msgstr "TOLLE REFLEXE!"
+
+msgid "AFERİN!"
+msgstr "GUT GEMACHT!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "WUNDERBAR!"
+
+msgid "SÜPERSİN!"
+msgstr "DU BIST SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "SEHR SCHÖN!"
+
+msgid "KARATECİ"
+msgstr "KARATEKA"
+
+msgid "TEKVANDOCU"
+msgstr "TAEKWONDOIN"
+
+msgid "MAVİ KARATECİ"
+msgstr "BLAUER KARATEKA"
+
+msgid "MAVİ TEKVANDOCU"
+msgstr "BLAUER TAEKWONDOIN"
+
+msgid "SES: AÇIK"
+msgstr "TON: AN"
+
+msgid "SES: KAPALI"
+msgstr "TON: AUS"
+
+msgid "KARAKTERİNİ SEÇ"
+msgstr "WÄHLE DEINE FIGUR"
+
+msgid "GERİ"
+msgstr "ZURÜCK"
+
+msgid "DÖVÜŞ!"
+msgstr "KAMPF!"
+
+msgid "RAKİPTE"
+msgstr "VERGEBEN"
+
+msgid "TOPLAMA DÖVÜŞÜ"
+msgstr "ADDITIONS-KAMPF"
+
+msgid "Toplama işlemi ile iki kişilik dövüş — dokun ve başla!"
+msgstr "Additions-Kampf für zwei — tippen und los!"
+
+msgid "ÇIKIŞ"
+msgstr "BEENDEN"
+
+msgid "HAKKINDA"
+msgstr "ÜBER"
+
+msgid "Sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun.  Doğru cevaba ilk dokunan saldırır!"
+msgstr "Linke Hälfte Spieler 1, rechte Hälfte Spieler 2.  Wer zuerst die richtige Antwort tippt, greift an!"
+
+msgid "Çabuk doğru: ÜÇLÜ TEKME  •  Biraz yavaş: ÇİFT TEKME  •  Rakip hemen ardından bilirse: BLOK!"
+msgstr "Schnell richtig: DREIFACHKICK  •  Etwas langsamer: DOPPELKICK  •  Weiß es der Gegner gleich danach: BLOCK!"
+
+msgid "Yanlış cevap: sersemlersin   •   Üst üste 3 doğru: ÖZEL SALDIRI   •   2 turu alan kazanır"
+msgstr "Falsch: du bist benommen   •   3 richtige in Folge: SPEZIALANGRIFF   •   Wer 2 Runden holt, gewinnt"
+
+msgid "SÜPER"
+msgstr "SUPER"
+
+msgid "TUR {}"
+msgstr "RUNDE {}"
+
+msgid "TEKRAR"
+msgstr "NOCHMAL"
+
+msgid "EMİN MİSİN?"
+msgstr "SICHER?"
+
+msgid "MENÜ"
+msgstr "MENÜ"
+
+msgid "ÇABUK! BLOK İÇİN CEVAPLA"
+msgstr "SCHNELL! ANTWORTE ZUM BLOCKEN"
+
+msgid "SERSEMLEDİN!"
+msgstr "DU BIST BENOMMEN!"
+
+msgid "DOĞRU!"
+msgstr "RICHTIG!"
+
+msgid "ÖZEL"
+msgstr "SPEZIAL"
+
+msgid "SALDIRI"
+msgstr "ANGRIFF"
+
+msgid "SON TUR"
+msgstr "LETZTE RUNDE"
+
+msgid "TUR BİTTİ!"
+msgstr "RUNDE VORBEI!"
+
+msgid "{} TURU ALDI"
+msgstr "{} HOLT DIE RUNDE"
+
+msgid "BERABERE!"
+msgstr "UNENTSCHIEDEN!"
+
+msgid "{} KAZANDI!"
+msgstr "{} GEWINNT!"
+
+msgid "Mod: {} ({})"
+msgstr "Modus: {} ({})"
+
+msgid "Doğru: {}"
+msgstr "Richtig: {}"
+
+msgid "Yanlış: {}"
+msgstr "Falsch: {}"
+
+msgid "Başarı: %{}"
+msgstr "Erfolg: {} %"
+
+msgid "En uzun seri: {}"
+msgstr "Längste Serie: {}"
+
+msgid "En hızlı: {} sn"
+msgstr "Schnellste: {} s"
+
+msgid "En hızlı: —"
+msgstr "Schnellste: —"
+
+msgid "Hiç cevap vermedin!"
+msgstr "Du hast nie geantwortet!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Kein einziger Fehler!"
+
+msgid "Tekrar çalış:"
+msgstr "Noch einmal üben:"
+
+msgid "TEKRAR OYNA"
+msgstr "NOCHMAL SPIELEN"
+
+msgid "ANA MENÜ"
+msgstr "HAUPTMENÜ"
+
+msgid "Toplama Oyunu"
+msgstr "Additions-Spiel"

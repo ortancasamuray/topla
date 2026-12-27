@@ -4,6 +4,7 @@
 //! Alt %45: sol yarı 1. oyuncunun, sağ yarı 2. oyuncunun paneli; her
 //! panelde 2×2 cevap düğmesi ve dış kenarda ÖZEL SALDIRI düğmesi.
 
+use bacak_dil::trt;
 use crate::combat::{Pose, COMBO_FOR_SUPER, MAX_HP};
 use crate::game::{Effect, EffectKind, Exchange, Game, State, OVER_LOCK, P_COLORS, P_NAMES, ROUND_START_TIME, SPECIAL_CHARGE, SPECIAL_HIT_AT};
 use crate::math_engine::Difficulty;
@@ -188,6 +189,9 @@ fn draw_menu(c: &mut Canvas, g: &Game) {
     draw_fighter(c, &demo, 1, l.w * 0.91, l.h * 0.33, l.h * 0.22, -1.0, g.time, 1.7);
 
     let colors = [0x2ECC71, 0xF39C12, 0xE74C3C];
+    // Üç ad aynı boyda: en uzunu düğmeye sığacak kadar (çevirilerde "ZOR" uzundur).
+    let widest = Difficulty::ALL.iter().map(|d| c.text.measure(bacak_dil::tr(d.label()), 92.0 * s)).fold(1.0, f32::max);
+    let label_px = 92.0 * s * ((l.menu_modes[0].w - 50.0 * s) / widest).min(1.0);
     for (i, d) in Difficulty::ALL.iter().enumerate() {
         let r = l.menu_modes[i];
         let bob = (g.time * 2.5 + i as f32).sin() * 5.0 * s;
@@ -198,7 +202,7 @@ fn draw_menu(c: &mut Canvas, g: &Game) {
             c.rrect(8.0 * s, 10.0 * s, w, h, 36.0 * s, hexa(0x000000, 0.35));
             c.vgrad(0.0, 0.0, w, h, 36.0 * s, mix(hex(col), hex(WHITE), 0.25), hex(col));
             c.rrect_stroke(3.0 * s, 3.0 * s, w - 6.0 * s, h - 6.0 * s, 34.0 * s, 6.0 * s, hex(WHITE));
-            c.text_outline(d.label(), w / 2.0, h * 0.27, 92.0 * s, hex(WHITE), hex(0x202020), Align::Center);
+            c.text_outline(bacak_dil::tr(d.label()), w / 2.0, h * 0.27, label_px, hex(WHITE), hex(0x202020), Align::Center);
             c.text(d.range_text(), w / 2.0, h * 0.58, 76.0 * s, hex(0x141414), Align::Center);
             c.text(d.description(), w / 2.0, h * 0.83, 32.0 * s, hex(0x141414), Align::Center);
         });
@@ -476,7 +480,7 @@ fn draw_hud(c: &mut Canvas, g: &Game) {
     c.circle(cx, cy, 50.0 * s, hex(0x0A0A14));
     c.circle(cx, cy, 44.0 * s, if low { hex(0x7A1010) } else { hex(0x12505A) });
     c.text_outline(&format!("{}", g.round_timer.ceil() as i32), cx, cy, 52.0 * s, hex(WHITE), hex(0x101010), Align::Center);
-    c.text(&format!("TUR {}", g.round), cx, cy + 66.0 * s, 28.0 * s, hex(YELLOW), Align::Center);
+    c.text(&trt("TUR {}", &[&g.round]), cx, cy + 66.0 * s, 28.0 * s, hex(YELLOW), Align::Center);
 
     // Soru kutusu. Vuruşlar sırasında gizlenir: rakibin önüne atılan dövüşçünün
     // başını örterdi (soru o sırada cevaplanmıştır, panellerde de yazılıdır).
@@ -661,9 +665,9 @@ fn draw_round_start(c: &mut Canvas, g: &Game, t: f32) {
     let y = l.arena.h * 0.48;
     if t < ROUND_START_TIME * 0.55 {
         let last = g.fighters.iter().all(|f| f.round_wins == 1);
-        let txt = if last { "SON TUR".to_string() } else { format!("TUR {}", g.round) };
+        let txt = if last { "SON TUR".to_string() } else { trt("TUR {}", &[&g.round]) };
         banner(c, g, &txt, y, 150.0, YELLOW, t);
-        c.text(&format!("{}  •  {}", g.difficulty.label(), g.difficulty.description()), l.w / 2.0, y + 110.0 * l.s, 40.0 * l.s, hex(WHITE), Align::Center);
+        c.text(&trt("{}  •  {}", &[&g.difficulty.label(), &g.difficulty.description()]), l.w / 2.0, y + 110.0 * l.s, 40.0 * l.s, hex(WHITE), Align::Center);
     } else {
         banner(c, g, "DÖVÜŞ!", y, 190.0, 0xFF5A36, t - ROUND_START_TIME * 0.55);
     }
@@ -677,7 +681,7 @@ fn draw_round_end(c: &mut Canvas, g: &Game, t: f32, winner: Option<usize>) {
         Some(w) => {
             banner(c, g, "TUR BİTTİ!", y, 130.0, YELLOW, t);
             if t > 0.5 {
-                c.text_outline(&format!("{} TURU ALDI", P_NAMES[w]), l.w / 2.0, y + 120.0 * l.s, 64.0 * l.s, hex(P_COLORS[w]), hex(WHITE), Align::Center);
+                c.text_outline(&trt("{} TURU ALDI", &[&P_NAMES[w]]), l.w / 2.0, y + 120.0 * l.s, 64.0 * l.s, hex(P_COLORS[w]), hex(WHITE), Align::Center);
             }
         }
         None => banner(c, g, "BERABERE!", y, 130.0, YELLOW, t),
@@ -688,8 +692,8 @@ fn draw_match_over(c: &mut Canvas, g: &Game, winner: usize, t: f32) {
     let l = g.layout;
     let s = l.s;
     c.rect(0.0, 0.0, l.w, l.h, hexa(0x0A0620, 0.86 * (t / 0.4).min(1.0)));
-    c.text_outline(&format!("{} KAZANDI!", P_NAMES[winner]), l.w / 2.0, l.h * 0.1, 120.0 * s, hex(YELLOW), hex(P_COLORS[winner]), Align::Center);
-    c.text(&format!("Mod: {} ({})", g.difficulty.label(), g.difficulty.range_text()), l.w / 2.0, l.h * 0.19, 38.0 * s, hexa(WHITE, 0.85), Align::Center);
+    c.text_outline(&trt("{} KAZANDI!", &[&P_NAMES[winner]]), l.w / 2.0, l.h * 0.1, 120.0 * s, hex(YELLOW), hex(P_COLORS[winner]), Align::Center);
+    c.text(&trt("Mod: {} ({})", &[&g.difficulty.label(), &g.difficulty.range_text()]), l.w / 2.0, l.h * 0.19, 38.0 * s, hexa(WHITE, 0.85), Align::Center);
 
     // Kazanan ortada zafer pozunda
     let f = &g.fighters[winner];
@@ -717,12 +721,12 @@ fn draw_match_over(c: &mut Canvas, g: &Game, winner: usize, t: f32) {
         let total = st.correct + st.wrong;
         let acc = if total > 0 { st.correct * 100 / total } else { 0 };
         let rows = [
-            format!("Doğru: {}", st.correct),
-            format!("Yanlış: {}", st.wrong),
-            format!("Başarı: %{}", acc),
-            format!("En uzun seri: {}", st.best_streak),
+            trt("Doğru: {}", &[&st.correct]),
+            trt("Yanlış: {}", &[&st.wrong]),
+            trt("Başarı: %{}", &[&acc]),
+            trt("En uzun seri: {}", &[&st.best_streak]),
             match st.fastest {
-                Some(f) => format!("En hızlı: {:.1} sn", f),
+                Some(f) => trt("En hızlı: {} sn", &[&format!("{:.1}", f)]),
                 None => "En hızlı: —".into(),
             },
         ];

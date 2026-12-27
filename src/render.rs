@@ -11,7 +11,7 @@ use tiny_skia::{
 };
 
 use crate::combat::{AttackKind, Fighter, Pose};
-use crate::sprite::SpriteSet;
+use crate::sprite::Character;
 
 /// Renkler tuvale **BGRA bayt sırasıyla** yazılır: tiny-skia "kırmızı"
 /// kanalına mavi, "mavi" kanalına kırmızı konur. Böylece tuvalin baytları
@@ -87,8 +87,10 @@ pub struct Canvas {
     pub text: TextEngine,
     /// Hazır çizilmiş parçalar (düğmeler, arka plan); boyut değişince silinir.
     cache: HashMap<String, Pixmap>,
-    /// PNG dövüşçü görselleri (yoksa geometrik çizim).
-    pub sprites: [Option<SpriteSet>; 2],
+    /// Seçilebilen PNG karakterler (boşsa geometrik çizim).
+    pub roster: Vec<Character>,
+    /// Oyuncuların karakteri (`roster` sırası).
+    pub pick: [usize; 2],
 }
 
 /// Ön-çarpılmış RGBA kaynağı hedefin üzerine "over" kuralıyla yazar.
@@ -167,13 +169,17 @@ pub fn rrect_path(x: f32, y: f32, w: f32, h: f32, r: f32) -> Option<Path> {
 
 impl Canvas {
     pub fn new(w: u32, h: u32, text: TextEngine) -> Self {
-        Self { pm: Pixmap::new(w.max(1), h.max(1)).expect("tuval"), text, cache: HashMap::new(), sprites: [None, None] }
+        Self { pm: Pixmap::new(w.max(1), h.max(1)).expect("tuval"), text, cache: HashMap::new(), roster: Vec::new(), pick: [0, 1] }
+    }
+
+    pub fn has_sprite(&self, p: usize) -> bool {
+        self.pick[p] < self.roster.len()
     }
 
     /// Oyuncunun PNG pozunu ayak çapası `(x, floor)` olacak biçimde çizer;
     /// görsel yoksa `None`. Dönen dikdörtgen: (sol, üst, genişlik, yükseklik).
     pub fn sprite_pose(&mut self, p: usize, pose: Pose, t: f32, height: f32, mirror: bool, x: f32, floor: f32, white: f32) -> Option<(f32, f32, f32, f32)> {
-        let set = self.sprites.get_mut(p)?.as_mut()?;
+        let set = &mut self.roster.get_mut(self.pick[p])?.set;
         let pl = set.get(pose, t, height, mirror)?;
         let (px, py) = (x + pl.dx, floor + pl.dy);
         blit_tint(&mut self.pm, pl.pm, px.round() as i32, py.round() as i32, white);
@@ -576,7 +582,7 @@ fn skeleton(pose: Pose, t: f32, time: f32, phase: f32) -> Skel {
 /// Çizgi film tarzı geometrik dövüşçü. `facing`: +1 sağa, −1 sola bakar.
 #[allow(clippy::too_many_arguments)]
 pub fn draw_fighter(c: &mut Canvas, f: &Fighter, p: usize, x: f32, floor: f32, height: f32, facing: f32, time: f32, phase: f32) {
-    if c.sprites[p].is_some() && draw_fighter_sprite(c, f, p, x, floor, height, facing, time, phase) {
+    if c.has_sprite(p) && draw_fighter_sprite(c, f, p, x, floor, height, facing, time, phase) {
         return;
     }
     let style = &STYLES[p];

@@ -75,6 +75,8 @@ struct App {
     audio: Option<sound::Audio>,
     was_menu: bool,
     sound_on: bool,
+    /// Kaydedilmiş son karakter seçimi.
+    pick: [usize; 2],
     /// TOPLA_OLCUM ortam değişkeni varsa saniyede bir kare/çizim süresi yazılır.
     stats: Option<(Instant, u32, Duration, Duration)>,
 }
@@ -133,9 +135,10 @@ impl App {
             KeyCode::KeyK => g.answer(1, 2),
             KeyCode::KeyL => g.answer(1, 3),
             KeyCode::KeyI => g.special(1),
-            KeyCode::Digit1 if g.state == game::State::Menu => g.start_match(math_engine::Difficulty::Kolay),
-            KeyCode::Digit2 if g.state == game::State::Menu => g.start_match(math_engine::Difficulty::Orta),
-            KeyCode::Digit3 if g.state == game::State::Menu => g.start_match(math_engine::Difficulty::Zor),
+            KeyCode::Digit1 if g.state == game::State::Menu => g.choose_mode(math_engine::Difficulty::Kolay),
+            KeyCode::Digit2 if g.state == game::State::Menu => g.choose_mode(math_engine::Difficulty::Orta),
+            KeyCode::Digit3 if g.state == game::State::Menu => g.choose_mode(math_engine::Difficulty::Zor),
+            KeyCode::Enter if g.state == game::State::Select => g.start_match(g.difficulty),
             KeyCode::Enter => {
                 if let game::State::MatchOver { t, .. } = g.state {
                     if t >= game::OVER_LOCK {
@@ -162,6 +165,10 @@ impl App {
         }
         self.game.cues.clear();
         self.was_menu = in_menu;
+        if self.game.pick != self.pick {
+            self.pick = self.game.pick;
+            save_pick(&self.canvas, self.pick);
+        }
         if self.game.sound_on != self.sound_on {
             self.sound_on = self.game.sound_on;
             save_sound_setting(self.sound_on);
@@ -300,6 +307,31 @@ fn save_sound_setting(on: bool) {
     }
 }
 
+/// Oyuna seçilebilen karakterleri ve başlangıç seçimini bildirir.
+fn set_roster(g: &mut Game, c: &Canvas, saved: &[String]) {
+    let ids: Vec<String> = c.roster.iter().map(|r| r.id.clone()).collect();
+    g.roster = c.roster.iter().map(|r| r.name.clone()).collect();
+    g.pick = sprite::initial_pick(&ids, saved);
+}
+
+/// Son karakter seçimi: `~/.config/topla/karakter`, satır başına bir dizin adı.
+fn pick_file() -> Option<std::path::PathBuf> {
+    Some(mute_file()?.with_file_name("karakter"))
+}
+
+fn load_pick() -> Vec<String> {
+    let text = pick_file().and_then(|f| std::fs::read_to_string(f).ok()).unwrap_or_default();
+    text.lines().map(|l| l.trim().to_string()).collect()
+}
+
+fn save_pick(c: &Canvas, pick: [usize; 2]) {
+    let (Some(f), Some(a), Some(b)) = (pick_file(), c.roster.get(pick[0]), c.roster.get(pick[1])) else { return };
+    if let Some(d) = f.parent() {
+        let _ = std::fs::create_dir_all(d);
+    }
+    let _ = std::fs::write(&f, format!("{}\n{}\n", a.id, b.id));
+}
+
 fn seed() -> u64 {
     SystemTime::now().duration_since(UNIX_EPOCH).map(|d| d.as_nanos() as u64).unwrap_or(1)
 }
@@ -309,8 +341,9 @@ fn preview(dir: &str) -> Result<(), String> {
     std::fs::create_dir_all(dir).map_err(|e| e.to_string())?;
     let (w, h) = (1920u32, 1080u32);
     let mut canvas = Canvas::new(w, h, TextEngine::load()?);
-    canvas.sprites = sprite::load_all();
+    canvas.roster = sprite::load_all();
     let mut g = Game::new(Layout::new(w as f32, h as f32), 7);
+    set_roster(&mut g, &canvas, &[]);
     let step = |g: &mut Game, secs: f32| {
         let mut t = 0.0;
         while t < secs {
@@ -348,6 +381,10 @@ fn preview(dir: &str) -> Result<(), String> {
     g.about = true;
     save(&g, "00-hakkinda")?;
     g.about = false;
+    if g.roster.len() >= 2 {
+        g.choose_mode(math_engine::Difficulty::Kolay);
+        save(&g, "01-secim")?;
+    }
     g.start_match(math_engine::Difficulty::Zor);
     step(&mut g, 0.4);
     save(&g, "02-tur-basi")?;
@@ -498,15 +535,17 @@ fn main() {
     let event_loop = EventLoop::new().expect("olay döngüsü");
     let now = Instant::now();
     let mut canvas = Canvas::new(1920, 1080, text);
-    canvas.sprites = sprite::load_all();
+    canvas.roster = sprite::load_all();
     let sound_on = !mute_file().is_some_and(|f| f.exists());
     let audio = if std::env::var_os("TOPLA_SESSIZ").is_some() { None } else { sound::Audio::open() };
     let mut game = Game::new(Layout::new(1920.0, 1080.0), seed());
     game.sound_on = sound_on;
+    set_roster(&mut game, &canvas, &load_pick());
     let mut app = App {
         audio,
         was_menu: true,
         sound_on,
+        pick: game.pick,
         gfx: None,
         canvas,
         game,

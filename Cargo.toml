@@ -38,6 +38,8 @@ assets = [
     ["desktop/topla.desktop", "usr/share/applications/", "644"],
     ["icons/hicolor/scalable/apps/topla.svg", "usr/share/icons/hicolor/scalable/apps/", "644"],
     ["assets/ses/*.wav", "usr/share/topla/ses/", "644"],
-    ["assets/karakter/oyuncu1/*.png", "usr/share/topla/karakter/oyuncu1/", "644"],
-    ["assets/karakter/oyuncu2/*.png", "usr/share/topla/karakter/oyuncu2/", "644"],
+    ["assets/karakter/karateci/*.png", "usr/share/topla/karakter/karateci/", "644"],
+    ["assets/karakter/karateci-mavi/*.png", "usr/share/topla/karakter/karateci-mavi/", "644"],
+    ["assets/karakter/tekvandocu/*.png", "usr/share/topla/karakter/tekvandocu/", "644"],
+    ["assets/karakter/tekvandocu-mavi/*.png", "usr/share/topla/karakter/tekvandocu-mavi/", "644"],
 ]

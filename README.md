@@ -11,6 +11,7 @@ Doğru cevaba ilk dokunan oyuncunun karakteri saldırır. Sayıların basamak sa
 - Kolay: tek basamaklı, Orta: iki basamaklı, Zor: üç basamaklı sayılar
 - Süreler zorluğa göre ayarlanır; çeldiriciler unutulan elde gibi sık yapılan hatalardan gelir
 - Çabuk cevaba ÜÇLÜ TEKME, biraz yavaşına ÇİFT TEKME
+- Karakter seçimi: karateci, tekvandocu ve mavi kıyafetli eşleri
 - Blok, süper göstergesi ve ÖZEL saldırı
 - Doğru cevaplara sesli övgü ve anonslar
 - MENÜ ekranın altında ortada (iki kez dokunma); düğmeler kenarlarda
@@ -19,7 +20,7 @@ Doğru cevaba ilk dokunan oyuncunun karakteri saldırır. Sayıların basamak sa
 ## Kurulum
 
 ```sh
-sudo apt install ./topla_0.1.0-2_amd64.deb
+sudo apt install ./topla_0.1.0-3_amd64.deb
 ```
 
 ## Derleme

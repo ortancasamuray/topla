@@ -1,7 +1,7 @@
 //! Oyun durum makinesi.
 //!
 //! ```text
-//! Menu ──(zorluk seç)──► RoundStart ──(2.4 sn)──► Fighting ◄──────────────┐
+//! Menu ──(zorluk)──► Select ──(DÖVÜŞ!)──► RoundStart ──(2.4 sn)──► Fighting ◄──────────────┐
 //!   ▲                        ▲                    │  │                    │
 //!   │                        │       (ÖZEL düğmesi)  │ (can 0 / süre bitti)│
 //!   │                        │                    ▼  ▼                    │
@@ -35,6 +35,8 @@ pub const OVER_LOCK: f32 = 1.5;
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub enum State {
     Menu,
+    /// Karakter seçimi (zorluk seçildikten sonra, `Game::difficulty`).
+    Select,
     RoundStart { t: f32 },
     Fighting,
     SpecialAttack { attacker: usize, t: f32, applied: bool },
@@ -96,6 +98,10 @@ pub struct Game {
     pub button_flash: [[(f32, bool); 4]; 2],
     /// MENÜ düğmesine ilk dokunuştan sonra onay için kalan süre.
     pub pause_armed: f32,
+    /// Seçilebilen karakterlerin adları; boşsa seçim ekranı atlanır.
+    pub roster: Vec<String>,
+    /// Oyuncuların karakteri (`roster` sırası); ikisi hep farklıdır.
+    pub pick: [usize; 2],
     pub layout: Layout,
     pub quit: bool,
     /// Menüde Hakkında kartı açık.
@@ -131,6 +137,8 @@ impl Game {
             time: 0.0,
             button_flash: [[(0.0, false); 4]; 2],
             pause_armed: 0.0,
+            roster: Vec::new(),
+            pick: [0, 1],
             layout,
             quit: false,
             about: false,
@@ -147,6 +155,24 @@ impl Game {
     /// Seçili zorluğun süreleri.
     pub fn tempo(&self) -> Tempo {
         self.difficulty.tempo()
+    }
+
+    /// Zorluk seçildi: karakter seçimine, seçenek yoksa doğrudan maça geçer.
+    pub fn choose_mode(&mut self, d: Difficulty) {
+        if self.roster.len() < 2 {
+            self.start_match(d);
+        } else {
+            self.difficulty = d;
+            self.state = State::Select;
+        }
+    }
+
+    /// Oyuncu `p`, `i`. karakteri ister; rakipteki karakter alınamaz.
+    pub fn choose(&mut self, p: usize, i: usize) {
+        if i < self.roster.len() && self.pick[1 - p] != i && self.pick[p] != i {
+            self.pick[p] = i;
+            self.sfx(Sfx::Tap);
+        }
     }
 
     pub fn start_match(&mut self, d: Difficulty) {
@@ -250,7 +276,7 @@ impl Game {
     /// Yönlendiriciden gelen parmak inişi. `side`, parmağın sahibi olan oyuncu.
     pub fn tap(&mut self, side: Side, x: f32, y: f32) {
         let l = self.layout;
-        let pause_visible = !matches!(self.state, State::Menu | State::MatchOver { .. });
+        let pause_visible = !matches!(self.state, State::Menu | State::Select | State::MatchOver { .. });
         if pause_visible && l.pause.contains(x, y) {
             if self.pause_armed > 0.0 {
                 self.go_menu();
@@ -285,8 +311,23 @@ impl Game {
                 for (i, r) in l.menu_modes.iter().enumerate() {
                     if r.contains(x, y) {
                         self.sfx(Sfx::Tap);
-                        self.start_match(Difficulty::ALL[i]);
+                        self.choose_mode(Difficulty::ALL[i]);
                         return;
+                    }
+                }
+            }
+            State::Select => {
+                if l.select_go.contains(x, y) {
+                    self.sfx(Sfx::Tap);
+                    self.start_match(self.difficulty);
+                } else if l.select_back.contains(x, y) {
+                    self.sfx(Sfx::Tap);
+                    self.go_menu();
+                } else {
+                    // Herkes yalnız kendi yarısındaki kartlardan seçer.
+                    let p = side.player();
+                    if let Some(i) = (0..self.roster.len()).find(|&i| l.select_card(p, i, self.roster.len()).contains(x, y)) {
+                        self.choose(p, i);
                     }
                 }
             }
@@ -434,7 +475,7 @@ impl Game {
         }
 
         match self.state {
-            State::Menu => {}
+            State::Menu | State::Select => {}
             State::RoundStart { t: t0 } => {
                 let t = t0 + dt;
                 // "DÖVÜŞ!" yazısının çıktığı an (ui ile aynı eşik)
@@ -791,6 +832,56 @@ mod tests {
             }
         }
         assert!(matches!(g.state, State::MatchOver { winner: 0, .. }));
+    }
+
+    #[test]
+    fn karakter_secimi() {
+        let mut g = Game::new(Layout::new(1920.0, 1080.0), 5);
+        g.choose_mode(Difficulty::Orta);
+        assert!(matches!(g.state, State::RoundStart { .. }), "karakter yoksa seçim atlanır");
+        g.go_menu();
+        g.roster = ["A", "B", "C", "D"].map(String::from).to_vec();
+        let l = g.layout;
+        let m = l.menu_modes[1];
+        g.tap(Side::Left, m.cx(), m.cy());
+        assert_eq!((g.state, g.difficulty), (State::Select, Difficulty::Orta));
+        let tap = |g: &mut Game, side: Side, p: usize, i: usize| {
+            let r = l.select_card(p, i, 4);
+            g.tap(side, r.cx(), r.cy());
+        };
+        tap(&mut g, Side::Left, 0, 2);
+        assert_eq!(g.pick, [2, 1]);
+        tap(&mut g, Side::Right, 1, 2);
+        assert_eq!(g.pick, [2, 1], "rakibin karakteri alınamaz");
+        tap(&mut g, Side::Left, 1, 3);
+        assert_eq!(g.pick, [2, 1], "başkasının yarısından seçilemez");
+        tap(&mut g, Side::Right, 1, 3);
+        assert_eq!(g.pick, [2, 3]);
+        g.tap(Side::Left, l.select_go.cx(), l.select_go.cy());
+        assert!(matches!(g.state, State::RoundStart { .. }));
+        assert_eq!(g.pick, [2, 3]);
+        g.go_menu();
+        assert_eq!(g.pick, [2, 3], "seçim menüde de korunur");
+    }
+
+    #[test]
+    fn secim_dugmeleri_cakismaz() {
+        for (w, h) in [(1920.0, 1080.0), (1280.0, 800.0), (800.0, 600.0)] {
+            let l = Layout::new(w, h);
+            for n in 2..=8 {
+                let mut r = vec![l.select_go, l.select_back];
+                for p in 0..2 {
+                    r.extend((0..n).map(|i| l.select_card(p, i, n)));
+                }
+                for (i, a) in r.iter().enumerate() {
+                    assert!(a.x >= 0.0 && a.y >= 0.0 && a.x + a.w <= w && a.y + a.h <= h, "{w}x{h} {n}: {a:?}");
+                    for b in &r[i + 1..] {
+                        let apart = a.x + a.w <= b.x || b.x + b.w <= a.x || a.y + a.h <= b.y || b.y + b.h <= a.y;
+                        assert!(apart, "{w}x{h} {n}: {a:?} {b:?}");
+                    }
+                }
+            }
+        }
     }
 
     #[test]

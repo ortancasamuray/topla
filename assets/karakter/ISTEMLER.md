@@ -1,25 +1,27 @@
 # Dövüşçü görselleri: üretim istemleri ve dosya düzeni
 
-Oyun her oyuncu için **10 poz** kullanır. Görseller yoksa geometrik çizim kullanılır.
-Yalnız bir kısmı varsa eksik pozların yerine `bekleme` gösterilir.
+`karakter/` altındaki **her dizin seçim ekranında bir karakterdir**. Her karakterde yalnız
+`bekleme.png` zorunludur; eksik pozların yerine en yakın poz gösterilir. Hiç karakter yoksa
+geometrik çizim kullanılır ve seçim ekranı atlanır.
 
 ```
 karakter/
-  oyuncu1/  bekleme.png hazirlik.png tekme.png yumruk.png blok.png
-            darbe.png sersem.png ozel.png zafer.png yorgun.png
-  oyuncu2/  (aynı adlar; yoksa oyuncu1 mavisi turuncuya çevrilerek kullanılır)
+  karateci/  tekvandocu/  karateci-mavi/  tekvandocu-mavi/
+      bekleme.png tekme.png sersem.png ozel.png        (paketle gelenler)
+      hazirlik.png yumruk.png blok.png darbe.png zafer.png yorgun.png   (isteğe bağlı)
 ```
-
-Oyunun aradığı yerler, sırayla:
-1. `$TOPLA_KARAKTER`
-2. `~/.local/share/topla/karakter` (tahtada paketsiz denemek için en kolayı)
-3. `/usr/share/topla/karakter` (paket)
-4. `./assets/karakter`
 
 Çoklu tekme için iki isteğe bağlı kare daha: `tekme2.png` (ikinci tekme; yoksa
 `tekme`) ve `ucantekme.png` (üçüncü tekme; yoksa `ozel`).
 
-Hazırdaki 1. oyuncu bir Gemini karakter sayfasından `tools/sayfadan_kes.py` ile kesildi.
+Hazır karakterler Gemini karakter sayfalarından `tools/sayfadan_kes.py` ile kesildi,
+mavi eşleri `tools/renk_cevir.py` ile üretildi.
+
+Oyunun aradığı yerler, sırayla (karakter bulunan ilk dizin kullanılır):
+1. `$TOPLA_KARAKTER`
+2. `~/.local/share/topla/karakter` (tahtada paketsiz denemek için en kolayı)
+3. `/usr/share/topla/karakter` (paket)
+4. `./assets/karakter`
 
 ## Her görsel için kurallar
 

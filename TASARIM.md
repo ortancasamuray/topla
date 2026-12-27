@@ -55,7 +55,7 @@ Tur süresi yalnız `Asking` ve `BlockWindow` sırasında akar; canlandırmalar 
 | `ui.rs` | `Layout` (tüm dokunma dikdörtgenleri), menü, HUD, paneller, tur/maç sonu ekranları |
 | `render.rs` | `Canvas` (tiny-skia çizim yardımcıları, yazı, parça önbelleği; BGRA düzeninde çizer), geometrik dövüşçü iskeleti ve pozları, enerji topu, ekrana kopyalama |
 | `sound.rs` | Program içinde üretilen efektler (doğru, yanlış, tekme, yumruk, blok, enerji, gong, bip, fanfar) ve Türkçe anonslar (videolardaki EMA Lightning sesiyle `tools/anons_uret.py` üretir, `assets/ses/*.wav` → `/usr/share/topla/ses`; kayıt yoksa espeak-ng); `game.rs` yalnız `Cue` bırakır, ana döngü çalar. PipeWire'da ALSA köprüsü (`pipewire-alsa`) gerekir |
-| `sprite.rs` | PNG dövüşçü pozları: yeşil zemin silme, kırpma, ayak çapası, ölçek/aynalama, 2. oyuncu renk çevrimi (bkz. `assets/karakter/ISTEMLER.md`) |
+| `sprite.rs` | PNG dövüşçü pozları: yeşil zemin silme, kırpma, ayak çapası, ölçek/aynalama, karakter listesi ve başlangıç seçimi (bkz. `assets/karakter/ISTEMLER.md`) |
 
 ## 3. Çoklu dokunma
 
@@ -129,3 +129,9 @@ Klavye (deneme): 1. oyuncu `Q W A S` + `E` (özel), 2. oyuncu `O P K L` + `I`,
 menüde `1 2 3`, `Esc` menü/çıkış, `F11` tam ekran, `M` ses aç/kapa.
 Oyun içinde altta ortadaki **MENÜ** düğmesine 2.5 sn içinde iki kez dokunmak menüye döner.
 Çocukların yanlışlıkla basmasını önler.
+
+## Karakter seçimi
+
+Zorluk seçilince `State::Select` açılır: her oyuncu kendi yarısındaki kartlardan birine dokunur,
+rakipteki karakter alınamaz, DÖVÜŞ! maçı başlatır. Seçim `~/.config/topla/karakter` dosyasında
+hatırlanır. Yeni karakter eklemek için `assets/karakter/ISTEMLER.md`.

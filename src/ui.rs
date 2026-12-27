@@ -51,6 +51,9 @@ pub struct Layout {
     pub pause: Rect,
     pub mute: Rect,
     pub over_buttons: [Rect; 2],
+    /// Karakter seçimi: DÖVÜŞ! ve GERİ düğmeleri.
+    pub select_go: Rect,
+    pub select_back: Rect,
     pub fighter_x: [f32; 2],
     pub floor_y: f32,
     pub fighter_h: f32,
@@ -115,11 +118,26 @@ impl Layout {
             mute: Rect::new(w / 2.0 - 450.0 * s, h - 104.0 * s, 280.0 * s, 84.0 * s),
             pause: Rect::new(w / 2.0 - 88.0 * s, h - 84.0 * s, 176.0 * s, 64.0 * s),
             over_buttons: [Rect::new(w / 2.0 - bw - 30.0 * s, h - bh - 50.0 * s, bw, bh), Rect::new(w / 2.0 + 30.0 * s, h - bh - 50.0 * s, bw, bh)],
+            select_go: Rect::new(w / 2.0 - 20.0 * s, h - 124.0 * s, 400.0 * s, 104.0 * s),
+            select_back: Rect::new(w / 2.0 - 380.0 * s, h - 124.0 * s, 320.0 * s, 104.0 * s),
             fighter_x: [w * 0.22, w * 0.78],
             floor_y: arena_h * 0.955,
             fighter_h: h * 0.245,
             question_y: 214.0 * s,
         }
+    }
+
+    /// Karakter seçiminde `p`. oyuncunun yarısındaki `i`. kart (`n` karakter).
+    pub fn select_card(&self, p: usize, i: usize, n: usize) -> Rect {
+        let s = self.s;
+        let half = self.w / 2.0;
+        let gap = 16.0 * s;
+        let room = half - 60.0 * s;
+        let w = ((room - gap * (n as f32 - 1.0)) / n as f32).min(212.0 * s);
+        let h = 250.0 * s;
+        let total = w * n as f32 + gap * (n as f32 - 1.0);
+        let x0 = half * p as f32 + (half - total) / 2.0;
+        Rect::new(x0 + i as f32 * (w + gap), self.h - 150.0 * s - h, w, h)
     }
 }
 
@@ -133,8 +151,10 @@ const BTN_TOP: [u32; 2] = [0x4D9BFF, 0xFF7A52];
 const BTN_BOT: [u32; 2] = [0x1C5BB8, 0xB8341A];
 
 pub fn draw(c: &mut Canvas, g: &Game) {
+    c.pick = g.pick;
     match g.state {
         State::Menu => draw_menu(c, g),
+        State::Select => draw_select(c, g),
         _ => {
             draw_arena(c, g);
             draw_hud(c, g);
@@ -194,6 +214,58 @@ fn draw_menu(c: &mut Canvas, g: &Game) {
     }
 }
 
+// ───────────────────────── karakter seçimi ─────────────────────────
+
+fn draw_select(c: &mut Canvas, g: &Game) {
+    let l = g.layout;
+    let s = l.s;
+    let n = g.roster.len();
+    c.background("select", |c| {
+        c.clear(hex(BG));
+        for p in 0..2 {
+            let x = l.w / 2.0 * p as f32;
+            c.vgrad(x, 0.0, l.w / 2.0, l.h, 0.0, mix(hex(PANEL_BG[p]), hex(P_COLORS[p]), 0.35), hex(PANEL_BG[p]));
+        }
+        c.rect(l.w / 2.0 - 3.0 * s, 150.0 * s, 6.0 * s, l.h - 290.0 * s, hexa(WHITE, 0.5));
+        c.text_outline("KARAKTERİNİ SEÇ", l.w / 2.0, 80.0 * s, 92.0 * s, hex(YELLOW), hex(0x101010), Align::Center);
+        let b = l.select_back;
+        c.rrect(b.x, b.y, b.w, b.h, 24.0 * s, hex(0x2A2A44));
+        c.rrect_stroke(b.x, b.y, b.w, b.h, 24.0 * s, 4.0 * s, hexa(WHITE, 0.8));
+        c.text("GERİ", b.cx(), b.cy(), 46.0 * s, hex(WHITE), Align::Center);
+        let b = l.select_go;
+        c.vgrad(b.x, b.y, b.w, b.h, 24.0 * s, hex(0x4BE07F), hex(0x1E9E4C));
+        c.rrect_stroke(b.x, b.y, b.w, b.h, 24.0 * s, 5.0 * s, hex(WHITE));
+        c.text_outline("DÖVÜŞ!", b.cx(), b.cy(), 62.0 * s, hex(WHITE), hex(0x101010), Align::Center);
+    });
+
+    let idle = crate::combat::Fighter::new();
+    let floor = l.h - 480.0 * s;
+    for p in 0..2 {
+        let cx = l.w * (0.25 + 0.5 * p as f32);
+        let facing = if p == 0 { 1.0 } else { -1.0 };
+        c.text_outline(P_NAMES[p], cx, 172.0 * s, 48.0 * s, hex(P_COLORS[p]), hex(WHITE), Align::Center);
+        draw_fighter(c, &idle, p, cx, floor, floor / 1.1 - 200.0 * s, facing, g.time, p as f32 * 1.7);
+        let name = g.roster.get(g.pick[p]).map_or("", String::as_str);
+        c.text(name, cx, floor + 40.0 * s, 44.0 * s, hex(WHITE), Align::Center);
+        for i in 0..n {
+            let r = l.select_card(p, i, n);
+            let mine = g.pick[p] == i;
+            let taken = g.pick[1 - p] == i;
+            c.rrect(r.x, r.y, r.w, r.h, 20.0 * s, if mine { hexa(P_COLORS[p], 0.75) } else { hexa(0x000000, 0.35) });
+            // Kart, oyuncunun kendi yönüne bakan küçük dövüşçüyü gösterir.
+            c.pick[p] = i;
+            draw_fighter(c, &idle, p, r.cx(), r.y + r.h - 26.0 * s, (r.h - 60.0 * s).min(r.w * 1.35) / 1.1, facing, 0.0, 0.0);
+            c.pick[p] = g.pick[p];
+            if taken {
+                c.rrect(r.x, r.y, r.w, r.h, 20.0 * s, hexa(0x000000, 0.62));
+                c.text("RAKİPTE", r.cx(), r.cy(), (r.w * 0.17).min(32.0 * s), hexa(WHITE, 0.85), Align::Center);
+            }
+            let (bw, col) = if mine { (7.0, hex(YELLOW)) } else { (3.0, hexa(WHITE, if taken { 0.25 } else { 0.6 })) };
+            c.rrect_stroke(r.x, r.y, r.w, r.h, 20.0 * s, bw * s, col);
+        }
+    }
+}
+
 fn draw_menu_static(c: &mut Canvas, l: Layout) {
     let s = l.s;
     c.clear(hex(BG));
@@ -249,7 +321,7 @@ fn draw_arena(c: &mut Canvas, g: &Game) {
         let facing = if p == 0 { 1.0 } else { -1.0 };
         let (lunge, knock) = fighter_offset(f);
         // Hazır görsellerde ayak bileği gövdeye yakın: rakibe ulaşmak için daha çok atılır.
-        let dash = if c.sprites[p].is_some() { 0.92 } else { 0.5 };
+        let dash = if c.has_sprite(p) { 0.92 } else { 0.5 };
         let x = l.fighter_x[p] + facing * ((gap - reach) * dash * lunge - knock * l.fighter_h / 100.0) + sx;
         draw_fighter(c, f, p, x, l.floor_y + sy, l.fighter_h, facing, g.time, p as f32 * 1.7);
     }

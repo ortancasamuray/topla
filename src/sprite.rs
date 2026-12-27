@@ -1,6 +1,6 @@
 //! Hazır çizilmiş (PNG) dövüşçü görselleri.
 //!
-//! Her oyuncu için bir dizin: `oyuncu1/`, `oyuncu2/`; her pozda bir PNG
+//! `karakter/` altındaki her dizin seçilebilen bir karakterdir; her pozda bir PNG
 //! (`bekleme.png` zorunlu, diğerleri yoksa `bekleme` kullanılır). Görseller
 //! sağa bakar, düz yeşil (#00FF00) zemin üzerindedir. Yüklerken:
 //!
@@ -14,8 +14,9 @@
 //! uygulanır: karakter pozdan poza büyüyüp küçülmez.
 //!
 //! Arama sırası: `$TOPLA_KARAKTER`, `~/.local/share/topla/karakter`,
-//! `/usr/share/topla/karakter`, `./assets/karakter`. `oyuncu2/` yoksa
-//! 1. oyuncunun görselleri mavi tonları turuncuya çevrilerek kullanılır.
+//! `/usr/share/topla/karakter`, `./assets/karakter`. Yeni karakter eklemek
+//! için bu dizinlerden birine bir alt dizin koymak yeter (o dizin ötekilerin
+//! yerine geçer).
 
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
@@ -226,36 +227,99 @@ fn search_dirs() -> Vec<PathBuf> {
     v
 }
 
-/// İki oyuncunun görsellerini bulur; yalnız biri varsa öteki renk
-/// çevrimiyle üretilir; hiçbiri yoksa geometrik çizim kullanılır.
-pub fn load_all() -> [Option<SpriteSet>; 2] {
+/// Paketle gelen karakterler, seçim ekranındaki sırayla: (dizin, ad).
+const KNOWN: [(&str, &str); 4] = [
+    ("karateci", "KARATECİ"),
+    ("tekvandocu", "TEKVANDOCU"),
+    ("karateci-mavi", "MAVİ KARATECİ"),
+    ("tekvandocu-mavi", "MAVİ TEKVANDOCU"),
+];
+
+/// Seçim kaydı yoksa oyuncuların başladığı karakterler.
+pub const DEFAULTS: [&str; 2] = ["karateci", "tekvandocu"];
+
+/// Seçilebilecek bir karakter.
+pub struct Character {
+    /// Dizin adı; seçim bununla hatırlanır.
+    pub id: String,
+    pub name: String,
+    pub set: SpriteSet,
+}
+
+/// Karakterleri bulur: arama dizinlerinden, içinde en az bir karakter olan
+/// ilkinin her alt dizini bir karakterdir. Hiç yoksa liste boştur (geometrik
+/// çizim); tek karakter varsa rakibi renk çevrimiyle üretilir.
+pub fn load_all() -> Vec<Character> {
     for base in search_dirs() {
-        let p1 = SpriteSet::load(&base.join("oyuncu1"));
-        let p2 = SpriteSet::load(&base.join("oyuncu2"));
-        let count = |s: &Option<SpriteSet>| s.as_ref().map_or(0, |s| s.raw.len());
-        let note = match (&p1, &p2) {
-            (None, None) => continue,
-            (Some(_), None) => ", 2. oyuncu renk çevrimiyle",
-            (None, Some(_)) => ", 1. oyuncu renk çevrimiyle",
-            _ => "",
-        };
-        eprintln!("topla: karakter görselleri {} ({} + {} poz{note})", base.display(), count(&p1), count(&p2));
-        return match (p1, p2) {
-            (Some(a), Some(b)) => [Some(a), Some(b)],
-            (Some(a), None) => {
-                let b = a.recolored(true);
-                [Some(a), Some(b)]
-            }
-            (None, Some(b)) => [Some(b.recolored(false)), Some(b)],
-            (None, None) => unreachable!(),
-        };
+        let Ok(entries) = std::fs::read_dir(&base) else { continue };
+        let mut ids: Vec<String> = entries.flatten().filter_map(|e| e.file_name().into_string().ok()).collect();
+        let order = |id: &str| KNOWN.iter().position(|k| k.0 == id).unwrap_or(KNOWN.len());
+        ids.sort_by(|a, b| order(a).cmp(&order(b)).then_with(|| a.cmp(b)));
+        let mut list: Vec<Character> = ids
+            .into_iter()
+            .filter_map(|id| {
+                let set = SpriteSet::load(&base.join(&id))?;
+                let name = KNOWN.iter().find(|k| k.0 == id).map_or_else(|| id.replace(['-', '_'], " "), |k| k.1.to_string());
+                Some(Character { id, name, set })
+            })
+            .collect();
+        if list.is_empty() {
+            continue;
+        }
+        if list.len() == 1 {
+            let c = &list[0];
+            let twin = Character { id: format!("{}-esi", c.id), name: format!("{} 2", c.name), set: c.set.recolored(c.id != "oyuncu2") };
+            list.push(twin);
+        }
+        eprintln!("topla: karakter görselleri {} ({} karakter)", base.display(), list.len());
+        return list;
     }
-    [None, None]
+    Vec::new()
+}
+
+/// Kayıtlı (yoksa varsayılan) seçimi listedeki sıralara çevirir. İki oyuncu
+/// aynı karakteri alamaz.
+pub fn initial_pick(ids: &[String], saved: &[String]) -> [usize; 2] {
+    let find = |id: &str| ids.iter().position(|i| i == id);
+    let mut pick = [0usize; 2];
+    for p in 0..2 {
+        let taken = (p == 1).then_some(pick[0]);
+        let want = saved.get(p).and_then(|s| find(s)).filter(|&i| Some(i) != taken);
+        let def = || find(DEFAULTS[p]).filter(|&i| Some(i) != taken);
+        pick[p] = want.or_else(def).or_else(|| (0..ids.len()).find(|&i| Some(i) != taken)).unwrap_or(p);
+    }
+    pick
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn iki_oyuncu_ayni_karakteri_alamaz() {
+        let ids: Vec<String> = KNOWN.iter().map(|k| k.0.to_string()).collect();
+        let s = |v: &[&str]| v.iter().map(|x| x.to_string()).collect::<Vec<_>>();
+        let name = |p: [usize; 2]| [ids[p[0]].as_str(), ids[p[1]].as_str()];
+        assert_eq!(name(initial_pick(&ids, &[])), DEFAULTS);
+        assert_eq!(name(initial_pick(&ids, &s(&["karateci-mavi", "karateci"]))), ["karateci-mavi", "karateci"]);
+        for saved in [s(&["karateci", "karateci"]), s(&[DEFAULTS[1]]), s(&["silinmis", "karateci"])] {
+            let p = initial_pick(&ids, &saved);
+            assert_ne!(p[0], p[1], "{saved:?}");
+        }
+        assert_eq!(initial_pick(&s(&["a", "b"]), &[]), [0, 1]);
+    }
+
+    /// Paketteki her karakterin temel pozları vardır.
+    #[test]
+    fn paketteki_karakterler_eksiksiz() {
+        let base = Path::new(env!("CARGO_MANIFEST_DIR")).join("assets/karakter");
+        for (id, _) in KNOWN {
+            let set = SpriteSet::load(&base.join(id)).unwrap_or_else(|| panic!("{id} yok"));
+            for pose in ["bekleme", "tekme", "sersem", "ozel"] {
+                assert!(set.raw.contains_key(pose), "{id}/{pose}");
+            }
+        }
+    }
 
     #[test]
     fn yesil_zemin_saydam_karakter_kalir() {
